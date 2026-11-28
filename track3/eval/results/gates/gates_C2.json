@@ -1,0 +1,146 @@
+{
+ "config": "C2",
+ "submission": "work/loop2_31/stage_C2",
+ "gates": {
+  "validator": {
+   "value": true,
+   "threshold": true,
+   "passed": true
+  },
+  "parameters": {
+   "value": 2519905,
+   "threshold": "<=5000000",
+   "passed": true
+  },
+  "weak": {
+   "value": 6.078311042463522,
+   "ci95": [
+    3.8596962425965318,
+    8.557000662723777
+   ],
+   "threshold": -2,
+   "passed": true
+  },
+  "pump": {
+   "value": 9.281053863850088,
+   "ci95": [
+    6.411770440786705,
+    12.434120484296624
+   ],
+   "threshold": -2,
+   "passed": true
+  },
+  "upright_fall": {
+   "value": 24.01209540783776,
+   "ci95": [
+    17.666275099858805,
+    30.37342034388771
+   ],
+   "threshold": 8,
+   "passed": true
+  },
+  "catch": {
+   "value": 7.067754372001855,
+   "ci95": [
+    3.812806630021317,
+    10.535284447636943
+   ],
+   "threshold": -2,
+   "passed": true
+  },
+  "big": {
+   "value": 8.649002601477783,
+   "ci95": [
+    5.6718557514909245,
+    11.743330303246221
+   ],
+   "threshold": -2,
+   "passed": true
+  },
+  "mean": {
+   "value": 11.017643457526201,
+   "ci95": [
+    9.396807731377965,
+    12.735705333500565
+   ],
+   "threshold": 1.5,
+   "passed": true
+  },
+  "mean_ci_lower": {
+   "value": 9.396807731377965,
+   "threshold": ">0",
+   "passed": true
+  },
+  "unl40": {
+   "value": 79.09728619878942,
+   "base": 76.23499008736385,
+   "delta": 2.8622961114255645,
+   "threshold": 75.23499008736385,
+   "passed": true
+  },
+  "free": {
+   "value": 14.0,
+   "threshold": "<=10",
+   "passed": false
+  }
+ },
+ "adopt": false,
+ "graphs": {
+  "act.onnx": {
+   "sha256": "a5a8c1f5df9e28cdc45d19f60ef40c90161d5a3de3604f45fa54b26be79132f8",
+   "identical_to_v5": true
+  },
+  "encode.onnx": {
+   "sha256": "f6779d1915d72e470bd3a9b4ecd17c39e14d35a0b5c3f778c73a4aa11f9967c4",
+   "identical_to_v5": true
+  },
+  "observe.onnx": {
+   "sha256": "27d65d8c5d88c696672b7b7da882d20505e30d4162f436cd013e09a7b06aaebb",
+   "identical_to_v5": true
+  },
+  "predict_step.onnx": {
+   "sha256": "8b09083a7b5137027d5631f1334ed56c44cffbe885d3320e55ca1244b2a3bb0b",
+   "identical_to_v5": false
+  },
+  "update.onnx": {
+   "sha256": "96ceff1ff0afb8c8bab22ec0770a807edf64a28b0526e3a3647f6adc398cb926",
+   "identical_to_v5": true
+  },
+  "visual_decode.onnx": {
+   "sha256": "1ab632a6444447b6e7635089a903ea985b74fb4e00dd5d4afc080cfb57289cd9",
+   "identical_to_v5": true
+  },
+  "visual_encode.onnx": {
+   "sha256": "ca340eac7f75724ec7fdd155b1bfd036ff8b299c6538d6032df5a80cc9a6f22d",
+   "identical_to_v5": true
+  }
+ },
+ "opset": 17,
+ "encoder_frozen": true,
+ "export_weights_exact": true,
+ "manifest_identical": true,
+ "act_ctx_only": true,
+ "deterministic_seed_probe": true,
+ "step": 8000,
+ "sampling": {
+  "samples": 320000,
+  "true": 95016,
+  "close_fall": 64000,
+  "close_fall_true": 48000,
+  "fall_true": 48000,
+  "fall_pseudo": 16000,
+  "weak": 16000,
+  "pump": 16000,
+  "upright_fall": 16000,
+  "catch": 16000,
+  "big": 16000,
+  "hold_true_open": 12000,
+  "hold_true_move": 12000,
+  "hold_pseudo_open": 36000,
+  "hold_pseudo_move": 36000,
+  "broad_true_open": 8000,
+  "broad_true_move": 8000,
+  "broad_pseudo_open": 32000,
+  "broad_pseudo_move": 32000
+ }
+}
