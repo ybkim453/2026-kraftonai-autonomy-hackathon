@@ -1,0 +1,1 @@
+{"format": "t2-1-submission/1", "entry": "sim.py", "notes": "v10 S3: freeA plant plus azimuth backlash, stern/bow command dead-zones, turned-azimuth surge drag, speed-proportional sway damping; reverse-regime terms a1-a3 removed; m_ay >= 0; coefficients fitted by multiple shooting on the released logs"}

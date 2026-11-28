@@ -1,0 +1,5 @@
+{
+  "format": "t2-1-submission/1",
+  "entry": "sim.py",
+  "notes": "diagnostic free_krev_a123_H40: v2: nominal plant + azimuth rate limit, thrust lag, quadratic damping, tied centripetal couplings, u*v yaw moment, reverse-thrust gain, plus optional reverse-regime terms (speed-dependent reverse gain, u<0 surge damping, v|r|/r|v| cross damping); coefficients fitted by multiple shooting on the released logs"
+}
