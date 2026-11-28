@@ -1,0 +1,158 @@
+{
+ "seed": 0,
+ "workers": 16,
+ "gains": {
+  "lookahead": 6.7781109005277,
+  "k_psi": 0.49471633155000205,
+  "r_max": 0.6,
+  "k_r": 2.0183542624395225,
+  "k_u": 1.9236997925567234,
+  "k_s": 0.35159548382629585,
+  "k_i": 0.0009163461110189441,
+  "i_max": 0.3,
+  "u_min": -0.6,
+  "u_max": 1.9,
+  "lam": 0.5,
+  "delta_step": 0.5299590880089846
+ },
+ "d_near": {
+  "frac": 0.25
+ },
+ "blocks": {
+  "A": {
+   "family": "mixed",
+   "horizon": 180,
+   "n": 33,
+   "starts": {
+    "nominal": 23,
+    "lag": 5,
+    "rest": 5
+   },
+   "d_changes": [
+    1,
+    2
+   ]
+  },
+  "B": {
+   "families": {
+    "straight": 4,
+    "curve": 6,
+    "scurve": 6,
+    "sharp": 8,
+    "accel": 6,
+    "brake": 6,
+    "lowspeed": 4
+   },
+   "horizon": 120,
+   "starts": [
+    "nominal",
+    "nominal",
+    "nominal",
+    "lag",
+    "rest"
+   ],
+   "d_changes": [
+    0,
+    1
+   ]
+  },
+  "C": {
+   "weights": {
+    "straight": 1,
+    "curve": 1,
+    "scurve": 1.5,
+    "sharp": 1.5,
+    "accel": 1,
+    "brake": 1,
+    "lowspeed": 1,
+    "mixed": 1
+   },
+   "n": 105,
+   "horizon": 60,
+   "starts": [
+    "offset",
+    "warmup",
+    "offset",
+    "warmup",
+    "lost",
+    "offset",
+    "warmup",
+    "offset",
+    "warmup",
+    "edge"
+   ],
+   "d_changes": [
+    0,
+    0
+   ]
+  },
+  "D": {
+   "family": "mixed",
+   "horizon": 90,
+   "n": 10,
+   "starts": [
+    "nominal"
+   ],
+   "d_changes": [
+    2,
+    3
+   ]
+  }
+ },
+ "body_density_range": [
+  3.0,
+  10.0
+ ],
+ "channel_halfwidth": [
+  13.0,
+  55.0
+ ],
+ "bay_margin": [
+  18.0,
+  80.0
+ ],
+ "severity": [
+  0.4,
+  1.35
+ ],
+ "lost_ranges": {
+  "lag": [
+   33.0,
+   34.0
+  ],
+  "heading_deg": [
+   0.0,
+   10.0
+  ],
+  "speed": [
+   0.5,
+   0.8
+  ],
+  "lead_v": [
+   0.4,
+   0.6
+  ]
+ },
+ "edge_ranges": {
+  "lag": [
+   26.0,
+   30.0
+  ],
+  "lat": [
+   0.0,
+   6.0
+  ],
+  "heading_deg": [
+   0.0,
+   10.0
+  ],
+  "speed": [
+   -0.2,
+   0.4
+  ],
+  "lead_v": [
+   0.4,
+   0.8
+  ]
+ }
+}

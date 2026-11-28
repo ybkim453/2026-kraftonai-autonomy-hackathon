@@ -1,0 +1,33 @@
+{
+ "seed": 3,
+ "gains": {
+  "lookahead": 6.7781109005277,
+  "k_psi": 0.49471633155000205,
+  "r_max": 0.6,
+  "k_r": 2.0183542624395225,
+  "k_u": 1.9236997925567234,
+  "k_s": 0.35159548382629585,
+  "k_i": 0.0009163461110189441,
+  "i_max": 0.3,
+  "u_min": -0.6,
+  "u_max": 1.9,
+  "lam": 0.5,
+  "delta_step": 0.5299590880089846
+ },
+ "blocks": {
+  "A": {"family": "mixed", "horizon": 180, "n": 64, "starts": {"nominal": 44, "lag": 10, "rest": 10}, "d_changes": [1, 2]},
+  "B": {"families": {"straight": 6, "curve": 9, "scurve": 9, "sharp": 12, "accel": 9, "brake": 12, "lowspeed": 6},
+        "horizon": 120, "starts": ["nominal", "nominal", "nominal", "lag", "rest"], "d_changes": [0, 1]},
+  "C": {"weights": {"straight": 1, "curve": 1, "scurve": 1.5, "sharp": 1.5, "accel": 1, "brake": 1, "lowspeed": 1, "mixed": 1},
+        "n": 0, "horizon": 60, "starts": ["offset", "warmup"], "d_changes": [0, 0]},
+  "D": {"family": "mixed", "horizon": 90, "n": 30, "starts": ["nominal"], "d_changes": [2, 3]}
+ },
+ "dagger": {
+  "policies": ["_workspace/models/submission_s0.pt", "_workspace/models/submission_s1.pt", "_workspace/models/submission_s2.pt"],
+  "rules": {"e_long_hi": null, "e_long_lo": null, "e_lat": null, "unseen": null, "da": 0.5, "da_n": 3},
+  "K": 8,
+  "extend_max": 3,
+  "cooldown": 2,
+  "select": {"hard_frac": 0.7, "quota": null, "v3": "submission", "drop_B": {"per_family": 2, "start": "nominal"}}
+ }
+}

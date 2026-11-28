@@ -1,0 +1,105 @@
+{
+  "baseline": {
+    "S_proxy120": 60.623505251267886,
+    "S_win40_60": 55.264310465815626,
+    "S_position": 31.220691768798225,
+    "S_released": 66.38928881566602,
+    "groups": {
+      "accel_decel": 50.895829102609504,
+      "brake": 56.94730683978955,
+      "lowspeed": 71.08334430105047,
+      "scurve": 56.25487695994408,
+      "straight": 60.91016207117249,
+      "turn": 67.6495122330412
+    }
+  },
+  "LAT": {
+    "S_proxy120": 59.18015253656964,
+    "S_win40_60": 54.648890266739016,
+    "S_position": 29.91593641478334,
+    "S_released": 64.74952063108924,
+    "groups": {
+      "accel_decel": 41.04858275041212,
+      "brake": 53.525436911167,
+      "lowspeed": 71.55336991865319,
+      "scurve": 58.444798341393955,
+      "straight": 62.88411847217246,
+      "turn": 67.62460882561918
+    }
+  },
+  "candidates": {
+    "L_SC_H": {
+      "scores": {
+        "S_proxy120": 62.40442832306222,
+        "S_win40_60": 58.07972769536145,
+        "S_position": 31.74339296343316,
+        "S_released": 67.70049164374704,
+        "groups": {
+          "accel_decel": 60.524420306989356,
+          "brake": 57.860932443261426,
+          "lowspeed": 71.33835962394272,
+          "scurve": 55.73784380379957,
+          "straight": 61.10499102839873,
+          "turn": 67.8600227319816
+        }
+      },
+      "delta": {
+        "S_proxy120": 1.7809230717943336,
+        "S_win40_60": 2.8154172295458224
+      },
+      "delta_LAT": {
+        "S_proxy120": 3.2242757864925764,
+        "S_win40_60": 3.430837428622432
+      },
+      "group_delta_L_SC": {
+        "accel_decel": 9.628591204379852,
+        "brake": 0.9136256034718784,
+        "lowspeed": 0.25501532289224826,
+        "scurve": -0.5170331561445067,
+        "straight": 0.1948289572262354,
+        "turn": 0.2105104989404083
+      },
+      "group_delta": {
+        "accel_decel": 19.475837556577233,
+        "brake": 4.335495532094427,
+        "lowspeed": -0.21501029471046706,
+        "scurve": -2.7069545375943846,
+        "straight": -1.7791274437737314,
+        "turn": 0.23541390636242454
+      },
+      "logo_pass": true,
+      "fit_statuses": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "pass_": true,
+      "commands": {
+        "validate-submission": {
+          "exit": 0,
+          "output": "  ok    layout (t2-1-submission/1, entry sim.py)\n  ok    loads and exposes make_sim(config, seed)\n  ok    make_sim returns an object with reset() and step()\n  ok    reset() accepts a 6-element initial state and step() returns a 6-vector\n  ok    runs the released logs without raising\n  ok    output is finite\n  ok    not worse than the shipped simulator\n\n  12 replays in 0.11 s (9 ms each); E 0.5895 against E_base 1.8353\n  accepted\n"
+        },
+        "speed-check": {
+          "exit": 0,
+          "output": "  core pinned: yes\n  12 replays, 14400 steps, 0.10 s (6.7 us per step)\n  projected over the hidden set (360 replays of 120 s): 5.8 s of a 600 s budget (1%)\n  headroom: 103.8x\n"
+        }
+      },
+      "stability": {
+        "scenarios": 100,
+        "seconds_each": 120,
+        "nonfinite_steps": 0
+      }
+    }
+  },
+  "selected": "L_SC_H",
+  "passed": [
+    "L_SC_H"
+  ],
+  "pass_": true,
+  "complete_in_time": true,
+  "exit": 0
+}

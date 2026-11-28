@@ -1,0 +1,5 @@
+{
+  "format": "t2-1-submission/1",
+  "entry": "sim.py",
+  "notes": "nominal plant + azimuth rate limit, thrust lag, quadratic damping, free centripetal couplings, u*v yaw moment; coefficients fitted by multiple shooting on the released logs"
+}

@@ -1,0 +1,53 @@
+== self-checks
+(a) PREREG sha256 628036ac450853dfb8dd6836071e6e86511e2ac3e26c8e72cde8f2ac2322382c ok
+(b) freeA in-sample vs gate7 REPORT: S_proxy120 44.3743/44.3743  S_win40_60 39.7477/39.7477  S_position 26.2035/26.2035  bias_straight 0.0491/0.0491  bias_turnfast -0.0080/-0.0080 ok
+(c) fits10 S3 full params == submission params.json: True
+(d) fits10 freeA full params == before/fit_free.json (pre-change fit.py refit): True (max rel diff 0)
+(e) freeA LORO OOF vs v5 holdout: S_proxy120 42.8253/42.8253  S_win40_60 37.7000/37.7000  S_position 25.1610/25.1610 ok
+(f) fold integrity ok (294 fits)
+== items
+G1 reproduction: submission sim.py vs A9 xsim max|diff| 0.000e+00 vs <= 1e-09; freeA params bytes identical {'no new keys': True, '0.0': True, '-0.0': True} (info 20 Hz 0.000e+00) PASS
+G2 LORO: S_proxy120 61.03 vs 42.83+6 S_win40_60 56.67 vs 37.70+8 S_position 33.64 vs 25.16+3 PASS
+G3 LOGO: S_proxy120 56.48 vs 42.77+5 S_win40_60 51.44 vs 39.40+5 S_position 31.01 vs 24.08+2 S_released 62.45 vs 45.98+5 PASS
+G4 seed: S_proxy120 61.89 vs 39.67+5 S_win40_60 57.91 vs 34.27+5 PASS
+G5 local loss: (a) LOGO group S_proxy120 delta min 0.07 vs >= -3 [straight +13.69 accel_decel +26.84 turn +7.85 scurve +7.93 brake +25.84 lowspeed +0.07]; (b) LORO E ratio-1 max -0.226 (brake_1001) vs <= 0.20, >0.10: 0 [] vs <= 1 PASS
+    LORO E per replay (freeA/S3/ratio-1): accel_decel_1000 1.335/0.640/-0.521 accel_decel_1001 1.410/0.863/-0.388 brake_1000 1.242/0.765/-0.384 brake_1001 1.017/0.788/-0.226 lowspeed_1000 0.634/0.474/-0.252 lowspeed_1001 0.601/0.414/-0.311 scurve_1000 0.845/0.557/-0.341 scurve_1001 1.429/0.388/-0.729 straight_1000 1.178/0.739/-0.372 straight_1001 0.997/0.728/-0.270 turn_1000 0.745/0.553/-0.257 turn_1001 0.545/0.401/-0.264
+G6 nested: S_proxy120 56.48 vs 42.77+5 (picks accel_decel:S3 brake:S3 lowspeed:S3 scurve:S3 straight:S3 turn:S3) PASS
+    inner cost accel_decel  freeA 192347.0 S1 77439.9 S2 69466.5 S3 65120.5
+    inner cost brake        freeA 189929.1 S1 80501.9 S2 74085.3 S3 67397.6
+    inner cost lowspeed     freeA 253678.0 S1 88380.9 S2 80273.9 S3 72483.0
+    inner cost scurve       freeA 191352.8 S1 83618.1 S2 77827.6 S3 73046.1
+    inner cost straight     freeA 206441.8 S1 88039.6 S2 80669.9 S3 73270.0
+    inner cost turn         freeA 237830.0 S1 91073.4 S2 84152.6 S3 75916.3
+G7 bias: |bias_straight| 0.0090 vs 0.0491+0.005 |bias_turnfast| 0.0047 vs 0.0080+0.005 PASS
+G8 stability: non-finite steps 0 vs 0; max|u| 2.016 vs 3; max|v| 0.774 vs 1.2; max|r| 0.948 vs 1.4; reverse max|u| 1.534 vs 1.9 (100 scenarios x 2400 steps) PASS
+G9 kit: validate-submission exit 0 accepted True; speed-check exit 0 PASS
+    | ok    layout (t2-1-submission/1, entry sim.py)
+    |   ok    loads and exposes make_sim(config, seed)
+    |   ok    make_sim returns an object with reset() and step()
+    |   ok    reset() accepts a 6-element initial state and step() returns a 6-vector
+    |   ok    runs the released logs without raising
+    |   ok    output is finite
+    |   ok    not worse than the shipped simulator
+    | 
+    |   12 replays in 0.09 s (8 ms each); E 0.6233 against E_base 1.8353
+    |   accepted
+    |   core pinned: yes
+    |   12 replays, 14400 steps, 0.10 s (6.9 us per step)
+    |   projected over the hidden set (360 replays of 120 s): 5.9 s of a 600 s budget (1%)
+    |   headroom: 101.2x
+== reference (not judged)
+LOGO S1: S_proxy120 49.91 S_win40_60 44.62 S_position 27.97 S_released 57.40
+LOGO S2: S_proxy120 54.05 S_win40_60 49.73 S_position 28.37 S_released 59.62
+LORO freeA: S_proxy120 42.83 S_win40_60 37.70 S_position 25.16 S_released 45.92 | LOGO S_proxy120 42.77 S_win40_60 39.40 S_position 24.08 S_released 45.98 | seed S_proxy120 39.67 S_win40_60 34.27
+LORO S3: S_proxy120 61.03 S_win40_60 56.67 S_position 33.64 S_released 66.71 | LOGO S_proxy120 56.48 S_win40_60 51.44 S_position 31.01 S_released 62.45 | seed S_proxy120 61.89 S_win40_60 57.91
+nested: S_proxy120 56.48 S_win40_60 51.44 S_position 31.01 S_released 62.45
+S3 coefficients full  ( 1 fits): bl_d 0.0443..0.0443 dz_T 0.06707..0.06707 dz_B 0.05791..0.05791 X_dd 41.7..41.7 Y_uv 226..226 m_ay 2.743e-09..2.743e-09
+S3 coefficients loro  (12 fits): bl_d 0.04388..0.04475 dz_T 0.06598..0.06743 dz_B 0.05396..0.06281 X_dd 38.97..44.11 Y_uv 191.8..253.8 m_ay 4.66e-18..2.995e-09
+S3 coefficients logo  ( 6 fits): bl_d 0.04393..0.04556 dz_T 0.06315..0.06759 dz_B 0.05298..0.06352 X_dd 39.1..51.51 Y_uv 186.1..281.1 m_ay 1.387e-22..1.409e-07
+S3 coefficients seed  ( 2 fits): bl_d 0.04351..0.0444 dz_T 0.06662..0.06697 dz_B 0.05379..0.06146 X_dd 38.39..42.61 Y_uv 196.6..244.9 m_ay 3.794e-11..5.892e-10
+S3 coefficients inner (60 fits): bl_d 0.04333..0.04611 dz_T 0.06151..0.06804 dz_B 0.04928..0.06587 X_dd 37.59..53.33 Y_uv 159.4..313.3 m_ay 1.17e-32..0.000374
+A9 preliminary (xmodel pipeline) minus this run: seed freeA -0.00 +0.00 S3 +2.79 +4.07; LOGO freeA +0.00 -0.00 +0.00 +0.00 S3 -1.18 -1.24 -0.25 -0.33; LORO S3 +0.00 -0.00 +0.00
+ens_check.stab (submission): replays_x2 ok forward ok reverse ok turn_left ok turn_right ok bow_pos ok bow_neg ok reverse_turn ok
+LB target 43.45: not decidable locally
+GATE_V10 VERDICT: PASS (9/9)
