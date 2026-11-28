@@ -1,0 +1,2290 @@
+{
+ "master_seed": 2026102902,
+ "files": {
+  "gen_R.py": "0995cab662aa27da0e57a7ad76ee59e7a006db58b2e8d7c312d48ced68583e28",
+  "courses/r00-crossing.info.json": "9ca15f6125eeb20dbd2aed7135d8b97999c47258060730814c5ccf90e4e1d7f6",
+  "courses/r00-crossing.json": "33a9789ee784d8650c8117d8d3ac8078ea1b0c3d8e51c3413e7eb8b72f8abd6b",
+  "courses/r01-crossing.info.json": "85a45efadf76becc0b236eb42dfb7afe044203c20ea8ce970ef2a89af1083d8e",
+  "courses/r01-crossing.json": "313e0394a8cc8a515359613dba0c3362e773a60a16f36f994264ab6aabcecb7e",
+  "courses/r02-crossing.info.json": "45ca733936c3ef061d9f4e4c083ba7e06710ce3549515f77ee76a5a55d52507a",
+  "courses/r02-crossing.json": "a9a45b0ba6846b965c69d5f641f4bd675b43621c984e086a77cfa325e74a0b1b",
+  "courses/r03-crossing.info.json": "3531c99cd7a797dcade92a442577e4ca8e1cac0a24d2fad0732efb4a0d162a4b",
+  "courses/r03-crossing.json": "e31bf495c0a7d7d6fdc614bf75a97ae420d7ad23b0d30a6eb863cac0f257457c",
+  "courses/r04-crossing.info.json": "ccc463fb43d9b62ab1789091c09dc00d5c87859a4d7d3c9d2e676d5f55a2cd58",
+  "courses/r04-crossing.json": "d4a2e84aa1f809f25d6f46455b1923b5221375161719c5f2bbfced29f0016fe6",
+  "courses/r05-crossing.info.json": "84abc340ffa18be393f16d2022a081c01d0ddc5168ef877250247cd67e327553",
+  "courses/r05-crossing.json": "9245fd9e8be941f4db37abc7bd382094ef496cbb450aacf6a4eaaff9f5ef2cb9",
+  "courses/r06-crossing.info.json": "2f26767532bb8379218735470aef65e4ffe5060f2a536c5c32f0d819ae67df23",
+  "courses/r06-crossing.json": "229671ce23e6f72b552ddf33b8b607077b4ffe792179532ff0900b716e248f27",
+  "courses/r07-crossing.info.json": "7d7198afd766c47931935e0851318c4be4e290468e9fecce86f38e26d30360df",
+  "courses/r07-crossing.json": "7755ebce6f629a3dfd5ef475e70bde927567b2b359dcfb7e3a53458a68afed9c",
+  "courses/r08-crossing.info.json": "87ae2c38912f943c266db904146314d54d20d1845b6d4cacf843413250bbeb88",
+  "courses/r08-crossing.json": "16b16f6873e1a7f48bf862a10f8004a0be456c3b79c5c60138f95ac5d6631c1e",
+  "courses/r09-crossing.info.json": "a9aafc719e68fc12e047fe0a99860bf36e0ec787743abd86795488ab95968751",
+  "courses/r09-crossing.json": "aeace0550b1142510ed7b024fc9d77a9c6ce532740e5d9b7ab5a1b10ab318aaf",
+  "courses/r10-headon.info.json": "04062baffeca2d6726775e5983dc5893c5a786f1c2647a8d8cd8c17cbc241e67",
+  "courses/r10-headon.json": "8d9cdd0ec2446dd6fa735e5ad3cbc9a608fe442d97119becd75e21ecacc91969",
+  "courses/r11-headon.info.json": "f892993ee549347df31d1297fa80a69b0fbba7554953af7c720b5396b4723cb1",
+  "courses/r11-headon.json": "c698ed625b6d33b40a67038c0012b56dff80a58d8fea9ebbd5cc4a91c493415d",
+  "courses/r12-headon.info.json": "2a68150c4c033d699a6a52a396de5e93c7516c38e669fc048434bde485e932f4",
+  "courses/r12-headon.json": "56a276f8517498191a76ebb417e5149ad3c254803f1b169cf1b8e321eecb53ad",
+  "courses/r13-headon.info.json": "5c14fab18bc4e01005a91fa68543bb8b039df52569a91f23fe215fb0be0a85c9",
+  "courses/r13-headon.json": "8f83986ee72f6ae602c9ea9578cd7151402c40cf44e16264b36093246bee9486",
+  "courses/r14-headon.info.json": "c25792ff7d607f1ad609b841af87bbb9631a78471405be4766f6577e1cae8e01",
+  "courses/r14-headon.json": "763b5efdb8f17aae97576d4fb3b25e8bb9de2814a903e16b8bac5fe491111fb5",
+  "courses/r15-headon.info.json": "754eda0f818dd1fbd73e692bd088b57fd011e5ff7e908072b6a3209c275843d5",
+  "courses/r15-headon.json": "6bf58d4e7dba49a635aa176bee180e50107fb9265894991ffd6fc3e7bfd9bb96",
+  "courses/r16-headon.info.json": "679d9a7f63565c0d830d1557e5950c66a81ccda3c64adb75ba5a91dc814852e3",
+  "courses/r16-headon.json": "088d9c74563084d65bba4cbd6a74a8f169d46730c841dabdbe5301d39a88beee",
+  "courses/r17-headon.info.json": "b9d7a7ed607b8befdc1fdac2b5ee996fab3d1edce61aa87126f57c2e68f1364a",
+  "courses/r17-headon.json": "1ab8c5871831889128f3023a11ec1607168cbb78ddda03039d24828b439cf361",
+  "courses/r18-headon.info.json": "1e320264b53482a19b1c89559c835419ce646138e94ac5fe853827015c9ced43",
+  "courses/r18-headon.json": "7cd86430c64264d4d8d2165dd79503a5d0a369d3e7a204b64deccbf176378a38",
+  "courses/r19-headon.info.json": "b5ae00086bc5da9ef99ec60790f5fadc62cd66411c4db69b7996be9aca414232",
+  "courses/r19-headon.json": "38a4e5315180424437da69fe0661628bc057a37efbf49b40cb71dfcbf985af5a",
+  "courses/r20-overtaking.info.json": "afeb4f93afeca1994bb33ece818e4fbf9d6ae08a45417939196ea59514025cf1",
+  "courses/r20-overtaking.json": "928c8fc55f99dd94e519548e54c7d577156b44e68bd11f5d9709a4866072875c",
+  "courses/r21-overtaking.info.json": "db913fb69f1bbf3ce5bb00fcc64339d7a28c39f5daf3f260f8d66b30d5430729",
+  "courses/r21-overtaking.json": "211465c4a3eec6c02ab024973d8add77a55edcfcde9ae5b28445fe5f1a55a72b",
+  "courses/r22-overtaking.info.json": "8c85c032da56e7957a0b66efae07b1a3e8f337ee54b1f5e8117826bb1cf8bf1e",
+  "courses/r22-overtaking.json": "719ee1a7a7fd4f21b3dd49e7955fc94520efd2fd7e934b4db19547467a674aa7",
+  "courses/r23-overtaking.info.json": "657b346e4ea2877e1ff3bfab1cfc771595f0ae54abd639d50669a4b4fb2d40ca",
+  "courses/r23-overtaking.json": "fd730c8c1359a8897f97d6d36c5d7c554f510df35c20b2d1baeb41c35a5043ce",
+  "courses/r24-overtaking.info.json": "2d4203215fcd3bb18597b33dbcf45bfb0a8d488703e36874e27865dfe5d15e27",
+  "courses/r24-overtaking.json": "65c0fdcda4c846e70a5e46ad917ee2dd2ac173925a2eeaa3fef57ccebcc441db",
+  "courses/r25-overtaking.info.json": "1c2568d1fffde75fc509c524cb934f3e52dcbfd5a9b8f64b674b1109a769dfc7",
+  "courses/r25-overtaking.json": "22632b31fc7ae77383dbbff5b92e321d1aedbe05b119c7b4528669d8193a9628",
+  "courses/r26-overtaking.info.json": "37eaa979e0843be031febbbb89f41b9c3383c8f18e06d9d9c40f632d3f15b93f",
+  "courses/r26-overtaking.json": "a42b67e826831930c74976f50b947d79811b9efd157e7143dad9653345370e77",
+  "courses/r27-overtaking.info.json": "39bdcafbd8fe9ebb7035790d2f8b6d7a49b388e03444dd1948a5cb346936d1b3",
+  "courses/r27-overtaking.json": "30ce28f40e0e1f75f55f7cac0e07043c618cd0cd39fce3912ec01a04b0db6d38",
+  "courses/r28-overtaking.info.json": "4c7c1e2c00e88ef33d8259c54fcbde4c6ffb95bd28b38005c49ee1788a8c6d66",
+  "courses/r28-overtaking.json": "9a4db84467e66c517be761724e436e7b09df5c788b53bf24c033969222c96655",
+  "courses/r29-overtaking.info.json": "cf6c8aa3a15859fc93c2856403072b23934e8c689bb4a4af46af9ec62875e1b0",
+  "courses/r29-overtaking.json": "2c5b126c0bd09b0c0fcf6f74ccb7a12a54f433e39d070e339fd8b430cdcb3665",
+  "courses/r30-berth.info.json": "c5cba71924073bb7ae4d41d9737e964c5424a0f86dfa34ba4aa2cdb103382cb1",
+  "courses/r30-berth.json": "d3fa6c75736d5a07ac349ec5b50c5ac011e23ae3ae146b36aee3347d1f4c69b4",
+  "courses/r31-berth.info.json": "55e94681c62aa78206e65a7e463c982c067c6eddac9a14fcc736a2454dbd6d2e",
+  "courses/r31-berth.json": "cfe127082ec169d9d46cb6fe1a63afcc89c9815472c5ba7b902e39f1eaf5e9a5",
+  "courses/r32-berth.info.json": "1ab8ef5794753ebfb50edfb936ab882249aae301ab6ef121e29e03bdc16bec00",
+  "courses/r32-berth.json": "580a234824a7151dfb1dbbfb805e0d1c1919b1ed99ca4130af926475bba43913",
+  "courses/r33-berth.info.json": "6fb38765f5aadfadf34fef7a0eb21afcea431620f1f0d291dcee1529e99e0e76",
+  "courses/r33-berth.json": "4fba440fa0b879667c23c143a993e38507a47219690fdb01bb545fd83e98932d",
+  "courses/r34-berth.info.json": "b4f8a4655ffe8a4b74e40898af90c9aa6f7987d4353f39b49b30a2f01c470a4a",
+  "courses/r34-berth.json": "72715e29ce43a343d0392157fbdc79b64744bf2da485f5faca387f894d974b37",
+  "courses/r35-berth.info.json": "0dd80acd4fe621fbca64e5e0850e06f24f07dcd0c7a5b09b1a8fce20905636c8",
+  "courses/r35-berth.json": "1cf4095a77fb22377e573d69d7b6263d70c7febad120ee15868c26097d92dae3",
+  "courses/r36-berth.info.json": "7cfcae703d847187520fc3614978ca6eae34bd1551c8bab5d3f688f5f842c554",
+  "courses/r36-berth.json": "b521bcae35987c5f04544c2b8b0dc874beb9d222ff93f13a830afc1b885f996d",
+  "courses/r37-berth.info.json": "ad078629c19cbe6982a328151ce5a955f2d3540dcf30a0124bb0abd2a46ee0ee",
+  "courses/r37-berth.json": "0f722d7af07bd719e7367aae62c3d681998f053776f0fe2dcfb26fdbb21d2f17",
+  "courses/r38-berth.info.json": "7cc8330b1dc80ea4f6fe07eab38868275297f335c4a882585fa9cf0f9dfa971d",
+  "courses/r38-berth.json": "25bba9ce4609b22ba976e32b6b76df706b28fe0cd746a990ef63c2c3536cdca4",
+  "courses/r39-berth.info.json": "15c50da257f289e8d6a142c1141f899b3e13a6af4f274163df2b5440c9271d31",
+  "courses/r39-berth.json": "834b2616183e98d8521c0fd817c9b31fbae10b503df5b29e3256bdb88659ccef",
+  "courses/r40-gaptraffic.info.json": "3dd61d6172900e98425e1da2a0c362d78ae1846dc65e25f8ba2071d36c192e40",
+  "courses/r40-gaptraffic.json": "0e7a4472cc3193c6cadaac6d5283f24057e7895a06d3391435fea439e29afa14",
+  "courses/r41-gaptraffic.info.json": "4d58f12c42fc9dd8d84e5898aa46f7d3a892e25eb46a7593764847eed2dff836",
+  "courses/r41-gaptraffic.json": "2ac6f0d0e9c92d116ff30734959270ff2d0e5e2e0c147cfff02b9bfd73344122",
+  "courses/r42-gaptraffic.info.json": "20fafe7a0739e0d091472ca4a553142da4e58670a02ee5cfcc5ada39302737e2",
+  "courses/r42-gaptraffic.json": "ab9ec1e910281d00468e8e050874fc1f5715500b66815d2ad923d6d73fd1fdc0",
+  "courses/r43-gaptraffic.info.json": "2b1c58762f48f0ead1ebc639d97a59781bdc856401addc729a95c865b729e773",
+  "courses/r43-gaptraffic.json": "52f0ff5473deb09bdd653acec60c9814454a63b614b98f7928082bf1e86b91b5",
+  "courses/r44-gaptraffic.info.json": "31bad9af726f3244e01084c3993fbfaab4c86a3a0dab241cf82764d1c78ddc23",
+  "courses/r44-gaptraffic.json": "d4f3dcd962df4b884e4a57f9dc247ca19d0a94f213b9518708ef31fe1515f978",
+  "courses/r45-gaptraffic.info.json": "46023cad2b2d54c829ebd920611cc7ea711d5384caa1d0e5f1c48a57b8366a23",
+  "courses/r45-gaptraffic.json": "a6ed5e52a8aa3653e026cc65ff12f88c4e331c02818d7293625134aaa8cd4bef",
+  "courses/r46-gaptraffic.info.json": "422a92b67a25b8d0c2538451c24c7b287b5634562f394f41889e43a59c377efa",
+  "courses/r46-gaptraffic.json": "3a9138664030ceddfdf849b1e7ff5a28e9946d117304a301e583ed7efa5ae669",
+  "courses/r47-gaptraffic.info.json": "fa9e42ea72fbebdaa3f029cd280ee9b7dca81e983be485a916a5f38b9377d530",
+  "courses/r47-gaptraffic.json": "d50032b53a01ca43b515c73d6e6d87997ef524c8ef656990045fd88a91e8d578",
+  "courses/r48-gaptraffic.info.json": "73bbb1c15d97d98fc46b9b6b521f9ac2f98291668cfc92f6b2b0be59fbc67d87",
+  "courses/r48-gaptraffic.json": "390faba2bb0a673032e25851c7e4ee194c716549bad3db5b0b49a2636566aaf7",
+  "courses/r49-gaptraffic.info.json": "9c6df28cd0c77616b5d839822e9ba0b1a74b20975fe8a66fefa5fd49554abd36",
+  "courses/r49-gaptraffic.json": "023092b0528243c0f7f93de6504caa507963348431ac702a98affe28f051365d",
+  "courses/r50-buoys.info.json": "cab82a1bf3b37fd9f89d556589b2248f3b58f9779289c4530f8451156101ff9c",
+  "courses/r50-buoys.json": "25dac35ad22f940c9ad996cc93c0b1f414099c4bf278ebb66917e58b42e7c501",
+  "courses/r51-buoys.info.json": "83d3f84843a178f2d1836b908f74b3df92d76888e4ba55acee20820b59b080b8",
+  "courses/r51-buoys.json": "82272dddc108a8ae57ea3b7abc8bc34dbc46db75eba8cee5a06a0d499375ecce",
+  "courses/r52-buoys.info.json": "d412fa182dc31d23317fb3945670c9638474bd643e219c49863101ad835827e3",
+  "courses/r52-buoys.json": "a70b774fdf01cd51ee0071705e082dcb89261a73b7a2f48bda170c5fefd1df0d",
+  "courses/r53-buoys.info.json": "96acaa6a1a91c5126f9b8d8b614141f87b0ecd189d536c4252b59763af06858c",
+  "courses/r53-buoys.json": "a9be952e1118d3273528d9bb3b2cac3323a2fe52e3fbc59828f505332ef24bcc",
+  "courses/r54-buoys.info.json": "e54b1d6f9b24bd0079b2df58566ba9357bacd5e4e5a273fcd17acd76b1df2efb",
+  "courses/r54-buoys.json": "6377eb537bb5e80498d00924220da63ef1f6157d902609ffbeaa50d6f0d1e0ab",
+  "courses/r55-buoys.info.json": "5dbc8db2c5ce441f08fb94a65738166d32d79ee1d6fc74cb1eb21dc969b38e62",
+  "courses/r55-buoys.json": "bce01289fc93d7f8701a410b7400e119e4907d8e6be5dec734f0612d236fe790",
+  "courses/r56-buoys.info.json": "b71ca24570157f91550601fd90783cabc7e0067d430a7cf67594087830dd8662",
+  "courses/r56-buoys.json": "99148bd4a03d405ee03dc41c525a522c7e42cff5350bb3fc26e6d905e5ac356c",
+  "courses/r57-buoys.info.json": "e7fa2485d9ca589f9772c9b9bccd348ff5b10aa5de7be36d1de40a4dd64c450f",
+  "courses/r57-buoys.json": "bcd23324313d4e467d25feb5f7721be094c3f586dd28b0f45a2796ba1479666c",
+  "courses/r58-buoys.info.json": "b7284f6e409e7093beb53e80b33cfb108f0eb95191824b8932915c282f63ffea",
+  "courses/r58-buoys.json": "ddaf663f1538a5bc3fa444f8283399687fbf76dda38885779d5e6544f93b7c81",
+  "courses/r59-buoys.info.json": "08ec831861cbcf5a8ca811ebcc327e8147593a1ecd9f637d29e027fc08b162f7",
+  "courses/r59-buoys.json": "816b50832c9201d604ddb032849e1750e9eae296173f067716eefc186ea1e4c0",
+  "courses/r60-passage.info.json": "04001290885e35c1e2433047340666d13a8582e523b31dcebd29be8818e14689",
+  "courses/r60-passage.json": "dd5f7f0c3ab9bffa300c86f90fb4ccfaae3f3eb58f1caee4430cc760af5d6cd7",
+  "courses/r61-passage.info.json": "cf4c778f333e5e2b4c3e66d71576d0f41b974b82d2f1f5b11ada5e35ec50e44f",
+  "courses/r61-passage.json": "fdb73bcd6b31f04cfbf935af534835cf6a65e845ad7d14b6e529808a98f497ae",
+  "courses/r62-passage.info.json": "1716794017ddacfb0d0acdcb9ec7274835c2287b95cabcc10fc5b2ed60933691",
+  "courses/r62-passage.json": "6dfdfe6ef8c3bfbe12a163dc514d932860ca5f0b333660718cc2946486b845bf",
+  "courses/r63-passage.info.json": "de2fbce2af91252e2c9c0958ff6558c3ac9caee2d44b4ae3d25be11242a96ca7",
+  "courses/r63-passage.json": "03731a0e50eb3da01acec873bc6d773312ce26cc232b808a29d90823ac83aa95",
+  "courses/r64-passage.info.json": "8a55d99e98ff66745d03ce8debd1c043de36980914cc95ec1b3b3d71e20ab1bb",
+  "courses/r64-passage.json": "3315decd7b7329363f63a58fb75ab3772d7f52c763ed3155e4463603ab48fe99",
+  "courses/r65-passage.info.json": "13e39b18f8d8d05353174abd5538a2d3adc903b5e92569894aa4c7ce6748a730",
+  "courses/r65-passage.json": "cbb6b5aee69bb67f55d5ba224b3a44ad7c223ad4afb867746633c217084f3bb9",
+  "courses/r66-passage.info.json": "9a9fc042e25fc1e8399a58c42ef6e122c3bcbe1fcb0103026d4be16cbdfdf796",
+  "courses/r66-passage.json": "29d1bfab5251ae7b3de7afae1c1f83e480476be91e4d82c2ab70405ab9a94ea0",
+  "courses/r67-passage.info.json": "c9c9223d127cdc9646a8e66cc20aa40ade0f3fa31395b29a1fbab36fbfdeabff",
+  "courses/r67-passage.json": "0c5fced4851c24ff3e5804e6b363aae86c461935da099bd9517972897e6b5b26",
+  "courses/r68-passage.info.json": "540547707058206e4f0d5058fee448c799976c1480bfd32e6289b30be3b93da4",
+  "courses/r68-passage.json": "81456b12d9af7e84377c3e77626a6fbf87c1b98081ca7ce266450eeebc60526d",
+  "courses/r69-passage.info.json": "39bbb245c0ae630dad2493c6ed911708f341c91d1a24c3112bb592fda1cf8db2",
+  "courses/r69-passage.json": "11b71bcb275e5156dcc8c8bdc249d21fdef1d62c44836692bc6726a548a4c46d",
+  "courses/r70-benddock.info.json": "075fa9e074abce24fee0bba08e1b74f50ca218c4f1761b540db243b7812d93c4",
+  "courses/r70-benddock.json": "e4a852ca2edaf9e514f41d550b333dd2d625c8b11d6b3511de61f05a5bdcca0c",
+  "courses/r71-benddock.info.json": "cde8f3752f3e10ba45f9bf410f95b0eb2b76d47d91336d9df639c20be5bbb93d",
+  "courses/r71-benddock.json": "d07db75345327aca0c4d6515b80bb282211b2d64c5bf8c97b2188418bcc6236d",
+  "courses/r72-benddock.info.json": "65ee0063ddf6c4f75ca0c6fb7d992e47c82fa392cbc1dff9e6229587ed9d830a",
+  "courses/r72-benddock.json": "9ac45b4ae389cbb9808e6017a8fee17c6ee294db0b580e0442eb34987c2dc9b4",
+  "courses/r73-benddock.info.json": "2c810d43e7cd631f798bb54bc29d48a38ce6140eeea45cc5585c753bf081e0df",
+  "courses/r73-benddock.json": "f07ad9016208d0350e046370d575161068af9bf3dafe94c2c8e61622cd41e42e",
+  "courses/r74-benddock.info.json": "4a7a1859ffce7ca7e7e072b90b59cc4301ae25a2252ffdc630a88b4b495f8041",
+  "courses/r74-benddock.json": "2aa4075989f7cc98c788785664f2beba454554141e798f7618b01f2659d31dd9",
+  "courses/r75-benddock.info.json": "17e1f25a37d604e6e82ae425b302b9a486e8755b99c5076c6d4e16290e45e8c7",
+  "courses/r75-benddock.json": "0c82479347aa1294b427484dc2a6b826845859e08eb97db59736a8ec52851cfb",
+  "courses/r76-benddock.info.json": "0eea5f1f61122518d9bf0d073a7e12b948ad8be9e441621f278e99f37887da96",
+  "courses/r76-benddock.json": "c306a3a20bb48154c0e9606918e7c44fe163a6fbdefe332d361a30214293c4a2",
+  "courses/r77-benddock.info.json": "13c4c263b3614100501eaa798a13f26b080fbd8ad519d6d22196fcfa7f9729a3",
+  "courses/r77-benddock.json": "e9ea3617706717da9c7bbd13fd7b9b6963f95e9b2de599aaddcbdec6921be9d0",
+  "courses/r78-benddock.info.json": "76bca7394b31b3729a28e2b23583bb5cc1d75fd75794c170bfd87634c1ec9069",
+  "courses/r78-benddock.json": "a8099d1128703174303dc83be5ba88081c56fd6043a5d06d77381912eaf8062f",
+  "courses/r79-benddock.info.json": "480bee55cbe6671d38ce4f41b163b7f83280f18f531dc3ec6603cd02001aa4eb",
+  "courses/r79-benddock.json": "4e078e4ea33116c5b377328e5c7afd463d4ba1c989caaab5577ec991d701c14a"
+ },
+ "manifest": [
+  {
+   "name": "r00-crossing",
+   "family": "crossing",
+   "index": 0,
+   "attempt": 0,
+   "episode_seed": 2026102902,
+   "sha256": "33a9789ee784d8650c8117d8d3ac8078ea1b0c3d8e51c3413e7eb8b72f8abd6b",
+   "reference": {
+    "L_star": 268.86,
+    "T_star": 135.68,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 1.5,
+    "phase": -6.0,
+    "gap": 4.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 0,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r01-crossing",
+   "family": "crossing",
+   "index": 1,
+   "attempt": 0,
+   "episode_seed": 2026103911,
+   "sha256": "313e0394a8cc8a515359613dba0c3362e773a60a16f36f994264ab6aabcecb7e",
+   "reference": {
+    "L_star": 267.0,
+    "T_star": 134.75,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 2.0,
+    "phase": -2.0,
+    "gap": 4.5,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 0,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r02-crossing",
+   "family": "crossing",
+   "index": 2,
+   "attempt": 0,
+   "episode_seed": 2026104920,
+   "sha256": "a9a45b0ba6846b965c69d5f641f4bd675b43621c984e086a77cfa325e74a0b1b",
+   "reference": {
+    "L_star": 267.0,
+    "T_star": 134.75,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 2.5,
+    "phase": 0.0,
+    "gap": 5.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 0,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r03-crossing",
+   "family": "crossing",
+   "index": 3,
+   "attempt": 0,
+   "episode_seed": 2026105929,
+   "sha256": "e31bf495c0a7d7d6fdc614bf75a97ae420d7ad23b0d30a6eb863cac0f257457c",
+   "reference": {
+    "L_star": 267.91,
+    "T_star": 135.21,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 2.5,
+    "phase": 2.0,
+    "gap": 6.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 0,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r04-crossing",
+   "family": "crossing",
+   "index": 4,
+   "attempt": 0,
+   "episode_seed": 2026106938,
+   "sha256": "d4a2e84aa1f809f25d6f46455b1923b5221375161719c5f2bbfced29f0016fe6",
+   "reference": {
+    "L_star": 268.04,
+    "T_star": 135.27,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 2.0,
+    "phase": 6.0,
+    "gap": 8.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 0,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r05-crossing",
+   "family": "crossing",
+   "index": 5,
+   "attempt": 0,
+   "episode_seed": 2026107947,
+   "sha256": "9245fd9e8be941f4db37abc7bd382094ef496cbb450aacf6a4eaaff9f5ef2cb9",
+   "reference": {
+    "L_star": 267.41,
+    "T_star": 134.96,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 1.5,
+    "phase": -6.0,
+    "gap": 4.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 0,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r06-crossing",
+   "family": "crossing",
+   "index": 6,
+   "attempt": 0,
+   "episode_seed": 2026108956,
+   "sha256": "229671ce23e6f72b552ddf33b8b607077b4ffe792179532ff0900b716e248f27",
+   "reference": {
+    "L_star": 268.24,
+    "T_star": 135.37,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 2.0,
+    "phase": -2.0,
+    "gap": 4.5,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 0,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r07-crossing",
+   "family": "crossing",
+   "index": 7,
+   "attempt": 0,
+   "episode_seed": 2026109965,
+   "sha256": "7755ebce6f629a3dfd5ef475e70bde927567b2b359dcfb7e3a53458a68afed9c",
+   "reference": {
+    "L_star": 267.83,
+    "T_star": 135.16,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 2.5,
+    "phase": 0.0,
+    "gap": 5.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 0,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r08-crossing",
+   "family": "crossing",
+   "index": 8,
+   "attempt": 0,
+   "episode_seed": 2026110974,
+   "sha256": "16b16f6873e1a7f48bf862a10f8004a0be456c3b79c5c60138f95ac5d6631c1e",
+   "reference": {
+    "L_star": 267.41,
+    "T_star": 134.96,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 2.5,
+    "phase": 2.0,
+    "gap": 6.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 0,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r09-crossing",
+   "family": "crossing",
+   "index": 9,
+   "attempt": 0,
+   "episode_seed": 2026111983,
+   "sha256": "aeace0550b1142510ed7b024fc9d77a9c6ce532740e5d9b7ab5a1b10ab318aaf",
+   "reference": {
+    "L_star": 267.41,
+    "T_star": 134.96,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 2.0,
+    "phase": 6.0,
+    "gap": 8.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 0,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r10-headon",
+   "family": "headon",
+   "index": 0,
+   "attempt": 0,
+   "episode_seed": 2026112992,
+   "sha256": "8d9cdd0ec2446dd6fa735e5ad3cbc9a608fe442d97119becd75e21ecacc91969",
+   "reference": {
+    "L_star": 276.41,
+    "T_star": 139.45,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 1.5,
+    "phase": -6.0,
+    "gap": 4.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 3,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r11-headon",
+   "family": "headon",
+   "index": 1,
+   "attempt": 0,
+   "episode_seed": 2026114001,
+   "sha256": "c698ed625b6d33b40a67038c0012b56dff80a58d8fea9ebbd5cc4a91c493415d",
+   "reference": {
+    "L_star": 275.99,
+    "T_star": 139.25,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 2.0,
+    "phase": -2.0,
+    "gap": 4.5,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 3,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r12-headon",
+   "family": "headon",
+   "index": 2,
+   "attempt": 0,
+   "episode_seed": 2026115010,
+   "sha256": "56a276f8517498191a76ebb417e5149ad3c254803f1b169cf1b8e321eecb53ad",
+   "reference": {
+    "L_star": 275.99,
+    "T_star": 139.25,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 2.5,
+    "phase": 0.0,
+    "gap": 5.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 3,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r13-headon",
+   "family": "headon",
+   "index": 3,
+   "attempt": 0,
+   "episode_seed": 2026116019,
+   "sha256": "8f83986ee72f6ae602c9ea9578cd7151402c40cf44e16264b36093246bee9486",
+   "reference": {
+    "L_star": 275.99,
+    "T_star": 139.25,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 2.5,
+    "phase": 2.0,
+    "gap": 6.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 3,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r14-headon",
+   "family": "headon",
+   "index": 4,
+   "attempt": 0,
+   "episode_seed": 2026117028,
+   "sha256": "763b5efdb8f17aae97576d4fb3b25e8bb9de2814a903e16b8bac5fe491111fb5",
+   "reference": {
+    "L_star": 275.99,
+    "T_star": 139.25,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 2.0,
+    "phase": 6.0,
+    "gap": 8.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 3,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r15-headon",
+   "family": "headon",
+   "index": 5,
+   "attempt": 0,
+   "episode_seed": 2026118037,
+   "sha256": "6bf58d4e7dba49a635aa176bee180e50107fb9265894991ffd6fc3e7bfd9bb96",
+   "reference": {
+    "L_star": 276.82,
+    "T_star": 139.66,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 1.5,
+    "phase": -6.0,
+    "gap": 4.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 3,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r16-headon",
+   "family": "headon",
+   "index": 6,
+   "attempt": 0,
+   "episode_seed": 2026119046,
+   "sha256": "088d9c74563084d65bba4cbd6a74a8f169d46730c841dabdbe5301d39a88beee",
+   "reference": {
+    "L_star": 275.58,
+    "T_star": 139.04,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 2.0,
+    "phase": -2.0,
+    "gap": 4.5,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 3,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r17-headon",
+   "family": "headon",
+   "index": 7,
+   "attempt": 0,
+   "episode_seed": 2026120055,
+   "sha256": "1ab8c5871831889128f3023a11ec1607168cbb78ddda03039d24828b439cf361",
+   "reference": {
+    "L_star": 277.23,
+    "T_star": 139.87,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 2.5,
+    "phase": 0.0,
+    "gap": 5.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 3,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r18-headon",
+   "family": "headon",
+   "index": 8,
+   "attempt": 0,
+   "episode_seed": 2026121064,
+   "sha256": "7cd86430c64264d4d8d2165dd79503a5d0a369d3e7a204b64deccbf176378a38",
+   "reference": {
+    "L_star": 276.82,
+    "T_star": 139.66,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 2.5,
+    "phase": 2.0,
+    "gap": 6.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 3,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r19-headon",
+   "family": "headon",
+   "index": 9,
+   "attempt": 0,
+   "episode_seed": 2026122073,
+   "sha256": "38a4e5315180424437da69fe0661628bc057a37efbf49b40cb71dfcbf985af5a",
+   "reference": {
+    "L_star": 276.82,
+    "T_star": 139.66,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 2.0,
+    "phase": 6.0,
+    "gap": 8.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 3,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r20-overtaking",
+   "family": "overtaking",
+   "index": 0,
+   "attempt": 0,
+   "episode_seed": 2026123082,
+   "sha256": "928c8fc55f99dd94e519548e54c7d577156b44e68bd11f5d9709a4866072875c",
+   "reference": {
+    "L_star": 276.41,
+    "T_star": 139.45,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 0.5,
+    "phase": -6.0,
+    "gap": 4.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 3,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r21-overtaking",
+   "family": "overtaking",
+   "index": 1,
+   "attempt": 0,
+   "episode_seed": 2026124091,
+   "sha256": "211465c4a3eec6c02ab024973d8add77a55edcfcde9ae5b28445fe5f1a55a72b",
+   "reference": {
+    "L_star": 275.16,
+    "T_star": 138.83,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 1.0,
+    "phase": -2.0,
+    "gap": 4.5,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 3,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r22-overtaking",
+   "family": "overtaking",
+   "index": 2,
+   "attempt": 0,
+   "episode_seed": 2026125100,
+   "sha256": "719ee1a7a7fd4f21b3dd49e7955fc94520efd2fd7e934b4db19547467a674aa7",
+   "reference": {
+    "L_star": 276.41,
+    "T_star": 139.45,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 1.5,
+    "phase": 0.0,
+    "gap": 5.0,
+    "removed": 0,
+    "repairs": [
+     "L8",
+     "L8",
+     "L8",
+     "L8",
+     "L8"
+    ]
+   },
+   "rejections": [],
+   "bodies": 3,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r23-overtaking",
+   "family": "overtaking",
+   "index": 3,
+   "attempt": 0,
+   "episode_seed": 2026126109,
+   "sha256": "fd730c8c1359a8897f97d6d36c5d7c554f510df35c20b2d1baeb41c35a5043ce",
+   "reference": {
+    "L_star": 275.58,
+    "T_star": 139.04,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 2.5,
+    "phase": 2.0,
+    "gap": 6.0,
+    "removed": 0,
+    "repairs": [
+     "L8"
+    ]
+   },
+   "rejections": [],
+   "bodies": 3,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r24-overtaking",
+   "family": "overtaking",
+   "index": 4,
+   "attempt": 0,
+   "episode_seed": 2026127118,
+   "sha256": "65c0fdcda4c846e70a5e46ad917ee2dd2ac173925a2eeaa3fef57ccebcc441db",
+   "reference": {
+    "L_star": 277.23,
+    "T_star": 139.87,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 2.5,
+    "phase": 6.0,
+    "gap": 8.0,
+    "removed": 0,
+    "repairs": [
+     "L8"
+    ]
+   },
+   "rejections": [],
+   "bodies": 3,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r25-overtaking",
+   "family": "overtaking",
+   "index": 5,
+   "attempt": 0,
+   "episode_seed": 2026128127,
+   "sha256": "22632b31fc7ae77383dbbff5b92e321d1aedbe05b119c7b4528669d8193a9628",
+   "reference": {
+    "L_star": 276.41,
+    "T_star": 139.45,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 0.5,
+    "phase": -6.0,
+    "gap": 4.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 3,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r26-overtaking",
+   "family": "overtaking",
+   "index": 6,
+   "attempt": 0,
+   "episode_seed": 2026129136,
+   "sha256": "a42b67e826831930c74976f50b947d79811b9efd157e7143dad9653345370e77",
+   "reference": {
+    "L_star": 277.23,
+    "T_star": 139.87,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 1.0,
+    "phase": -2.0,
+    "gap": 4.5,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 3,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r27-overtaking",
+   "family": "overtaking",
+   "index": 7,
+   "attempt": 0,
+   "episode_seed": 2026130145,
+   "sha256": "30ce28f40e0e1f75f55f7cac0e07043c618cd0cd39fce3912ec01a04b0db6d38",
+   "reference": {
+    "L_star": 275.16,
+    "T_star": 138.83,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 1.5,
+    "phase": 0.0,
+    "gap": 5.0,
+    "removed": 0,
+    "repairs": [
+     "L8",
+     "L8",
+     "L8",
+     "L8",
+     "L8"
+    ]
+   },
+   "rejections": [],
+   "bodies": 3,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r28-overtaking",
+   "family": "overtaking",
+   "index": 8,
+   "attempt": 0,
+   "episode_seed": 2026131154,
+   "sha256": "9a4db84467e66c517be761724e436e7b09df5c788b53bf24c033969222c96655",
+   "reference": {
+    "L_star": 277.23,
+    "T_star": 139.87,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 2.5,
+    "phase": 2.0,
+    "gap": 6.0,
+    "removed": 0,
+    "repairs": [
+     "L8"
+    ]
+   },
+   "rejections": [],
+   "bodies": 3,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r29-overtaking",
+   "family": "overtaking",
+   "index": 9,
+   "attempt": 0,
+   "episode_seed": 2026132163,
+   "sha256": "2c5b126c0bd09b0c0fcf6f74ccb7a12a54f433e39d070e339fd8b430cdcb3665",
+   "reference": {
+    "L_star": 276.82,
+    "T_star": 139.66,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 2.5,
+    "phase": 6.0,
+    "gap": 8.0,
+    "removed": 0,
+    "repairs": [
+     "L8"
+    ]
+   },
+   "rejections": [],
+   "bodies": 3,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r30-berth",
+   "family": "berth",
+   "index": 0,
+   "attempt": 0,
+   "episode_seed": 2026133172,
+   "sha256": "d3fa6c75736d5a07ac349ec5b50c5ac011e23ae3ae146b36aee3347d1f4c69b4",
+   "reference": {
+    "L_star": 307.89,
+    "T_star": 155.19,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 1.5,
+    "phase": -6.0,
+    "gap": 4.0,
+    "removed": 0,
+    "repairs": [
+     "L8",
+     "L8",
+     "L8",
+     "L8",
+     "L8",
+     "L8",
+     "L8",
+     "L8"
+    ]
+   },
+   "rejections": [],
+   "bodies": 1,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r31-berth",
+   "family": "berth",
+   "index": 1,
+   "attempt": 0,
+   "episode_seed": 2026134181,
+   "sha256": "cfe127082ec169d9d46cb6fe1a63afcc89c9815472c5ba7b902e39f1eaf5e9a5",
+   "reference": {
+    "L_star": 309.96,
+    "T_star": 156.23,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 2.0,
+    "phase": -2.0,
+    "gap": 4.5,
+    "removed": 0,
+    "repairs": [
+     "L8",
+     "L8",
+     "L8"
+    ]
+   },
+   "rejections": [],
+   "bodies": 1,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r32-berth",
+   "family": "berth",
+   "index": 2,
+   "attempt": 0,
+   "episode_seed": 2026135190,
+   "sha256": "580a234824a7151dfb1dbbfb805e0d1c1919b1ed99ca4130af926475bba43913",
+   "reference": {
+    "L_star": 309.13,
+    "T_star": 155.81,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 2.5,
+    "phase": 0.0,
+    "gap": 5.0,
+    "removed": 0,
+    "repairs": [
+     "L8"
+    ]
+   },
+   "rejections": [],
+   "bodies": 1,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r33-berth",
+   "family": "berth",
+   "index": 3,
+   "attempt": 0,
+   "episode_seed": 2026136199,
+   "sha256": "4fba440fa0b879667c23c143a993e38507a47219690fdb01bb545fd83e98932d",
+   "reference": {
+    "L_star": 307.06,
+    "T_star": 154.78,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 2.5,
+    "phase": 2.0,
+    "gap": 6.0,
+    "removed": 0,
+    "repairs": [
+     "L3",
+     "L8"
+    ]
+   },
+   "rejections": [],
+   "bodies": 1,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r34-berth",
+   "family": "berth",
+   "index": 4,
+   "attempt": 0,
+   "episode_seed": 2026137208,
+   "sha256": "72715e29ce43a343d0392157fbdc79b64744bf2da485f5faca387f894d974b37",
+   "reference": {
+    "L_star": 308.3,
+    "T_star": 155.4,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 2.0,
+    "phase": 6.0,
+    "gap": 8.0,
+    "removed": 0,
+    "repairs": [
+     "L8",
+     "L8",
+     "L8"
+    ]
+   },
+   "rejections": [],
+   "bodies": 1,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r35-berth",
+   "family": "berth",
+   "index": 5,
+   "attempt": 0,
+   "episode_seed": 2026138217,
+   "sha256": "1cf4095a77fb22377e573d69d7b6263d70c7febad120ee15868c26097d92dae3",
+   "reference": {
+    "L_star": 309.54,
+    "T_star": 156.02,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 1.5,
+    "phase": -6.0,
+    "gap": 4.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 1,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r36-berth",
+   "family": "berth",
+   "index": 6,
+   "attempt": 0,
+   "episode_seed": 2026139226,
+   "sha256": "b521bcae35987c5f04544c2b8b0dc874beb9d222ff93f13a830afc1b885f996d",
+   "reference": {
+    "L_star": 309.96,
+    "T_star": 156.23,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 2.0,
+    "phase": -2.0,
+    "gap": 4.5,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 1,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r37-berth",
+   "family": "berth",
+   "index": 7,
+   "attempt": 0,
+   "episode_seed": 2026140235,
+   "sha256": "0f722d7af07bd719e7367aae62c3d681998f053776f0fe2dcfb26fdbb21d2f17",
+   "reference": {
+    "L_star": 307.89,
+    "T_star": 155.19,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 2.5,
+    "phase": 0.0,
+    "gap": 5.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 1,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r38-berth",
+   "family": "berth",
+   "index": 8,
+   "attempt": 0,
+   "episode_seed": 2026141244,
+   "sha256": "25bba9ce4609b22ba976e32b6b76df706b28fe0cd746a990ef63c2c3536cdca4",
+   "reference": {
+    "L_star": 306.64,
+    "T_star": 154.57,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 2.5,
+    "phase": 2.0,
+    "gap": 6.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 1,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r39-berth",
+   "family": "berth",
+   "index": 9,
+   "attempt": 0,
+   "episode_seed": 2026142253,
+   "sha256": "834b2616183e98d8521c0fd817c9b31fbae10b503df5b29e3256bdb88659ccef",
+   "reference": {
+    "L_star": 307.89,
+    "T_star": 155.19,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 2.0,
+    "phase": 6.0,
+    "gap": 8.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 1,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r40-gaptraffic",
+   "family": "gaptraffic",
+   "index": 0,
+   "attempt": 0,
+   "episode_seed": 2026143262,
+   "sha256": "0e7a4472cc3193c6cadaac6d5283f24057e7895a06d3391435fea439e29afa14",
+   "reference": {
+    "L_star": 267.0,
+    "T_star": 134.75,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 1.5,
+    "phase": -6.0,
+    "gap": 4.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 2,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r41-gaptraffic",
+   "family": "gaptraffic",
+   "index": 1,
+   "attempt": 0,
+   "episode_seed": 2026144271,
+   "sha256": "2ac6f0d0e9c92d116ff30734959270ff2d0e5e2e0c147cfff02b9bfd73344122",
+   "reference": {
+    "L_star": 268.04,
+    "T_star": 135.27,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 2.0,
+    "phase": -2.0,
+    "gap": 4.5,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 2,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r42-gaptraffic",
+   "family": "gaptraffic",
+   "index": 2,
+   "attempt": 0,
+   "episode_seed": 2026145280,
+   "sha256": "ab9ec1e910281d00468e8e050874fc1f5715500b66815d2ad923d6d73fd1fdc0",
+   "reference": {
+    "L_star": 267.83,
+    "T_star": 135.16,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 2.5,
+    "phase": 0.0,
+    "gap": 5.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 2,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r43-gaptraffic",
+   "family": "gaptraffic",
+   "index": 3,
+   "attempt": 0,
+   "episode_seed": 2026146289,
+   "sha256": "52f0ff5473deb09bdd653acec60c9814454a63b614b98f7928082bf1e86b91b5",
+   "reference": {
+    "L_star": 268.74,
+    "T_star": 135.62,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 2.5,
+    "phase": 2.0,
+    "gap": 6.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 2,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r44-gaptraffic",
+   "family": "gaptraffic",
+   "index": 4,
+   "attempt": 0,
+   "episode_seed": 2026147298,
+   "sha256": "d4f3dcd962df4b884e4a57f9dc247ca19d0a94f213b9518708ef31fe1515f978",
+   "reference": {
+    "L_star": 268.24,
+    "T_star": 135.37,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 2.0,
+    "phase": 6.0,
+    "gap": 8.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 2,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r45-gaptraffic",
+   "family": "gaptraffic",
+   "index": 5,
+   "attempt": 0,
+   "episode_seed": 2026148307,
+   "sha256": "a6ed5e52a8aa3653e026cc65ff12f88c4e331c02818d7293625134aaa8cd4bef",
+   "reference": {
+    "L_star": 268.04,
+    "T_star": 135.27,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 1.5,
+    "phase": -6.0,
+    "gap": 4.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 2,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r46-gaptraffic",
+   "family": "gaptraffic",
+   "index": 6,
+   "attempt": 0,
+   "episode_seed": 2026149316,
+   "sha256": "3a9138664030ceddfdf849b1e7ff5a28e9946d117304a301e583ed7efa5ae669",
+   "reference": {
+    "L_star": 267.91,
+    "T_star": 135.21,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 2.0,
+    "phase": -2.0,
+    "gap": 4.5,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 2,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r47-gaptraffic",
+   "family": "gaptraffic",
+   "index": 7,
+   "attempt": 0,
+   "episode_seed": 2026150325,
+   "sha256": "d50032b53a01ca43b515c73d6e6d87997ef524c8ef656990045fd88a91e8d578",
+   "reference": {
+    "L_star": 268.24,
+    "T_star": 135.37,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 2.5,
+    "phase": 0.0,
+    "gap": 5.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 2,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r48-gaptraffic",
+   "family": "gaptraffic",
+   "index": 8,
+   "attempt": 0,
+   "episode_seed": 2026151334,
+   "sha256": "390faba2bb0a673032e25851c7e4ee194c716549bad3db5b0b49a2636566aaf7",
+   "reference": {
+    "L_star": 267.41,
+    "T_star": 134.96,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 2.5,
+    "phase": 2.0,
+    "gap": 6.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 2,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r49-gaptraffic",
+   "family": "gaptraffic",
+   "index": 9,
+   "attempt": 0,
+   "episode_seed": 2026152343,
+   "sha256": "023092b0528243c0f7f93de6504caa507963348431ac702a98affe28f051365d",
+   "reference": {
+    "L_star": 267.41,
+    "T_star": 134.96,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 1
+   },
+   "metadata": {
+    "speed": 2.0,
+    "phase": 6.0,
+    "gap": 8.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 2,
+   "buoys": 0,
+   "lanes": 1
+  },
+  {
+   "name": "r50-buoys",
+   "family": "buoys",
+   "index": 0,
+   "attempt": 0,
+   "episode_seed": 2026153352,
+   "sha256": "25dac35ad22f940c9ad996cc93c0b1f414099c4bf278ebb66917e58b42e7c501",
+   "reference": {
+    "L_star": 272.47,
+    "T_star": 137.49,
+    "C_star": 9.926,
+    "n_wp": 3,
+    "lanes": 0
+   },
+   "metadata": {
+    "speed": 1.5,
+    "phase": -6.0,
+    "gap": 4.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 39,
+   "buoys": 33,
+   "lanes": 0
+  },
+  {
+   "name": "r51-buoys",
+   "family": "buoys",
+   "index": 1,
+   "attempt": 0,
+   "episode_seed": 2026154361,
+   "sha256": "82272dddc108a8ae57ea3b7abc8bc34dbc46db75eba8cee5a06a0d499375ecce",
+   "reference": {
+    "L_star": 271.64,
+    "T_star": 137.07,
+    "C_star": 9.508,
+    "n_wp": 3,
+    "lanes": 0
+   },
+   "metadata": {
+    "speed": 2.0,
+    "phase": -2.0,
+    "gap": 4.5,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 39,
+   "buoys": 33,
+   "lanes": 0
+  },
+  {
+   "name": "r52-buoys",
+   "family": "buoys",
+   "index": 2,
+   "attempt": 0,
+   "episode_seed": 2026155370,
+   "sha256": "a70b774fdf01cd51ee0071705e082dcb89261a73b7a2f48bda170c5fefd1df0d",
+   "reference": {
+    "L_star": 273.3,
+    "T_star": 137.9,
+    "C_star": 9.505,
+    "n_wp": 3,
+    "lanes": 0
+   },
+   "metadata": {
+    "speed": 2.5,
+    "phase": 0.0,
+    "gap": 5.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 39,
+   "buoys": 33,
+   "lanes": 0
+  },
+  {
+   "name": "r53-buoys",
+   "family": "buoys",
+   "index": 3,
+   "attempt": 0,
+   "episode_seed": 2026156379,
+   "sha256": "a9be952e1118d3273528d9bb3b2cac3323a2fe52e3fbc59828f505332ef24bcc",
+   "reference": {
+    "L_star": 273.71,
+    "T_star": 138.11,
+    "C_star": 9.666,
+    "n_wp": 3,
+    "lanes": 0
+   },
+   "metadata": {
+    "speed": 2.5,
+    "phase": 2.0,
+    "gap": 6.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 39,
+   "buoys": 33,
+   "lanes": 0
+  },
+  {
+   "name": "r54-buoys",
+   "family": "buoys",
+   "index": 4,
+   "attempt": 0,
+   "episode_seed": 2026157388,
+   "sha256": "6377eb537bb5e80498d00924220da63ef1f6157d902609ffbeaa50d6f0d1e0ab",
+   "reference": {
+    "L_star": 273.09,
+    "T_star": 137.8,
+    "C_star": 9.625,
+    "n_wp": 3,
+    "lanes": 0
+   },
+   "metadata": {
+    "speed": 2.0,
+    "phase": 6.0,
+    "gap": 8.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 39,
+   "buoys": 33,
+   "lanes": 0
+  },
+  {
+   "name": "r55-buoys",
+   "family": "buoys",
+   "index": 5,
+   "attempt": 0,
+   "episode_seed": 2026158397,
+   "sha256": "bce01289fc93d7f8701a410b7400e119e4907d8e6be5dec734f0612d236fe790",
+   "reference": {
+    "L_star": 546.02,
+    "T_star": 274.26,
+    "C_star": 10.0,
+    "n_wp": 6,
+    "lanes": 0
+   },
+   "metadata": {
+    "speed": 1.5,
+    "phase": -6.0,
+    "gap": 4.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 71,
+   "buoys": 65,
+   "lanes": 0
+  },
+  {
+   "name": "r56-buoys",
+   "family": "buoys",
+   "index": 6,
+   "attempt": 0,
+   "episode_seed": 2026159406,
+   "sha256": "99148bd4a03d405ee03dc41c525a522c7e42cff5350bb3fc26e6d905e5ac356c",
+   "reference": {
+    "L_star": 542.12,
+    "T_star": 272.31,
+    "C_star": 9.767,
+    "n_wp": 6,
+    "lanes": 0
+   },
+   "metadata": {
+    "speed": 2.0,
+    "phase": -2.0,
+    "gap": 4.5,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 70,
+   "buoys": 64,
+   "lanes": 0
+  },
+  {
+   "name": "r57-buoys",
+   "family": "buoys",
+   "index": 7,
+   "attempt": 0,
+   "episode_seed": 2026160415,
+   "sha256": "bcd23324313d4e467d25feb5f7721be094c3f586dd28b0f45a2796ba1479666c",
+   "reference": {
+    "L_star": 546.84,
+    "T_star": 274.67,
+    "C_star": 10.0,
+    "n_wp": 6,
+    "lanes": 0
+   },
+   "metadata": {
+    "speed": 2.5,
+    "phase": 0.0,
+    "gap": 5.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 71,
+   "buoys": 65,
+   "lanes": 0
+  },
+  {
+   "name": "r58-buoys",
+   "family": "buoys",
+   "index": 8,
+   "attempt": 0,
+   "episode_seed": 2026161424,
+   "sha256": "ddaf663f1538a5bc3fa444f8283399687fbf76dda38885779d5e6544f93b7c81",
+   "reference": {
+    "L_star": 541.05,
+    "T_star": 271.77,
+    "C_star": 8.5,
+    "n_wp": 6,
+    "lanes": 0
+   },
+   "metadata": {
+    "speed": 2.5,
+    "phase": 2.0,
+    "gap": 6.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 72,
+   "buoys": 66,
+   "lanes": 0
+  },
+  {
+   "name": "r59-buoys",
+   "family": "buoys",
+   "index": 9,
+   "attempt": 0,
+   "episode_seed": 2026162433,
+   "sha256": "816b50832c9201d604ddb032849e1750e9eae296173f067716eefc186ea1e4c0",
+   "reference": {
+    "L_star": 544.77,
+    "T_star": 273.64,
+    "C_star": 10.0,
+    "n_wp": 6,
+    "lanes": 0
+   },
+   "metadata": {
+    "speed": 2.0,
+    "phase": 6.0,
+    "gap": 8.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 71,
+   "buoys": 65,
+   "lanes": 0
+  },
+  {
+   "name": "r60-passage",
+   "family": "passage",
+   "index": 0,
+   "attempt": 0,
+   "episode_seed": 2026163442,
+   "sha256": "dd5f7f0c3ab9bffa300c86f90fb4ccfaae3f3eb58f1caee4430cc760af5d6cd7",
+   "reference": {
+    "L_star": 279.31,
+    "T_star": 140.9,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 0
+   },
+   "metadata": {
+    "speed": 1.5,
+    "phase": -6.0,
+    "gap": 4.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 4,
+   "buoys": 0,
+   "lanes": 0
+  },
+  {
+   "name": "r61-passage",
+   "family": "passage",
+   "index": 1,
+   "attempt": 0,
+   "episode_seed": 2026164451,
+   "sha256": "fdb73bcd6b31f04cfbf935af534835cf6a65e845ad7d14b6e529808a98f497ae",
+   "reference": {
+    "L_star": 546.9,
+    "T_star": 274.7,
+    "C_star": 10.0,
+    "n_wp": 6,
+    "lanes": 0
+   },
+   "metadata": {
+    "speed": 2.0,
+    "phase": -2.0,
+    "gap": 4.5,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 4,
+   "buoys": 0,
+   "lanes": 0
+  },
+  {
+   "name": "r62-passage",
+   "family": "passage",
+   "index": 2,
+   "attempt": 0,
+   "episode_seed": 2026165460,
+   "sha256": "6dfdfe6ef8c3bfbe12a163dc514d932860ca5f0b333660718cc2946486b845bf",
+   "reference": {
+    "L_star": 294.22,
+    "T_star": 148.36,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 0
+   },
+   "metadata": {
+    "speed": 2.5,
+    "phase": 0.0,
+    "gap": 5.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 4,
+   "buoys": 0,
+   "lanes": 0
+  },
+  {
+   "name": "r63-passage",
+   "family": "passage",
+   "index": 3,
+   "attempt": 0,
+   "episode_seed": 2026166469,
+   "sha256": "03731a0e50eb3da01acec873bc6d773312ce26cc232b808a29d90823ac83aa95",
+   "reference": {
+    "L_star": 565.13,
+    "T_star": 283.81,
+    "C_star": 10.0,
+    "n_wp": 6,
+    "lanes": 0
+   },
+   "metadata": {
+    "speed": 2.5,
+    "phase": 2.0,
+    "gap": 6.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 4,
+   "buoys": 0,
+   "lanes": 0
+  },
+  {
+   "name": "r64-passage",
+   "family": "passage",
+   "index": 4,
+   "attempt": 0,
+   "episode_seed": 2026167478,
+   "sha256": "3315decd7b7329363f63a58fb75ab3772d7f52c763ed3155e4463603ab48fe99",
+   "reference": {
+    "L_star": 309.13,
+    "T_star": 155.81,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 0
+   },
+   "metadata": {
+    "speed": 2.0,
+    "phase": 6.0,
+    "gap": 8.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 4,
+   "buoys": 0,
+   "lanes": 0
+  },
+  {
+   "name": "r65-passage",
+   "family": "passage",
+   "index": 5,
+   "attempt": 0,
+   "episode_seed": 2026168487,
+   "sha256": "cbb6b5aee69bb67f55d5ba224b3a44ad7c223ad4afb867746633c217084f3bb9",
+   "reference": {
+    "L_star": 551.8,
+    "T_star": 277.15,
+    "C_star": 10.0,
+    "n_wp": 6,
+    "lanes": 0
+   },
+   "metadata": {
+    "speed": 1.5,
+    "phase": -6.0,
+    "gap": 4.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 6,
+   "buoys": 0,
+   "lanes": 0
+  },
+  {
+   "name": "r66-passage",
+   "family": "passage",
+   "index": 6,
+   "attempt": 0,
+   "episode_seed": 2026169496,
+   "sha256": "29d1bfab5251ae7b3de7afae1c1f83e480476be91e4d82c2ab70405ab9a94ea0",
+   "reference": {
+    "L_star": 290.07,
+    "T_star": 146.29,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 0
+   },
+   "metadata": {
+    "speed": 2.0,
+    "phase": -2.0,
+    "gap": 4.5,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 6,
+   "buoys": 0,
+   "lanes": 0
+  },
+  {
+   "name": "r67-passage",
+   "family": "passage",
+   "index": 7,
+   "attempt": 0,
+   "episode_seed": 2026170505,
+   "sha256": "0c5fced4851c24ff3e5804e6b363aae86c461935da099bd9517972897e6b5b26",
+   "reference": {
+    "L_star": 557.67,
+    "T_star": 280.09,
+    "C_star": 10.0,
+    "n_wp": 6,
+    "lanes": 0
+   },
+   "metadata": {
+    "speed": 2.5,
+    "phase": 0.0,
+    "gap": 5.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 6,
+   "buoys": 0,
+   "lanes": 0
+  },
+  {
+   "name": "r68-passage",
+   "family": "passage",
+   "index": 8,
+   "attempt": 0,
+   "episode_seed": 2026171514,
+   "sha256": "81456b12d9af7e84377c3e77626a6fbf87c1b98081ca7ce266450eeebc60526d",
+   "reference": {
+    "L_star": 302.5,
+    "T_star": 152.5,
+    "C_star": 10.0,
+    "n_wp": 3,
+    "lanes": 0
+   },
+   "metadata": {
+    "speed": 2.5,
+    "phase": 2.0,
+    "gap": 6.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 6,
+   "buoys": 0,
+   "lanes": 0
+  },
+  {
+   "name": "r69-passage",
+   "family": "passage",
+   "index": 9,
+   "attempt": 0,
+   "episode_seed": 2026172523,
+   "sha256": "11b71bcb275e5156dcc8c8bdc249d21fdef1d62c44836692bc6726a548a4c46d",
+   "reference": {
+    "L_star": 571.76,
+    "T_star": 287.13,
+    "C_star": 10.0,
+    "n_wp": 6,
+    "lanes": 0
+   },
+   "metadata": {
+    "speed": 2.0,
+    "phase": 6.0,
+    "gap": 8.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 6,
+   "buoys": 0,
+   "lanes": 0
+  },
+  {
+   "name": "r70-benddock",
+   "family": "benddock",
+   "index": 0,
+   "attempt": 0,
+   "episode_seed": 2026173532,
+   "sha256": "e4a852ca2edaf9e514f41d550b333dd2d625c8b11d6b3511de61f05a5bdcca0c",
+   "reference": {
+    "L_star": 351.58,
+    "T_star": 177.04,
+    "C_star": 4.494,
+    "n_wp": 4,
+    "lanes": 0
+   },
+   "metadata": {
+    "speed": 1.5,
+    "phase": -6.0,
+    "gap": 4.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 5,
+   "buoys": 4,
+   "lanes": 0
+  },
+  {
+   "name": "r71-benddock",
+   "family": "benddock",
+   "index": 1,
+   "attempt": 0,
+   "episode_seed": 2026174541,
+   "sha256": "d07db75345327aca0c4d6515b80bb282211b2d64c5bf8c97b2188418bcc6236d",
+   "reference": {
+    "L_star": 351.58,
+    "T_star": 177.04,
+    "C_star": 4.389,
+    "n_wp": 4,
+    "lanes": 0
+   },
+   "metadata": {
+    "speed": 2.0,
+    "phase": -2.0,
+    "gap": 4.5,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 5,
+   "buoys": 4,
+   "lanes": 0
+  },
+  {
+   "name": "r72-benddock",
+   "family": "benddock",
+   "index": 2,
+   "attempt": 0,
+   "episode_seed": 2026175550,
+   "sha256": "9ac45b4ae389cbb9808e6017a8fee17c6ee294db0b580e0442eb34987c2dc9b4",
+   "reference": {
+    "L_star": 351.58,
+    "T_star": 177.04,
+    "C_star": 4.498,
+    "n_wp": 4,
+    "lanes": 0
+   },
+   "metadata": {
+    "speed": 2.5,
+    "phase": 0.0,
+    "gap": 5.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 5,
+   "buoys": 4,
+   "lanes": 0
+  },
+  {
+   "name": "r73-benddock",
+   "family": "benddock",
+   "index": 3,
+   "attempt": 0,
+   "episode_seed": 2026176559,
+   "sha256": "f07ad9016208d0350e046370d575161068af9bf3dafe94c2c8e61622cd41e42e",
+   "reference": {
+    "L_star": 351.58,
+    "T_star": 177.04,
+    "C_star": 5.074,
+    "n_wp": 4,
+    "lanes": 0
+   },
+   "metadata": {
+    "speed": 2.5,
+    "phase": 2.0,
+    "gap": 6.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 5,
+   "buoys": 4,
+   "lanes": 0
+  },
+  {
+   "name": "r74-benddock",
+   "family": "benddock",
+   "index": 4,
+   "attempt": 0,
+   "episode_seed": 2026177568,
+   "sha256": "2aa4075989f7cc98c788785664f2beba454554141e798f7618b01f2659d31dd9",
+   "reference": {
+    "L_star": 351.58,
+    "T_star": 177.04,
+    "C_star": 4.377,
+    "n_wp": 4,
+    "lanes": 0
+   },
+   "metadata": {
+    "speed": 2.0,
+    "phase": 6.0,
+    "gap": 8.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 5,
+   "buoys": 4,
+   "lanes": 0
+  },
+  {
+   "name": "r75-benddock",
+   "family": "benddock",
+   "index": 5,
+   "attempt": 0,
+   "episode_seed": 2026178577,
+   "sha256": "0c82479347aa1294b427484dc2a6b826845859e08eb97db59736a8ec52851cfb",
+   "reference": {
+    "L_star": 351.58,
+    "T_star": 177.04,
+    "C_star": 4.333,
+    "n_wp": 4,
+    "lanes": 0
+   },
+   "metadata": {
+    "speed": 1.5,
+    "phase": -6.0,
+    "gap": 4.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 5,
+   "buoys": 4,
+   "lanes": 0
+  },
+  {
+   "name": "r76-benddock",
+   "family": "benddock",
+   "index": 6,
+   "attempt": 0,
+   "episode_seed": 2026179586,
+   "sha256": "c306a3a20bb48154c0e9606918e7c44fe163a6fbdefe332d361a30214293c4a2",
+   "reference": {
+    "L_star": 351.58,
+    "T_star": 177.04,
+    "C_star": 4.976,
+    "n_wp": 4,
+    "lanes": 0
+   },
+   "metadata": {
+    "speed": 2.0,
+    "phase": -2.0,
+    "gap": 4.5,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 5,
+   "buoys": 4,
+   "lanes": 0
+  },
+  {
+   "name": "r77-benddock",
+   "family": "benddock",
+   "index": 7,
+   "attempt": 0,
+   "episode_seed": 2026180595,
+   "sha256": "e9ea3617706717da9c7bbd13fd7b9b6963f95e9b2de599aaddcbdec6921be9d0",
+   "reference": {
+    "L_star": 351.58,
+    "T_star": 177.04,
+    "C_star": 4.891,
+    "n_wp": 4,
+    "lanes": 0
+   },
+   "metadata": {
+    "speed": 2.5,
+    "phase": 0.0,
+    "gap": 5.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 5,
+   "buoys": 4,
+   "lanes": 0
+  },
+  {
+   "name": "r78-benddock",
+   "family": "benddock",
+   "index": 8,
+   "attempt": 0,
+   "episode_seed": 2026181604,
+   "sha256": "a8099d1128703174303dc83be5ba88081c56fd6043a5d06d77381912eaf8062f",
+   "reference": {
+    "L_star": 351.58,
+    "T_star": 177.04,
+    "C_star": 4.822,
+    "n_wp": 4,
+    "lanes": 0
+   },
+   "metadata": {
+    "speed": 2.5,
+    "phase": 2.0,
+    "gap": 6.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 5,
+   "buoys": 4,
+   "lanes": 0
+  },
+  {
+   "name": "r79-benddock",
+   "family": "benddock",
+   "index": 9,
+   "attempt": 0,
+   "episode_seed": 2026182613,
+   "sha256": "4e078e4ea33116c5b377328e5c7afd463d4ba1c989caaab5577ec991d701c14a",
+   "reference": {
+    "L_star": 351.58,
+    "T_star": 177.04,
+    "C_star": 4.498,
+    "n_wp": 4,
+    "lanes": 0
+   },
+   "metadata": {
+    "speed": 2.0,
+    "phase": 6.0,
+    "gap": 8.0,
+    "removed": 0,
+    "repairs": []
+   },
+   "rejections": [],
+   "bodies": 5,
+   "buoys": 4,
+   "lanes": 0
+  }
+ ]
+}

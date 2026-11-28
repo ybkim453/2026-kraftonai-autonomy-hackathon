@@ -1,0 +1,2422 @@
+[
+ {
+  "name": "e00-e-along",
+  "path": "./E1/e00-e-along.json",
+  "seed": 1162395345,
+  "reference": {
+   "L_star": 251.31,
+   "T_star": 126.91,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "E",
+  "sha256": "cd68518967cb4d41469903e3978980017968f9d30017ed1eb12873f9e62e0825",
+  "generation": {
+   "name": "e00-e-along",
+   "tier": "easy",
+   "route": "along",
+   "gen_seed": 34428158,
+   "ep_seed": 1162395345,
+   "attempts": 2,
+   "n_wp": 3,
+   "lanes": 1,
+   "vmax_lane": 0.5758,
+   "n_buoy": 9,
+   "n_pier": 3,
+   "n_moored": 3,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e01-e-along",
+  "path": "./E1/e01-e-along.json",
+  "seed": 714872025,
+  "reference": {
+   "L_star": 255.96,
+   "T_star": 129.23,
+   "C_star": 10.0,
+   "n_wp": 4,
+   "lanes": 0
+  },
+  "family": "E",
+  "sha256": "73a9ee3166434fed4dcc35f16225a46070869093257789c85aa36d4f3b901e3b",
+  "generation": {
+   "name": "e01-e-along",
+   "tier": "easy",
+   "route": "along",
+   "gen_seed": 956247591,
+   "ep_seed": 714872025,
+   "attempts": 1,
+   "n_wp": 4,
+   "lanes": 0,
+   "vmax_lane": 0,
+   "n_buoy": 5,
+   "n_pier": 1,
+   "n_moored": 3,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e02-e-zigzag",
+  "path": "./E1/e02-e-zigzag.json",
+  "seed": 1496935704,
+  "reference": {
+   "L_star": 113.66,
+   "T_star": 58.08,
+   "C_star": 10.0,
+   "n_wp": 2,
+   "lanes": 0
+  },
+  "family": "E",
+  "sha256": "04035ad8ab1dab2039be9c5e60e53a6907f62be5a565922c7bfcd14ce2f4ca83",
+  "generation": {
+   "name": "e02-e-zigzag",
+   "tier": "easy",
+   "route": "zigzag",
+   "gen_seed": 1506631288,
+   "ep_seed": 1496935704,
+   "attempts": 1,
+   "n_wp": 2,
+   "lanes": 0,
+   "vmax_lane": 0,
+   "n_buoy": 8,
+   "n_pier": 2,
+   "n_moored": 3,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e03-m-outback",
+  "path": "./E1/e03-m-outback.json",
+  "seed": 229103242,
+  "reference": {
+   "L_star": 381.02,
+   "T_star": 191.76,
+   "C_star": 4.082,
+   "n_wp": 7,
+   "lanes": 1
+  },
+  "family": "E",
+  "sha256": "b31c76c26bf472a67e29c026c83d6e254a0cc0434df027aa47c16dd32b6642c1",
+  "generation": {
+   "name": "e03-m-outback",
+   "tier": "medium",
+   "route": "outback",
+   "gen_seed": 1748100528,
+   "ep_seed": 229103242,
+   "attempts": 3,
+   "n_wp": 7,
+   "lanes": 1,
+   "vmax_lane": 0.8842,
+   "n_buoy": 18,
+   "n_pier": 18,
+   "n_moored": 5,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e04-m-outback",
+  "path": "./E1/e04-m-outback.json",
+  "seed": 2118401035,
+  "reference": {
+   "L_star": 404.11,
+   "T_star": 203.31,
+   "C_star": 10.0,
+   "n_wp": 7,
+   "lanes": 2
+  },
+  "family": "E",
+  "sha256": "32c8503bd71661df0b892e92d1a3fb95bc7ab5939a5089d7bca67d7615b80e69",
+  "generation": {
+   "name": "e04-m-outback",
+   "tier": "medium",
+   "route": "outback",
+   "gen_seed": 1495530876,
+   "ep_seed": 2118401035,
+   "attempts": 1,
+   "n_wp": 7,
+   "lanes": 2,
+   "vmax_lane": 1.9599,
+   "n_buoy": 21,
+   "n_pier": 2,
+   "n_moored": 5,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e05-m-bend",
+  "path": "./E1/e05-m-bend.json",
+  "seed": 1466667373,
+  "reference": {
+   "L_star": 307.11,
+   "T_star": 154.81,
+   "C_star": 9.839,
+   "n_wp": 5,
+   "lanes": 1
+  },
+  "family": "E",
+  "sha256": "29acfdf8b1502ae2ae0cfc87ad0ae308f1290364889d66bbda5e7737f27f32c5",
+  "generation": {
+   "name": "e05-m-bend",
+   "tier": "medium",
+   "route": "bend",
+   "gen_seed": 467086312,
+   "ep_seed": 1466667373,
+   "attempts": 1,
+   "n_wp": 5,
+   "lanes": 1,
+   "vmax_lane": 1.9311,
+   "n_buoy": 10,
+   "n_pier": 7,
+   "n_moored": 2,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e06-m-along",
+  "path": "./E1/e06-m-along.json",
+  "seed": 139947176,
+  "reference": {
+   "L_star": 358.08,
+   "T_star": 180.29,
+   "C_star": 4.3,
+   "n_wp": 7,
+   "lanes": 1
+  },
+  "family": "E",
+  "sha256": "2d712b04aa334bde7619aab31534d5be0b5ecc77ffe43310e57a78932fe26fdb",
+  "generation": {
+   "name": "e06-m-along",
+   "tier": "medium",
+   "route": "along",
+   "gen_seed": 739195784,
+   "ep_seed": 139947176,
+   "attempts": 2,
+   "n_wp": 7,
+   "lanes": 1,
+   "vmax_lane": 1.5993,
+   "n_buoy": 4,
+   "n_pier": 14,
+   "n_moored": 6,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e07-h-along",
+  "path": "./E1/e07-h-along.json",
+  "seed": 1430742264,
+  "reference": {
+   "L_star": 246.8,
+   "T_star": 124.65,
+   "C_star": 5.206,
+   "n_wp": 4,
+   "lanes": 1
+  },
+  "family": "E",
+  "sha256": "f6a80636cbd42f0c515764d77e50ef9c18349e6af5c171df258210a9e1582f75",
+  "generation": {
+   "name": "e07-h-along",
+   "tier": "hard",
+   "route": "along",
+   "gen_seed": 439174629,
+   "ep_seed": 1430742264,
+   "attempts": 7,
+   "n_wp": 4,
+   "lanes": 1,
+   "vmax_lane": 2.3005,
+   "n_buoy": 20,
+   "n_pier": 8,
+   "n_moored": 5,
+   "n_dock": 1
+  }
+ },
+ {
+  "name": "e08-h-zigzag",
+  "path": "./E1/e08-h-zigzag.json",
+  "seed": 1719901068,
+  "reference": {
+   "L_star": 344.37,
+   "T_star": 173.44,
+   "C_star": 2.937,
+   "n_wp": 6,
+   "lanes": 1
+  },
+  "family": "E",
+  "sha256": "85454d72324fd5fb13337b0c7c569442f9a7671550f56d330d42947a78d7c23e",
+  "generation": {
+   "name": "e08-h-zigzag",
+   "tier": "hard",
+   "route": "zigzag",
+   "gen_seed": 952916396,
+   "ep_seed": 1719901068,
+   "attempts": 1,
+   "n_wp": 6,
+   "lanes": 1,
+   "vmax_lane": 1.321,
+   "n_buoy": 20,
+   "n_pier": 9,
+   "n_moored": 4,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e09r-h-outback",
+  "path": "./E1r/e09r-h-outback.json",
+  "seed": 1654114146,
+  "reference": {
+   "L_star": 520.39,
+   "T_star": 261.45,
+   "C_star": 4.521,
+   "n_wp": 8,
+   "lanes": 0
+  },
+  "family": "E",
+  "sha256": "b543f87526c656144db633d808faaf10f48112066f1d001ad0432b2ac085adcb",
+  "generation": {
+   "name": "e09r-h-outback",
+   "tier": "hard",
+   "route": "outback",
+   "gen_seed": 1041543414,
+   "ep_seed": 1654114146,
+   "replaces": "e09"
+  }
+ },
+ {
+  "name": "e10-e-bend",
+  "path": "./E1/e10-e-bend.json",
+  "seed": 894941912,
+  "reference": {
+   "L_star": 336.52,
+   "T_star": 169.51,
+   "C_star": 10.0,
+   "n_wp": 5,
+   "lanes": 1
+  },
+  "family": "E",
+  "sha256": "a57d103b18106ba87628f92e75c2dfcd7d0d3f927b607c8ec2ad78a2ad6b5a7c",
+  "generation": {
+   "name": "e10-e-bend",
+   "tier": "easy",
+   "route": "bend",
+   "gen_seed": 1729675669,
+   "ep_seed": 894941912,
+   "attempts": 1,
+   "n_wp": 5,
+   "lanes": 1,
+   "vmax_lane": 0.8874,
+   "n_buoy": 10,
+   "n_pier": 3,
+   "n_moored": 3,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e11-e-along",
+  "path": "./E1/e11-e-along.json",
+  "seed": 828381446,
+  "reference": {
+   "L_star": 306.21,
+   "T_star": 154.36,
+   "C_star": 8.171,
+   "n_wp": 2,
+   "lanes": 0
+  },
+  "family": "E",
+  "sha256": "dcc44a8021dd19f086fa983b8be478b29fa6ec8e81993bac81c0bd5b5516a439",
+  "generation": {
+   "name": "e11-e-along",
+   "tier": "easy",
+   "route": "along",
+   "gen_seed": 15928554,
+   "ep_seed": 828381446,
+   "attempts": 1,
+   "n_wp": 2,
+   "lanes": 0,
+   "vmax_lane": 0,
+   "n_buoy": 11,
+   "n_pier": 2,
+   "n_moored": 3,
+   "n_dock": 1
+  }
+ },
+ {
+  "name": "e12-e-along",
+  "path": "./E1/e12-e-along.json",
+  "seed": 2103834604,
+  "reference": {
+   "L_star": 259.68,
+   "T_star": 131.09,
+   "C_star": 10.0,
+   "n_wp": 2,
+   "lanes": 1
+  },
+  "family": "E",
+  "sha256": "806cb000b3e8d92ef736f7a22470925c179ecf9eef9f33f37ea53195a859d4f5",
+  "generation": {
+   "name": "e12-e-along",
+   "tier": "easy",
+   "route": "along",
+   "gen_seed": 1029283794,
+   "ep_seed": 2103834604,
+   "attempts": 1,
+   "n_wp": 2,
+   "lanes": 1,
+   "vmax_lane": 0.7551,
+   "n_buoy": 12,
+   "n_pier": 0,
+   "n_moored": 2,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e13-m-zigzag",
+  "path": "./E1/e13-m-zigzag.json",
+  "seed": 1690987530,
+  "reference": {
+   "L_star": 159.69,
+   "T_star": 81.09,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "E",
+  "sha256": "d2c4425ac00f2a0d95efc332c738a0c2cf3372d37202f3b96056a82a6677ef0a",
+  "generation": {
+   "name": "e13-m-zigzag",
+   "tier": "medium",
+   "route": "zigzag",
+   "gen_seed": 1757623221,
+   "ep_seed": 1690987530,
+   "attempts": 1,
+   "n_wp": 3,
+   "lanes": 1,
+   "vmax_lane": 1.3249,
+   "n_buoy": 15,
+   "n_pier": 4,
+   "n_moored": 6,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e14r-m-outback",
+  "path": "./E1r/e14r-m-outback.json",
+  "seed": 976784391,
+  "reference": {
+   "L_star": 321.41,
+   "T_star": 161.95,
+   "C_star": 10.0,
+   "n_wp": 5,
+   "lanes": 1
+  },
+  "family": "E",
+  "sha256": "1bfff86d9a0521a6667285d3a20ce17d3d76aaaff1ac5eda8949ae9dc69ec2da",
+  "generation": {
+   "name": "e14r-m-outback",
+   "tier": "medium",
+   "route": "outback",
+   "gen_seed": 1298934398,
+   "ep_seed": 976784391,
+   "replaces": "e14"
+  }
+ },
+ {
+  "name": "e15-m-outback",
+  "path": "./E1/e15-m-outback.json",
+  "seed": 1505196653,
+  "reference": {
+   "L_star": 363.93,
+   "T_star": 183.22,
+   "C_star": 10.0,
+   "n_wp": 7,
+   "lanes": 2
+  },
+  "family": "E",
+  "sha256": "3943de1f7e24c6a2165e9dcb1966bd145a4b7b95b240eaafdd7a9d50d5d49648",
+  "generation": {
+   "name": "e15-m-outback",
+   "tier": "medium",
+   "route": "outback",
+   "gen_seed": 668874178,
+   "ep_seed": 1505196653,
+   "attempts": 1,
+   "n_wp": 7,
+   "lanes": 2,
+   "vmax_lane": 1.6042,
+   "n_buoy": 17,
+   "n_pier": 0,
+   "n_moored": 4,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e16-m-bend",
+  "path": "./E1/e16-m-bend.json",
+  "seed": 124512326,
+  "reference": {
+   "L_star": 310.1,
+   "T_star": 156.3,
+   "C_star": 6.882,
+   "n_wp": 4,
+   "lanes": 1
+  },
+  "family": "E",
+  "sha256": "9f46b47a1632518289d6f17a86a320737391d12c6cad303ec1040b18749dec1b",
+  "generation": {
+   "name": "e16-m-bend",
+   "tier": "medium",
+   "route": "bend",
+   "gen_seed": 2043591188,
+   "ep_seed": 124512326,
+   "attempts": 3,
+   "n_wp": 4,
+   "lanes": 1,
+   "vmax_lane": 1.9403,
+   "n_buoy": 17,
+   "n_pier": 17,
+   "n_moored": 4,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e17-h-along",
+  "path": "./E1/e17-h-along.json",
+  "seed": 22109954,
+  "reference": {
+   "L_star": 285.78,
+   "T_star": 144.14,
+   "C_star": 5.851,
+   "n_wp": 6,
+   "lanes": 1
+  },
+  "family": "E",
+  "sha256": "38b3b909f7fff542c7621d587d9bee2a0fcd7e1cbd2b7d32eaaa4ec0be344f53",
+  "generation": {
+   "name": "e17-h-along",
+   "tier": "hard",
+   "route": "along",
+   "gen_seed": 645317573,
+   "ep_seed": 22109954,
+   "attempts": 8,
+   "n_wp": 6,
+   "lanes": 1,
+   "vmax_lane": 1.5475,
+   "n_buoy": 19,
+   "n_pier": 0,
+   "n_moored": 4,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e18-h-along",
+  "path": "./E1/e18-h-along.json",
+  "seed": 1753320771,
+  "reference": {
+   "L_star": 298.44,
+   "T_star": 150.47,
+   "C_star": 8.132,
+   "n_wp": 4,
+   "lanes": 1
+  },
+  "family": "E",
+  "sha256": "87f68829c558abc253d6fbc22b48815f8b8a7f218aaac727615e8a5abdcfcc31",
+  "generation": {
+   "name": "e18-h-along",
+   "tier": "hard",
+   "route": "along",
+   "gen_seed": 782082441,
+   "ep_seed": 1753320771,
+   "attempts": 6,
+   "n_wp": 4,
+   "lanes": 1,
+   "vmax_lane": 1.668,
+   "n_buoy": 18,
+   "n_pier": 4,
+   "n_moored": 5,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e19-h-zigzag",
+  "path": "./E1/e19-h-zigzag.json",
+  "seed": 1151116865,
+  "reference": {
+   "L_star": 202.37,
+   "T_star": 102.43,
+   "C_star": 5.664,
+   "n_wp": 4,
+   "lanes": 1
+  },
+  "family": "E",
+  "sha256": "6d45256d3735876722dae7dda8b44a28ae93a4e9831d56945e505875a6e28306",
+  "generation": {
+   "name": "e19-h-zigzag",
+   "tier": "hard",
+   "route": "zigzag",
+   "gen_seed": 1084099430,
+   "ep_seed": 1151116865,
+   "attempts": 4,
+   "n_wp": 4,
+   "lanes": 1,
+   "vmax_lane": 1.9764,
+   "n_buoy": 18,
+   "n_pier": 18,
+   "n_moored": 5,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e20-e-outback",
+  "path": "./E1/e20-e-outback.json",
+  "seed": 2137722313,
+  "reference": {
+   "L_star": 335.09,
+   "T_star": 168.79,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 0
+  },
+  "family": "E",
+  "sha256": "a0037994aa965ea6e2ea26786b20739b34cddd8c1690c4ef8d877beba6a65a69",
+  "generation": {
+   "name": "e20-e-outback",
+   "tier": "easy",
+   "route": "outback",
+   "gen_seed": 1603162485,
+   "ep_seed": 2137722313,
+   "attempts": 1,
+   "n_wp": 3,
+   "lanes": 0,
+   "vmax_lane": 0,
+   "n_buoy": 9,
+   "n_pier": 5,
+   "n_moored": 4,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e21-e-bend",
+  "path": "./E1/e21-e-bend.json",
+  "seed": 729705116,
+  "reference": {
+   "L_star": 308.15,
+   "T_star": 155.32,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "E",
+  "sha256": "372da70ea58d96e376367c09ab8a01ad44769e7d1f8dfbb189b5c7ec31a9f8f2",
+  "generation": {
+   "name": "e21-e-bend",
+   "tier": "easy",
+   "route": "bend",
+   "gen_seed": 1653132840,
+   "ep_seed": 729705116,
+   "attempts": 2,
+   "n_wp": 3,
+   "lanes": 1,
+   "vmax_lane": 1.0582,
+   "n_buoy": 8,
+   "n_pier": 4,
+   "n_moored": 3,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e22-e-along",
+  "path": "./E1/e22-e-along.json",
+  "seed": 260392248,
+  "reference": {
+   "L_star": 320.52,
+   "T_star": 161.51,
+   "C_star": 10.0,
+   "n_wp": 2,
+   "lanes": 0
+  },
+  "family": "E",
+  "sha256": "c653d1ee9f35e55e06ead28e9637582041e1d63bea2f3701164527ee6313f9c9",
+  "generation": {
+   "name": "e22-e-along",
+   "tier": "easy",
+   "route": "along",
+   "gen_seed": 126264103,
+   "ep_seed": 260392248,
+   "attempts": 1,
+   "n_wp": 2,
+   "lanes": 0,
+   "vmax_lane": 0,
+   "n_buoy": 6,
+   "n_pier": 0,
+   "n_moored": 2,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e23-m-along",
+  "path": "./E1/e23-m-along.json",
+  "seed": 1207027186,
+  "reference": {
+   "L_star": 297.95,
+   "T_star": 150.23,
+   "C_star": 10.0,
+   "n_wp": 7,
+   "lanes": 2
+  },
+  "family": "E",
+  "sha256": "01792f91741fc50866d22dee72a1d70512e32dd2804696d5e4f82323a80cd275",
+  "generation": {
+   "name": "e23-m-along",
+   "tier": "medium",
+   "route": "along",
+   "gen_seed": 1035174466,
+   "ep_seed": 1207027186,
+   "attempts": 2,
+   "n_wp": 7,
+   "lanes": 2,
+   "vmax_lane": 1.2627,
+   "n_buoy": 13,
+   "n_pier": 2,
+   "n_moored": 1,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e24-m-zigzag",
+  "path": "./E1/e24-m-zigzag.json",
+  "seed": 754418051,
+  "reference": {
+   "L_star": 322.82,
+   "T_star": 162.66,
+   "C_star": 6.977,
+   "n_wp": 6,
+   "lanes": 2
+  },
+  "family": "E",
+  "sha256": "7c00998285b88cd719399b1fd7d1f7355fd69899b84206d4d75d7caaf202b753",
+  "generation": {
+   "name": "e24-m-zigzag",
+   "tier": "medium",
+   "route": "zigzag",
+   "gen_seed": 770369231,
+   "ep_seed": 754418051,
+   "attempts": 4,
+   "n_wp": 6,
+   "lanes": 2,
+   "vmax_lane": 1.9129,
+   "n_buoy": 15,
+   "n_pier": 5,
+   "n_moored": 6,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e25-m-outback",
+  "path": "./E1/e25-m-outback.json",
+  "seed": 410810094,
+  "reference": {
+   "L_star": 414.28,
+   "T_star": 208.39,
+   "C_star": 10.0,
+   "n_wp": 7,
+   "lanes": 2
+  },
+  "family": "E",
+  "sha256": "5f5fccf0de8c9cd8de3a57dcacb9e2fe5c324ab0dc2b401d040e5e2f60b814ca",
+  "generation": {
+   "name": "e25-m-outback",
+   "tier": "medium",
+   "route": "outback",
+   "gen_seed": 1332004157,
+   "ep_seed": 410810094,
+   "attempts": 2,
+   "n_wp": 7,
+   "lanes": 2,
+   "vmax_lane": 1.5684,
+   "n_buoy": 13,
+   "n_pier": 3,
+   "n_moored": 4,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e26-m-outback",
+  "path": "./E1/e26-m-outback.json",
+  "seed": 1751522244,
+  "reference": {
+   "L_star": 328.78,
+   "T_star": 165.64,
+   "C_star": 7.146,
+   "n_wp": 6,
+   "lanes": 1
+  },
+  "family": "E",
+  "sha256": "bdffa87039aca5a043ec42ca7fb653f72f8e9c067cf27d390b4f070f36da93bf",
+  "generation": {
+   "name": "e26-m-outback",
+   "tier": "medium",
+   "route": "outback",
+   "gen_seed": 139908553,
+   "ep_seed": 1751522244,
+   "attempts": 3,
+   "n_wp": 6,
+   "lanes": 1,
+   "vmax_lane": 0.9936,
+   "n_buoy": 12,
+   "n_pier": 3,
+   "n_moored": 4,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e27-h-bend",
+  "path": "./E1/e27-h-bend.json",
+  "seed": 1664366727,
+  "reference": {
+   "L_star": 286.28,
+   "T_star": 144.39,
+   "C_star": 1.291,
+   "n_wp": 4,
+   "lanes": 2
+  },
+  "family": "E",
+  "sha256": "9c75f3e678517b2e7ed093953eb462131a5fcd7265e4f9925d4ddb9b68620277",
+  "generation": {
+   "name": "e27-h-bend",
+   "tier": "hard",
+   "route": "bend",
+   "gen_seed": 752649342,
+   "ep_seed": 1664366727,
+   "attempts": 2,
+   "n_wp": 4,
+   "lanes": 2,
+   "vmax_lane": 1.4428,
+   "n_buoy": 12,
+   "n_pier": 13,
+   "n_moored": 4,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e28-h-along",
+  "path": "./E1/e28-h-along.json",
+  "seed": 1108862172,
+  "reference": {
+   "L_star": 272.94,
+   "T_star": 137.72,
+   "C_star": 0.913,
+   "n_wp": 4,
+   "lanes": 1
+  },
+  "family": "E",
+  "sha256": "ed636e54e979182da3b3cff2be29cdeb2f7916c7ffacef79b68732dcc437d031",
+  "generation": {
+   "name": "e28-h-along",
+   "tier": "hard",
+   "route": "along",
+   "gen_seed": 1558647394,
+   "ep_seed": 1108862172,
+   "attempts": 21,
+   "n_wp": 4,
+   "lanes": 1,
+   "vmax_lane": 2.3425,
+   "n_buoy": 21,
+   "n_pier": 19,
+   "n_moored": 4,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e29-h-along",
+  "path": "./E1/e29-h-along.json",
+  "seed": 1097751006,
+  "reference": {
+   "L_star": 359.02,
+   "T_star": 180.76,
+   "C_star": 5.798,
+   "n_wp": 6,
+   "lanes": 0
+  },
+  "family": "E",
+  "sha256": "4a082aff29d24994a3c8cf973691165f4fbffb8beb629aa666c027df0cc702d6",
+  "generation": {
+   "name": "e29-h-along",
+   "tier": "hard",
+   "route": "along",
+   "gen_seed": 261969482,
+   "ep_seed": 1097751006,
+   "attempts": 24,
+   "n_wp": 6,
+   "lanes": 0,
+   "vmax_lane": 0,
+   "n_buoy": 22,
+   "n_pier": 5,
+   "n_moored": 6,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e30-e-outback",
+  "path": "./E1/e30-e-outback.json",
+  "seed": 250294301,
+  "reference": {
+   "L_star": 315.55,
+   "T_star": 159.02,
+   "C_star": 10.0,
+   "n_wp": 2,
+   "lanes": 1
+  },
+  "family": "E",
+  "sha256": "4b5cc3e7d4003f37b4a149595b0ec450f0dd78d49acac8db7a9b6e2440c9a80e",
+  "generation": {
+   "name": "e30-e-outback",
+   "tier": "easy",
+   "route": "outback",
+   "gen_seed": 1257166173,
+   "ep_seed": 250294301,
+   "attempts": 1,
+   "n_wp": 2,
+   "lanes": 1,
+   "vmax_lane": 0.5818,
+   "n_buoy": 13,
+   "n_pier": 3,
+   "n_moored": 3,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e31-e-outback",
+  "path": "./E1/e31-e-outback.json",
+  "seed": 1528034791,
+  "reference": {
+   "L_star": 368.67,
+   "T_star": 185.59,
+   "C_star": 10.0,
+   "n_wp": 4,
+   "lanes": 0
+  },
+  "family": "E",
+  "sha256": "5bb698feba59c1e8987bf5de7c9233fa14f3a81119fc7de902aabb2cc94c2dae",
+  "generation": {
+   "name": "e31-e-outback",
+   "tier": "easy",
+   "route": "outback",
+   "gen_seed": 79322451,
+   "ep_seed": 1528034791,
+   "attempts": 1,
+   "n_wp": 4,
+   "lanes": 0,
+   "vmax_lane": 0,
+   "n_buoy": 10,
+   "n_pier": 5,
+   "n_moored": 2,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e32-e-bend",
+  "path": "./E1/e32-e-bend.json",
+  "seed": 198432280,
+  "reference": {
+   "L_star": 345.31,
+   "T_star": 173.91,
+   "C_star": 10.0,
+   "n_wp": 5,
+   "lanes": 0
+  },
+  "family": "E",
+  "sha256": "12eee3d4029400149d4a4f2ab1c0c7925306b11ac84abc6a2540e761c9a348f3",
+  "generation": {
+   "name": "e32-e-bend",
+   "tier": "easy",
+   "route": "bend",
+   "gen_seed": 1017965609,
+   "ep_seed": 198432280,
+   "attempts": 1,
+   "n_wp": 5,
+   "lanes": 0,
+   "vmax_lane": 0,
+   "n_buoy": 9,
+   "n_pier": 1,
+   "n_moored": 2,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e33-m-along",
+  "path": "./E1/e33-m-along.json",
+  "seed": 1909249224,
+  "reference": {
+   "L_star": 303.36,
+   "T_star": 152.93,
+   "C_star": 5.677,
+   "n_wp": 6,
+   "lanes": 1
+  },
+  "family": "E",
+  "sha256": "c50a54aed0cf40d3ce006ea650d1ae18f51138a4766c0336d60b09da696fae16",
+  "generation": {
+   "name": "e33-m-along",
+   "tier": "medium",
+   "route": "along",
+   "gen_seed": 717939633,
+   "ep_seed": 1909249224,
+   "attempts": 6,
+   "n_wp": 6,
+   "lanes": 1,
+   "vmax_lane": 1.5166,
+   "n_buoy": 14,
+   "n_pier": 1,
+   "n_moored": 6,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e34-m-along",
+  "path": "./E1/e34-m-along.json",
+  "seed": 539701009,
+  "reference": {
+   "L_star": 270.45,
+   "T_star": 136.48,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 2
+  },
+  "family": "E",
+  "sha256": "d500d989d9365e1c312ec8e1f2ee5d9fb853245d3d81955a974a970828ebe54b",
+  "generation": {
+   "name": "e34-m-along",
+   "tier": "medium",
+   "route": "along",
+   "gen_seed": 1572726255,
+   "ep_seed": 539701009,
+   "attempts": 1,
+   "n_wp": 3,
+   "lanes": 2,
+   "vmax_lane": 1.532,
+   "n_buoy": 12,
+   "n_pier": 7,
+   "n_moored": 5,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e35-m-zigzag",
+  "path": "./E1/e35-m-zigzag.json",
+  "seed": 1936475751,
+  "reference": {
+   "L_star": 422.02,
+   "T_star": 212.26,
+   "C_star": 7.18,
+   "n_wp": 7,
+   "lanes": 1
+  },
+  "family": "E",
+  "sha256": "3ae57c404c96cc037fa6f03910eefb5b869ff11c709466ee7714bfa40d9fde0f",
+  "generation": {
+   "name": "e35-m-zigzag",
+   "tier": "medium",
+   "route": "zigzag",
+   "gen_seed": 1385084062,
+   "ep_seed": 1936475751,
+   "attempts": 1,
+   "n_wp": 7,
+   "lanes": 1,
+   "vmax_lane": 1.6242,
+   "n_buoy": 16,
+   "n_pier": 4,
+   "n_moored": 5,
+   "n_dock": 1
+  }
+ },
+ {
+  "name": "e36-m-outback",
+  "path": "./E1/e36-m-outback.json",
+  "seed": 897432071,
+  "reference": {
+   "L_star": 414.1,
+   "T_star": 208.3,
+   "C_star": 10.0,
+   "n_wp": 7,
+   "lanes": 1
+  },
+  "family": "E",
+  "sha256": "3d1be3891d352a27b55788822165ffd076e97c8c279f18e5011926c31c90dfb5",
+  "generation": {
+   "name": "e36-m-outback",
+   "tier": "medium",
+   "route": "outback",
+   "gen_seed": 1965900767,
+   "ep_seed": 897432071,
+   "attempts": 1,
+   "n_wp": 7,
+   "lanes": 1,
+   "vmax_lane": 1.9258,
+   "n_buoy": 20,
+   "n_pier": 4,
+   "n_moored": 3,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e37-h-outback",
+  "path": "./E1/e37-h-outback.json",
+  "seed": 703056387,
+  "reference": {
+   "L_star": 455.74,
+   "T_star": 229.12,
+   "C_star": 10.0,
+   "n_wp": 5,
+   "lanes": 0
+  },
+  "family": "E",
+  "sha256": "398f66a6a2b1b48370a4e6b97af9632a0370c4983b4856cdbdfe1fa6b3f26f26",
+  "generation": {
+   "name": "e37-h-outback",
+   "tier": "hard",
+   "route": "outback",
+   "gen_seed": 1131778600,
+   "ep_seed": 703056387,
+   "attempts": 1,
+   "n_wp": 5,
+   "lanes": 0,
+   "vmax_lane": 0,
+   "n_buoy": 20,
+   "n_pier": 0,
+   "n_moored": 4,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e38-h-bend",
+  "path": "./E1/e38-h-bend.json",
+  "seed": 957614542,
+  "reference": {
+   "L_star": 338.15,
+   "T_star": 170.33,
+   "C_star": 6.622,
+   "n_wp": 8,
+   "lanes": 2
+  },
+  "family": "E",
+  "sha256": "3d1068b57051809583b9b5c5014f89aa2bf59dd7806c9e3a5fe3feda6e533ee1",
+  "generation": {
+   "name": "e38-h-bend",
+   "tier": "hard",
+   "route": "bend",
+   "gen_seed": 91870160,
+   "ep_seed": 957614542,
+   "attempts": 3,
+   "n_wp": 8,
+   "lanes": 2,
+   "vmax_lane": 1.5068,
+   "n_buoy": 24,
+   "n_pier": 4,
+   "n_moored": 1,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e39-h-along",
+  "path": "./E1/e39-h-along.json",
+  "seed": 1698619494,
+  "reference": {
+   "L_star": 290.96,
+   "T_star": 146.73,
+   "C_star": 10.0,
+   "n_wp": 6,
+   "lanes": 1
+  },
+  "family": "E",
+  "sha256": "0067c4782dca5abc14958003a57c5ee1032eb0e8dcdad5f8dcbe46b2b9905ad3",
+  "generation": {
+   "name": "e39-h-along",
+   "tier": "hard",
+   "route": "along",
+   "gen_seed": 1106148120,
+   "ep_seed": 1698619494,
+   "attempts": 7,
+   "n_wp": 6,
+   "lanes": 1,
+   "vmax_lane": 2.2943,
+   "n_buoy": 14,
+   "n_pier": 12,
+   "n_moored": 4,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e40-e-zigzag",
+  "path": "./E2/e40-e-zigzag.json",
+  "seed": 1175088325,
+  "reference": {
+   "L_star": 147.46,
+   "T_star": 74.98,
+   "C_star": 10.0,
+   "n_wp": 2,
+   "lanes": 1
+  },
+  "family": "E",
+  "sha256": "664da1b8514ff6152980759c0e92a76f534a0b08ffd01e572e640bdefff06fd7",
+  "generation": {
+   "name": "e40-e-zigzag",
+   "tier": "easy",
+   "route": "zigzag",
+   "gen_seed": 1199215076,
+   "ep_seed": 1175088325,
+   "attempts": 1,
+   "n_wp": 2,
+   "lanes": 1,
+   "vmax_lane": 0.7854,
+   "n_buoy": 27,
+   "n_pier": 2,
+   "n_moored": 2,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e41-e-outback",
+  "path": "./E2/e41-e-outback.json",
+  "seed": 1637492174,
+  "reference": {
+   "L_star": 397.9,
+   "T_star": 200.2,
+   "C_star": 10.0,
+   "n_wp": 5,
+   "lanes": 0
+  },
+  "family": "E",
+  "sha256": "ac8233a31796a60195e83710729c67e418d0198e530d2766f56f97c242d26a46",
+  "generation": {
+   "name": "e41-e-outback",
+   "tier": "easy",
+   "route": "outback",
+   "gen_seed": 2013444958,
+   "ep_seed": 1637492174,
+   "attempts": 1,
+   "n_wp": 5,
+   "lanes": 0,
+   "vmax_lane": 0,
+   "n_buoy": 26,
+   "n_pier": 0,
+   "n_moored": 2,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e42-e-outback",
+  "path": "./E2/e42-e-outback.json",
+  "seed": 905319054,
+  "reference": {
+   "L_star": 455.64,
+   "T_star": 229.07,
+   "C_star": 10.0,
+   "n_wp": 5,
+   "lanes": 0
+  },
+  "family": "E",
+  "sha256": "43414ae7a6fe05a10783088919abbfe0e2823439f3a66c7f55646617975162e7",
+  "generation": {
+   "name": "e42-e-outback",
+   "tier": "easy",
+   "route": "outback",
+   "gen_seed": 384951763,
+   "ep_seed": 905319054,
+   "attempts": 1,
+   "n_wp": 5,
+   "lanes": 0,
+   "vmax_lane": 0,
+   "n_buoy": 27,
+   "n_pier": 0,
+   "n_moored": 1,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e43-m-bend",
+  "path": "./E2/e43-m-bend.json",
+  "seed": 966492108,
+  "reference": {
+   "L_star": 299.45,
+   "T_star": 150.97,
+   "C_star": 3.511,
+   "n_wp": 4,
+   "lanes": 2
+  },
+  "family": "E",
+  "sha256": "5ca5019408a6b42f7489a90aa90a8e72f2c1186cb3cfeab81a65b15186e02c09",
+  "generation": {
+   "name": "e43-m-bend",
+   "tier": "medium",
+   "route": "bend",
+   "gen_seed": 26317288,
+   "ep_seed": 966492108,
+   "attempts": 1,
+   "n_wp": 4,
+   "lanes": 2,
+   "vmax_lane": 1.4445,
+   "n_buoy": 24,
+   "n_pier": 13,
+   "n_moored": 3,
+   "n_dock": 1
+  }
+ },
+ {
+  "name": "e44-m-along",
+  "path": "./E2/e44-m-along.json",
+  "seed": 2032888491,
+  "reference": {
+   "L_star": 246.32,
+   "T_star": 124.41,
+   "C_star": 8.564,
+   "n_wp": 5,
+   "lanes": 1
+  },
+  "family": "E",
+  "sha256": "0081a2f1fa43f7e9ef5b0cbfb5de22663758888a38e6393ab1701e5b96d3ae5a",
+  "generation": {
+   "name": "e44-m-along",
+   "tier": "medium",
+   "route": "along",
+   "gen_seed": 23578202,
+   "ep_seed": 2032888491,
+   "attempts": 7,
+   "n_wp": 5,
+   "lanes": 1,
+   "vmax_lane": 1.3643,
+   "n_buoy": 26,
+   "n_pier": 2,
+   "n_moored": 5,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e45-m-along",
+  "path": "./E2/e45-m-along.json",
+  "seed": 683293876,
+  "reference": {
+   "L_star": 349.43,
+   "T_star": 175.97,
+   "C_star": 2.655,
+   "n_wp": 7,
+   "lanes": 1
+  },
+  "family": "E",
+  "sha256": "7c3d357a0b52575255a7db9a7215aedde6c4aa300632fdcd15a30d0260de3055",
+  "generation": {
+   "name": "e45-m-along",
+   "tier": "medium",
+   "route": "along",
+   "gen_seed": 1920798459,
+   "ep_seed": 683293876,
+   "attempts": 1,
+   "n_wp": 7,
+   "lanes": 1,
+   "vmax_lane": 1.5937,
+   "n_buoy": 22,
+   "n_pier": 16,
+   "n_moored": 4,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e46-m-zigzag",
+  "path": "./E2/e46-m-zigzag.json",
+  "seed": 372988742,
+  "reference": {
+   "L_star": 473.66,
+   "T_star": 238.08,
+   "C_star": 5.05,
+   "n_wp": 7,
+   "lanes": 1
+  },
+  "family": "E",
+  "sha256": "0b363c2400ded787e969a9fd2f5731b2e118a0c6fba6fe6a5b914fd176eef646",
+  "generation": {
+   "name": "e46-m-zigzag",
+   "tier": "medium",
+   "route": "zigzag",
+   "gen_seed": 203716609,
+   "ep_seed": 372988742,
+   "attempts": 3,
+   "n_wp": 7,
+   "lanes": 1,
+   "vmax_lane": 1.9104,
+   "n_buoy": 20,
+   "n_pier": 16,
+   "n_moored": 5,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e47-h-outback",
+  "path": "./E2/e47-h-outback.json",
+  "seed": 1970149444,
+  "reference": {
+   "L_star": 566.37,
+   "T_star": 284.43,
+   "C_star": 2.41,
+   "n_wp": 5,
+   "lanes": 1
+  },
+  "family": "E",
+  "sha256": "0460d8a628367bace914cfaf0e25bb2a184311986fb29d56111671c4862f3508",
+  "generation": {
+   "name": "e47-h-outback",
+   "tier": "hard",
+   "route": "outback",
+   "gen_seed": 1697308001,
+   "ep_seed": 1970149444,
+   "attempts": 4,
+   "n_wp": 5,
+   "lanes": 1,
+   "vmax_lane": 1.5747,
+   "n_buoy": 31,
+   "n_pier": 23,
+   "n_moored": 5,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e48-h-outback",
+  "path": "./E2/e48-h-outback.json",
+  "seed": 1435022486,
+  "reference": {
+   "L_star": 671.55,
+   "T_star": 337.03,
+   "C_star": 2.268,
+   "n_wp": 9,
+   "lanes": 1
+  },
+  "family": "E",
+  "sha256": "977c0721d735b065d0a837735c50437d63c26bbf6ec596a4ac0bd4b7ae5035b8",
+  "generation": {
+   "name": "e48-h-outback",
+   "tier": "hard",
+   "route": "outback",
+   "gen_seed": 1242857887,
+   "ep_seed": 1435022486,
+   "attempts": 1,
+   "n_wp": 9,
+   "lanes": 1,
+   "vmax_lane": 1.8378,
+   "n_buoy": 26,
+   "n_pier": 18,
+   "n_moored": 3,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e49-h-bend",
+  "path": "./E2/e49-h-bend.json",
+  "seed": 1780179713,
+  "reference": {
+   "L_star": 385.81,
+   "T_star": 194.15,
+   "C_star": 1.06,
+   "n_wp": 8,
+   "lanes": 0
+  },
+  "family": "E",
+  "sha256": "f68d2c2e8b9cdb4fb2c0d1f0f7d473e9405f3c7985f2bdc36c538c7ca745b582",
+  "generation": {
+   "name": "e49-h-bend",
+   "tier": "hard",
+   "route": "bend",
+   "gen_seed": 581832796,
+   "ep_seed": 1780179713,
+   "attempts": 4,
+   "n_wp": 8,
+   "lanes": 0,
+   "vmax_lane": 0,
+   "n_buoy": 18,
+   "n_pier": 21,
+   "n_moored": 3,
+   "n_dock": 1
+  }
+ },
+ {
+  "name": "e50-e-along",
+  "path": "./E2/e50-e-along.json",
+  "seed": 843163997,
+  "reference": {
+   "L_star": 304.43,
+   "T_star": 153.47,
+   "C_star": 10.0,
+   "n_wp": 5,
+   "lanes": 1
+  },
+  "family": "E",
+  "sha256": "0d5d817a2f9136ed888b0168c0b604fe3a7a109314a9c5485fe813843fabfcbf",
+  "generation": {
+   "name": "e50-e-along",
+   "tier": "easy",
+   "route": "along",
+   "gen_seed": 1184604026,
+   "ep_seed": 843163997,
+   "attempts": 1,
+   "n_wp": 5,
+   "lanes": 1,
+   "vmax_lane": 0.7104,
+   "n_buoy": 30,
+   "n_pier": 3,
+   "n_moored": 2,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e51-e-zigzag",
+  "path": "./E2/e51-e-zigzag.json",
+  "seed": 1839793790,
+  "reference": {
+   "L_star": 132.61,
+   "T_star": 67.56,
+   "C_star": 7.44,
+   "n_wp": 2,
+   "lanes": 0
+  },
+  "family": "E",
+  "sha256": "be45880a865fd23339a1acf5655c6ecddd457a0237cb74b2709af506d006bbf0",
+  "generation": {
+   "name": "e51-e-zigzag",
+   "tier": "easy",
+   "route": "zigzag",
+   "gen_seed": 1372273078,
+   "ep_seed": 1839793790,
+   "attempts": 2,
+   "n_wp": 2,
+   "lanes": 0,
+   "vmax_lane": 0,
+   "n_buoy": 24,
+   "n_pier": 6,
+   "n_moored": 3,
+   "n_dock": 1
+  }
+ },
+ {
+  "name": "e52-e-outback",
+  "path": "./E2/e52-e-outback.json",
+  "seed": 309059857,
+  "reference": {
+   "L_star": 470.09,
+   "T_star": 236.29,
+   "C_star": 9.682,
+   "n_wp": 4,
+   "lanes": 1
+  },
+  "family": "E",
+  "sha256": "6d8b39e3f5bf3fad8456a415e371b4844078145dcaf09e2833c9ba8f5caaa139",
+  "generation": {
+   "name": "e52-e-outback",
+   "tier": "easy",
+   "route": "outback",
+   "gen_seed": 863997527,
+   "ep_seed": 309059857,
+   "attempts": 1,
+   "n_wp": 4,
+   "lanes": 1,
+   "vmax_lane": 0.9593,
+   "n_buoy": 25,
+   "n_pier": 2,
+   "n_moored": 5,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e53-m-outback",
+  "path": "./E2/e53-m-outback.json",
+  "seed": 1510555469,
+  "reference": {
+   "L_star": 453.31,
+   "T_star": 227.91,
+   "C_star": 4.796,
+   "n_wp": 5,
+   "lanes": 1
+  },
+  "family": "E",
+  "sha256": "ccc2bf2478ce35a58a1ca15a0ecc9c95b0f443efce1256c525701da8bc072a3a",
+  "generation": {
+   "name": "e53-m-outback",
+   "tier": "medium",
+   "route": "outback",
+   "gen_seed": 1990417867,
+   "ep_seed": 1510555469,
+   "attempts": 2,
+   "n_wp": 5,
+   "lanes": 1,
+   "vmax_lane": 1.0489,
+   "n_buoy": 25,
+   "n_pier": 14,
+   "n_moored": 3,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e54-m-bend",
+  "path": "./E2/e54-m-bend.json",
+  "seed": 2117548039,
+  "reference": {
+   "L_star": 338.89,
+   "T_star": 170.7,
+   "C_star": 5.504,
+   "n_wp": 6,
+   "lanes": 2
+  },
+  "family": "E",
+  "sha256": "343d28f121b0bf5290322e02cac3e159c06fa7ce2d8de9833729fb37bab88801",
+  "generation": {
+   "name": "e54-m-bend",
+   "tier": "medium",
+   "route": "bend",
+   "gen_seed": 1805943792,
+   "ep_seed": 2117548039,
+   "attempts": 2,
+   "n_wp": 6,
+   "lanes": 2,
+   "vmax_lane": 1.893,
+   "n_buoy": 25,
+   "n_pier": 18,
+   "n_moored": 4,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e60-e-along",
+  "path": "./E3/e60-e-along.json",
+  "seed": 1018757430,
+  "reference": {
+   "L_star": 285.12,
+   "T_star": 143.81,
+   "C_star": 7.294,
+   "n_wp": 3,
+   "lanes": 2
+  },
+  "family": "E",
+  "sha256": "d872f1a43c1c242ec0741c66de92db10c3ff2da2edc19cac34d3e66881ad06ba",
+  "generation": {
+   "name": "e60-e-along",
+   "tier": "easy",
+   "route": "along",
+   "gen_seed": 913402081,
+   "ep_seed": 1018757430,
+   "attempts": 1,
+   "n_wp": 3,
+   "lanes": 2,
+   "vmax_lane": 2.4601,
+   "n_buoy": 24,
+   "n_pier": 18,
+   "n_moored": 6,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e61-e-along",
+  "path": "./E3/e61-e-along.json",
+  "seed": 1631675720,
+  "reference": {
+   "L_star": 276.34,
+   "T_star": 139.42,
+   "C_star": 8.672,
+   "n_wp": 3,
+   "lanes": 2
+  },
+  "family": "E",
+  "sha256": "61037f19b35805cd6c03b3615420b5d70032cd51ec36ea43ecdf8850233a2696",
+  "generation": {
+   "name": "e61-e-along",
+   "tier": "easy",
+   "route": "along",
+   "gen_seed": 524313469,
+   "ep_seed": 1631675720,
+   "attempts": 5,
+   "n_wp": 3,
+   "lanes": 2,
+   "vmax_lane": 2.4283,
+   "n_buoy": 31,
+   "n_pier": 17,
+   "n_moored": 10,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e62-e-zigzag",
+  "path": "./E3/e62-e-zigzag.json",
+  "seed": 1957194538,
+  "reference": {
+   "L_star": 139.29,
+   "T_star": 70.9,
+   "C_star": 8.072,
+   "n_wp": 2,
+   "lanes": 1
+  },
+  "family": "E",
+  "sha256": "dfe40acf64ab70111d847f7d15eeda7c84952ce0bd637ce30bc9e09b9164f6b7",
+  "generation": {
+   "name": "e62-e-zigzag",
+   "tier": "easy",
+   "route": "zigzag",
+   "gen_seed": 1231887249,
+   "ep_seed": 1957194538,
+   "attempts": 3,
+   "n_wp": 2,
+   "lanes": 1,
+   "vmax_lane": 1.7588,
+   "n_buoy": 34,
+   "n_pier": 15,
+   "n_moored": 9,
+   "n_dock": 1
+  }
+ },
+ {
+  "name": "e63-m-outback",
+  "path": "./E3/e63-m-outback.json",
+  "seed": 1036282031,
+  "reference": {
+   "L_star": 341.53,
+   "T_star": 172.02,
+   "C_star": 4.679,
+   "n_wp": 3,
+   "lanes": 0
+  },
+  "family": "E",
+  "sha256": "dacd3bc15f266f6ec8a80e203f3fe7b6b40fcaef8fb312df72ca622f105b2966",
+  "generation": {
+   "name": "e63-m-outback",
+   "tier": "medium",
+   "route": "outback",
+   "gen_seed": 602255129,
+   "ep_seed": 1036282031,
+   "attempts": 3,
+   "n_wp": 3,
+   "lanes": 0,
+   "vmax_lane": 0,
+   "n_buoy": 20,
+   "n_pier": 24,
+   "n_moored": 8,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e64-m-outback",
+  "path": "./E3/e64-m-outback.json",
+  "seed": 1374647438,
+  "reference": {
+   "L_star": 473.67,
+   "T_star": 238.08,
+   "C_star": 2.214,
+   "n_wp": 4,
+   "lanes": 3
+  },
+  "family": "E",
+  "sha256": "dd3f8bb335ab001110bcc80a9442b5d834bb8758b40b78569c2482b6b75151f8",
+  "generation": {
+   "name": "e64-m-outback",
+   "tier": "medium",
+   "route": "outback",
+   "gen_seed": 1894647174,
+   "ep_seed": 1374647438,
+   "attempts": 4,
+   "n_wp": 4,
+   "lanes": 3,
+   "vmax_lane": 2.3691,
+   "n_buoy": 29,
+   "n_pier": 26,
+   "n_moored": 4,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e65-m-bend",
+  "path": "./E3/e65-m-bend.json",
+  "seed": 1770264966,
+  "reference": {
+   "L_star": 298.41,
+   "T_star": 150.46,
+   "C_star": 5.224,
+   "n_wp": 4,
+   "lanes": 2
+  },
+  "family": "E",
+  "sha256": "42e02f2088276afe82ed7fb785c6c48317b51d889f471165e136aaee658f52fc",
+  "generation": {
+   "name": "e65-m-bend",
+   "tier": "medium",
+   "route": "bend",
+   "gen_seed": 1414149128,
+   "ep_seed": 1770264966,
+   "attempts": 1,
+   "n_wp": 4,
+   "lanes": 2,
+   "vmax_lane": 1.7081,
+   "n_buoy": 29,
+   "n_pier": 13,
+   "n_moored": 7,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e66-m-along",
+  "path": "./E3/e66-m-along.json",
+  "seed": 590833243,
+  "reference": {
+   "L_star": 313.41,
+   "T_star": 157.95,
+   "C_star": 10.0,
+   "n_wp": 7,
+   "lanes": 3
+  },
+  "family": "E",
+  "sha256": "b962f4e7ce948c5e58d2533b4bc26aea3c6103ca3e0eb23f1a6982e94934758c",
+  "generation": {
+   "name": "e66-m-along",
+   "tier": "medium",
+   "route": "along",
+   "gen_seed": 1452101240,
+   "ep_seed": 590833243,
+   "attempts": 4,
+   "n_wp": 7,
+   "lanes": 3,
+   "vmax_lane": 2.3995,
+   "n_buoy": 23,
+   "n_pier": 7,
+   "n_moored": 6,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e67-h-along",
+  "path": "./E3/e67-h-along.json",
+  "seed": 235720396,
+  "reference": {
+   "L_star": 370.56,
+   "T_star": 186.53,
+   "C_star": 5.033,
+   "n_wp": 7,
+   "lanes": 2
+  },
+  "family": "E",
+  "sha256": "d146954530a2a2367a2c82a496519ec485c93f6a6d9f17a808660652aa9affbb",
+  "generation": {
+   "name": "e67-h-along",
+   "tier": "hard",
+   "route": "along",
+   "gen_seed": 1300795978,
+   "ep_seed": 235720396,
+   "attempts": 1,
+   "n_wp": 7,
+   "lanes": 2,
+   "vmax_lane": 2.4286,
+   "n_buoy": 19,
+   "n_pier": 5,
+   "n_moored": 6,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e68-h-zigzag",
+  "path": "./E3/e68-h-zigzag.json",
+  "seed": 1286870619,
+  "reference": {
+   "L_star": 544.27,
+   "T_star": 273.38,
+   "C_star": 5.985,
+   "n_wp": 10,
+   "lanes": 2
+  },
+  "family": "E",
+  "sha256": "36bdb1e670d6e59539f5ffb446e9ee566d859472e95cbbadf6ca5867492f9654",
+  "generation": {
+   "name": "e68-h-zigzag",
+   "tier": "hard",
+   "route": "zigzag",
+   "gen_seed": 1090579172,
+   "ep_seed": 1286870619,
+   "attempts": 3,
+   "n_wp": 10,
+   "lanes": 2,
+   "vmax_lane": 2.2135,
+   "n_buoy": 20,
+   "n_pier": 8,
+   "n_moored": 5,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e69-h-outback",
+  "path": "./E3/e69-h-outback.json",
+  "seed": 1345753276,
+  "reference": {
+   "L_star": 483.3,
+   "T_star": 242.9,
+   "C_star": 9.009,
+   "n_wp": 9,
+   "lanes": 2
+  },
+  "family": "E",
+  "sha256": "689daecc08c074684177949c7357cd62ce242a7456879aa7a4d823851bdc4ae5",
+  "generation": {
+   "name": "e69-h-outback",
+   "tier": "hard",
+   "route": "outback",
+   "gen_seed": 2049721282,
+   "ep_seed": 1345753276,
+   "attempts": 1,
+   "n_wp": 9,
+   "lanes": 2,
+   "vmax_lane": 1.9451,
+   "n_buoy": 29,
+   "n_pier": 16,
+   "n_moored": 3,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e70-e-bend",
+  "path": "./E3/e70-e-bend.json",
+  "seed": 143727806,
+  "reference": {
+   "L_star": 289.3,
+   "T_star": 145.9,
+   "C_star": 5.88,
+   "n_wp": 3,
+   "lanes": 2
+  },
+  "family": "E",
+  "sha256": "e5829957336fa6d41498e389bb58e53e5e6d93fcb743403253cc52d0ca4bfed5",
+  "generation": {
+   "name": "e70-e-bend",
+   "tier": "easy",
+   "route": "bend",
+   "gen_seed": 393102575,
+   "ep_seed": 143727806,
+   "attempts": 2,
+   "n_wp": 3,
+   "lanes": 2,
+   "vmax_lane": 2.4071,
+   "n_buoy": 20,
+   "n_pier": 17,
+   "n_moored": 8,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e71-e-along",
+  "path": "./E3/e71-e-along.json",
+  "seed": 182860216,
+  "reference": {
+   "L_star": 282.05,
+   "T_star": 142.28,
+   "C_star": 8.165,
+   "n_wp": 3,
+   "lanes": 3
+  },
+  "family": "E",
+  "sha256": "edbef7586a0a07b59a24adc5b0d8a0e674687b88e208d590828c5ee8413c4cec",
+  "generation": {
+   "name": "e71-e-along",
+   "tier": "easy",
+   "route": "along",
+   "gen_seed": 1223089681,
+   "ep_seed": 182860216,
+   "attempts": 5,
+   "n_wp": 3,
+   "lanes": 3,
+   "vmax_lane": 1.8473,
+   "n_buoy": 27,
+   "n_pier": 16,
+   "n_moored": 7,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e72-e-along",
+  "path": "./E3/e72-e-along.json",
+  "seed": 1050829414,
+  "reference": {
+   "L_star": 283.92,
+   "T_star": 143.21,
+   "C_star": 5.672,
+   "n_wp": 2,
+   "lanes": 2
+  },
+  "family": "E",
+  "sha256": "44364b682dd8fc4a15364f29ebf2d8874145d00fb4c0ee89486636f78561c107",
+  "generation": {
+   "name": "e72-e-along",
+   "tier": "easy",
+   "route": "along",
+   "gen_seed": 1156345177,
+   "ep_seed": 1050829414,
+   "attempts": 11,
+   "n_wp": 2,
+   "lanes": 2,
+   "vmax_lane": 2.271,
+   "n_buoy": 31,
+   "n_pier": 16,
+   "n_moored": 7,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e73-m-zigzag",
+  "path": "./E3/e73-m-zigzag.json",
+  "seed": 2055492522,
+  "reference": {
+   "L_star": 220.55,
+   "T_star": 111.52,
+   "C_star": 7.741,
+   "n_wp": 4,
+   "lanes": 1
+  },
+  "family": "E",
+  "sha256": "d5e0dd4a9d2dd54f55ad411081193784d6d05486649e7462e927a80ece329551",
+  "generation": {
+   "name": "e73-m-zigzag",
+   "tier": "medium",
+   "route": "zigzag",
+   "gen_seed": 1456550611,
+   "ep_seed": 2055492522,
+   "attempts": 4,
+   "n_wp": 4,
+   "lanes": 1,
+   "vmax_lane": 2.2721,
+   "n_buoy": 22,
+   "n_pier": 16,
+   "n_moored": 9,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e74-m-outback",
+  "path": "./E3/e74-m-outback.json",
+  "seed": 1647699467,
+  "reference": {
+   "L_star": 480.61,
+   "T_star": 241.56,
+   "C_star": 5.262,
+   "n_wp": 7,
+   "lanes": 2
+  },
+  "family": "E",
+  "sha256": "bf5fdd171df8878ecbde24d19ed3019e2a25337dfb57e994359a4f770fedd4b5",
+  "generation": {
+   "name": "e74-m-outback",
+   "tier": "medium",
+   "route": "outback",
+   "gen_seed": 1921735349,
+   "ep_seed": 1647699467,
+   "attempts": 2,
+   "n_wp": 7,
+   "lanes": 2,
+   "vmax_lane": 2.3203,
+   "n_buoy": 35,
+   "n_pier": 15,
+   "n_moored": 3,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e75-m-outback",
+  "path": "./E3/e75-m-outback.json",
+  "seed": 1185233834,
+  "reference": {
+   "L_star": 447.03,
+   "T_star": 224.76,
+   "C_star": 8.913,
+   "n_wp": 7,
+   "lanes": 1
+  },
+  "family": "E",
+  "sha256": "cca2b75b73c17b44363f831b3e8a896717c76e4a1c13242d8c25a0aa694842f3",
+  "generation": {
+   "name": "e75-m-outback",
+   "tier": "medium",
+   "route": "outback",
+   "gen_seed": 1182947843,
+   "ep_seed": 1185233834,
+   "attempts": 7,
+   "n_wp": 7,
+   "lanes": 1,
+   "vmax_lane": 1.6418,
+   "n_buoy": 21,
+   "n_pier": 17,
+   "n_moored": 4,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e80-e-outback",
+  "path": "./E4/e80-e-outback.json",
+  "seed": 103257656,
+  "reference": {
+   "L_star": 487.91,
+   "T_star": 245.2,
+   "C_star": 10.0,
+   "n_wp": 4,
+   "lanes": 2
+  },
+  "family": "E",
+  "sha256": "832e9a37179a56aeafe334060c4b9afb3afa6c3a6184f4402255af5880dc3cc2",
+  "generation": {
+   "name": "e80-e-outback",
+   "tier": "easy",
+   "route": "outback",
+   "gen_seed": 1537891725,
+   "ep_seed": 103257656,
+   "attempts": 2,
+   "n_wp": 4,
+   "lanes": 2,
+   "vmax_lane": 2.0759,
+   "n_buoy": 31,
+   "n_pier": 12,
+   "n_moored": 6,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e81-e-bend",
+  "path": "./E4/e81-e-bend.json",
+  "seed": 213239806,
+  "reference": {
+   "L_star": 275.42,
+   "T_star": 138.96,
+   "C_star": 10.0,
+   "n_wp": 2,
+   "lanes": 1
+  },
+  "family": "E",
+  "sha256": "13da11c2558318de9731c69a9aa0b01e2dc8db665b465d3b5e427c9aa7c31d2c",
+  "generation": {
+   "name": "e81-e-bend",
+   "tier": "easy",
+   "route": "bend",
+   "gen_seed": 1090328270,
+   "ep_seed": 213239806,
+   "attempts": 14,
+   "n_wp": 2,
+   "lanes": 1,
+   "vmax_lane": 2.0014,
+   "n_buoy": 25,
+   "n_pier": 19,
+   "n_moored": 8,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e82-e-along",
+  "path": "./E4/e82-e-along.json",
+  "seed": 121473063,
+  "reference": {
+   "L_star": 298.21,
+   "T_star": 150.35,
+   "C_star": 10.0,
+   "n_wp": 5,
+   "lanes": 2
+  },
+  "family": "E",
+  "sha256": "7d23ca66736e83a11de14d42d03b7c2c098efe876a0e998632571abd9510c3a1",
+  "generation": {
+   "name": "e82-e-along",
+   "tier": "easy",
+   "route": "along",
+   "gen_seed": 332256726,
+   "ep_seed": 121473063,
+   "attempts": 5,
+   "n_wp": 5,
+   "lanes": 2,
+   "vmax_lane": 1.9317,
+   "n_buoy": 24,
+   "n_pier": 7,
+   "n_moored": 5,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e83-m-along",
+  "path": "./E4/e83-m-along.json",
+  "seed": 272871603,
+  "reference": {
+   "L_star": 265.9,
+   "T_star": 134.2,
+   "C_star": 8.501,
+   "n_wp": 5,
+   "lanes": 3
+  },
+  "family": "E",
+  "sha256": "9c69637af0798e82bfbade21f3ab7ebe5e7faccfed8a6e4d2943a7135d20de3b",
+  "generation": {
+   "name": "e83-m-along",
+   "tier": "medium",
+   "route": "along",
+   "gen_seed": 1021645984,
+   "ep_seed": 272871603,
+   "attempts": 2,
+   "n_wp": 5,
+   "lanes": 3,
+   "vmax_lane": 2.3304,
+   "n_buoy": 17,
+   "n_pier": 8,
+   "n_moored": 4,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e84-m-zigzag",
+  "path": "./E4/e84-m-zigzag.json",
+  "seed": 1786017554,
+  "reference": {
+   "L_star": 322.57,
+   "T_star": 162.53,
+   "C_star": 7.314,
+   "n_wp": 5,
+   "lanes": 1
+  },
+  "family": "E",
+  "sha256": "5eec18f0ad25d3be03fb77f512ab21d5286ccf7dc26d41f9d449bddaf11f3137",
+  "generation": {
+   "name": "e84-m-zigzag",
+   "tier": "medium",
+   "route": "zigzag",
+   "gen_seed": 532817012,
+   "ep_seed": 1786017554,
+   "attempts": 4,
+   "n_wp": 5,
+   "lanes": 1,
+   "vmax_lane": 2.4385,
+   "n_buoy": 22,
+   "n_pier": 13,
+   "n_moored": 6,
+   "n_dock": 1
+  }
+ },
+ {
+  "name": "e85-m-outback",
+  "path": "./E4/e85-m-outback.json",
+  "seed": 416430001,
+  "reference": {
+   "L_star": 401.23,
+   "T_star": 201.86,
+   "C_star": 6.423,
+   "n_wp": 7,
+   "lanes": 1
+  },
+  "family": "E",
+  "sha256": "d3ca2becb2971378990e9107acda7497356ed8774936fc97d1b12d37c84345c6",
+  "generation": {
+   "name": "e85-m-outback",
+   "tier": "medium",
+   "route": "outback",
+   "gen_seed": 187759130,
+   "ep_seed": 416430001,
+   "attempts": 1,
+   "n_wp": 7,
+   "lanes": 1,
+   "vmax_lane": 1.9195,
+   "n_buoy": 18,
+   "n_pier": 10,
+   "n_moored": 7,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e86-m-outback",
+  "path": "./E4/e86-m-outback.json",
+  "seed": 1970814145,
+  "reference": {
+   "L_star": 404.03,
+   "T_star": 203.26,
+   "C_star": 2.078,
+   "n_wp": 4,
+   "lanes": 2
+  },
+  "family": "E",
+  "sha256": "0cf25e6a7558e39b8e08fb487103d1bf30fec1c4083595c98a91a4869b3bc827",
+  "generation": {
+   "name": "e86-m-outback",
+   "tier": "medium",
+   "route": "outback",
+   "gen_seed": 1799039587,
+   "ep_seed": 1970814145,
+   "attempts": 4,
+   "n_wp": 4,
+   "lanes": 2,
+   "vmax_lane": 2.2294,
+   "n_buoy": 22,
+   "n_pier": 18,
+   "n_moored": 6,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e87-h-bend",
+  "path": "./E4/e87-h-bend.json",
+  "seed": 977649559,
+  "reference": {
+   "L_star": 278.17,
+   "T_star": 140.33,
+   "C_star": 1.354,
+   "n_wp": 5,
+   "lanes": 0
+  },
+  "family": "E",
+  "sha256": "98e00f15f6e8c10fcde31a87e5e3ed2e441e8bbb3a551c3d9e38ab6b24fc8b06",
+  "generation": {
+   "name": "e87-h-bend",
+   "tier": "hard",
+   "route": "bend",
+   "gen_seed": 1675231932,
+   "ep_seed": 977649559,
+   "attempts": 11,
+   "n_wp": 5,
+   "lanes": 0,
+   "vmax_lane": 0,
+   "n_buoy": 18,
+   "n_pier": 9,
+   "n_moored": 7,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e89-h-along",
+  "path": "./E4/e89-h-along.json",
+  "seed": 1164955943,
+  "reference": {
+   "L_star": 272.32,
+   "T_star": 137.41,
+   "C_star": 2.394,
+   "n_wp": 5,
+   "lanes": 0
+  },
+  "family": "E",
+  "sha256": "ab78e5b232bf2932400521180000e765e1da1c5e642ce01c8dde46a960e0c644",
+  "generation": {
+   "name": "e89-h-along",
+   "tier": "hard",
+   "route": "along",
+   "gen_seed": 697744274,
+   "ep_seed": 1164955943,
+   "attempts": 5,
+   "n_wp": 5,
+   "lanes": 0,
+   "vmax_lane": 0,
+   "n_buoy": 21,
+   "n_pier": 9,
+   "n_moored": 7,
+   "n_dock": 1
+  }
+ },
+ {
+  "name": "e90-e-outback",
+  "path": "./E4/e90-e-outback.json",
+  "seed": 1815668039,
+  "reference": {
+   "L_star": 316.45,
+   "T_star": 159.47,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 2
+  },
+  "family": "E",
+  "sha256": "d90c45c25d97a1a0bd323b44a5e3b0107efac6f42d1e45dd6ef635e4e3a6a893",
+  "generation": {
+   "name": "e90-e-outback",
+   "tier": "easy",
+   "route": "outback",
+   "gen_seed": 786682859,
+   "ep_seed": 1815668039,
+   "attempts": 3,
+   "n_wp": 3,
+   "lanes": 2,
+   "vmax_lane": 1.9026,
+   "n_buoy": 28,
+   "n_pier": 12,
+   "n_moored": 4,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "e91-e-outback",
+  "path": "./E4/e91-e-outback.json",
+  "seed": 679361747,
+  "reference": {
+   "L_star": 346.94,
+   "T_star": 174.72,
+   "C_star": 9.258,
+   "n_wp": 4,
+   "lanes": 2
+  },
+  "family": "E",
+  "sha256": "3254a0df5227f0003a2d5cf0b843a3f97e71f4526131aa555ac84d231bc69eff",
+  "generation": {
+   "name": "e91-e-outback",
+   "tier": "easy",
+   "route": "outback",
+   "gen_seed": 1057389291,
+   "ep_seed": 679361747,
+   "attempts": 5,
+   "n_wp": 4,
+   "lanes": 2,
+   "vmax_lane": 2.4925,
+   "n_buoy": 30,
+   "n_pier": 14,
+   "n_moored": 7,
+   "n_dock": 0
+  }
+ },
+ {
+  "name": "practice-01",
+  "path": "${USVNAV_KIT}/sets/practice/courses/practice-01.json",
+  "seed": 324580989,
+  "reference": {
+   "L_star": 278.74,
+   "T_star": 140.62,
+   "C_star": 1.138,
+   "n_wp": 5,
+   "lanes": 2
+  },
+  "family": "E",
+  "sha256": "fca1f45ccd30d97901308090d9043f457786e5ff0bb64b659113d1a51d23502e"
+ },
+ {
+  "name": "practice-02",
+  "path": "${USVNAV_KIT}/sets/practice/courses/practice-02.json",
+  "seed": 1684610879,
+  "reference": {
+   "L_star": 294.25,
+   "T_star": 148.37,
+   "C_star": 3.677,
+   "n_wp": 4,
+   "lanes": 2
+  },
+  "family": "E",
+  "sha256": "0d3d475ca0562ab1f419badce6fb9f239895e3776ee2f71f5380979a2a7b3f58"
+ },
+ {
+  "name": "practice-03",
+  "path": "${USVNAV_KIT}/sets/practice/courses/practice-03.json",
+  "seed": 1993758157,
+  "reference": {
+   "L_star": 488.67,
+   "T_star": 245.59,
+   "C_star": 3.92,
+   "n_wp": 7,
+   "lanes": 3
+  },
+  "family": "E",
+  "sha256": "1d54a75e6ac9c4bdcfc301f0dc354ca51fb39dbfb84a8f100e1e54cc39c16384"
+ },
+ {
+  "name": "practice-04",
+  "path": "${USVNAV_KIT}/sets/practice/courses/practice-04.json",
+  "seed": 258875975,
+  "reference": {
+   "L_star": 534.2,
+   "T_star": 268.35,
+   "C_star": 4.703,
+   "n_wp": 6,
+   "lanes": 2
+  },
+  "family": "E",
+  "sha256": "fd14e98e53bd3778d351382440f59da9835fd05d6ece429d6bf165ac1e130a83"
+ }
+]

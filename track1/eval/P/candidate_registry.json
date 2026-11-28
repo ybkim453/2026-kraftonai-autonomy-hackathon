@@ -1,0 +1,2940 @@
+{
+ "utc": "2026-10-29T12:09:47.253036+00:00",
+ "prerequisite": "primary calibration PASSES; no episodes launched by this registry",
+ "versions": {
+  "coast": {
+   "path": null,
+   "hashes": {
+    "agent.py": "8eb62ae705f769ce2d71f41daa23946177c1f99c57cb672044b22489466f771d",
+    "config.json": "93295df0656f06843753a03bbf89d30de97c678335655c16787f4a3aeaf0cb5e",
+    "gridmap.py": "b7354920585650b789cd833dda1e7ae453f2286e1ea5f072a4896626b0fa5a1e",
+    "mpc.py": "d09c3df0a1b21db7c881bf9a5d323e705d724b8e8ee60ea6efdb4d1f71938d12",
+    "perception.py": "4d5a564074c700d6ee7b31c3565ce4ef902e2a7c56503ccb8eebb86c491858e0",
+    "planner.py": "0d4ba462a117aa3ae612726f999aec755039e3b4b30beba63690789e263d9da2",
+    "submission.json": "1979e8630dd14fc9005f2fa7790be7aa3e0c0745a1cdb9a4172bcb167108db09",
+    "tracks.py": "9076fa424eb23235955e0b072530547ff0dd7dc44ceda604dddfaac8a94fd90f"
+   }
+  },
+  "dyn": {
+   "path": null,
+   "hashes": {
+    "agent.py": "8eb62ae705f769ce2d71f41daa23946177c1f99c57cb672044b22489466f771d",
+    "config.json": "440c7e081ad2a78d6079318a77619a01d23d04fac484157f60459b43bde10ddf",
+    "gridmap.py": "b7354920585650b789cd833dda1e7ae453f2286e1ea5f072a4896626b0fa5a1e",
+    "mpc.py": "39ae8d56f7c5af92ed4568557e24131f957789eb0318bc806229cb9540aaa8d4",
+    "perception.py": "4d5a564074c700d6ee7b31c3565ce4ef902e2a7c56503ccb8eebb86c491858e0",
+    "planner.py": "0d4ba462a117aa3ae612726f999aec755039e3b4b30beba63690789e263d9da2",
+    "submission.json": "1979e8630dd14fc9005f2fa7790be7aa3e0c0745a1cdb9a4172bcb167108db09",
+    "tracks.py": "69e9d6990352c7f873076c396a7d5d9b34e8ca41d3eea83d828cf724f070070d"
+   }
+  },
+  "local": {
+   "path": null,
+   "hashes": {
+    "agent.py": "8eb62ae705f769ce2d71f41daa23946177c1f99c57cb672044b22489466f771d",
+    "config.json": "ce69fc8ba58ad25860664bdbad435db075ba75d1f302cfdcc2b2032ca29d31b5",
+    "gridmap.py": "b7354920585650b789cd833dda1e7ae453f2286e1ea5f072a4896626b0fa5a1e",
+    "mpc.py": "d09c3df0a1b21db7c881bf9a5d323e705d724b8e8ee60ea6efdb4d1f71938d12",
+    "perception.py": "4d5a564074c700d6ee7b31c3565ce4ef902e2a7c56503ccb8eebb86c491858e0",
+    "planner.py": "0d4ba462a117aa3ae612726f999aec755039e3b4b30beba63690789e263d9da2",
+    "submission.json": "1979e8630dd14fc9005f2fa7790be7aa3e0c0745a1cdb9a4172bcb167108db09",
+    "tracks.py": "69e9d6990352c7f873076c396a7d5d9b34e8ca41d3eea83d828cf724f070070d"
+   }
+  },
+  "jointlocal": {
+   "path": null,
+   "hashes": {
+    "agent.py": "8eb62ae705f769ce2d71f41daa23946177c1f99c57cb672044b22489466f771d",
+    "config.json": "d3c180b555c5e1eabc810eba1786d80a7c316a38091edb1f44f300523e0f0c09",
+    "gridmap.py": "b7354920585650b789cd833dda1e7ae453f2286e1ea5f072a4896626b0fa5a1e",
+    "mpc.py": "d09c3df0a1b21db7c881bf9a5d323e705d724b8e8ee60ea6efdb4d1f71938d12",
+    "perception.py": "4d5a564074c700d6ee7b31c3565ce4ef902e2a7c56503ccb8eebb86c491858e0",
+    "planner.py": "0d4ba462a117aa3ae612726f999aec755039e3b4b30beba63690789e263d9da2",
+    "submission.json": "1979e8630dd14fc9005f2fa7790be7aa3e0c0745a1cdb9a4172bcb167108db09",
+    "tracks.py": "69e9d6990352c7f873076c396a7d5d9b34e8ca41d3eea83d828cf724f070070d"
+   }
+  }
+ },
+ "jobs": [
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "e06-m-along",
+   "sub": null,
+   "path": "../E/E1/e06-m-along.json",
+   "seed": 139947176,
+   "out": "./raw/P__coast__1-3__e06-m-along.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "e06-m-along__p0",
+   "sub": null,
+   "path": "./courses/e06-m-along__p0.json",
+   "seed": 1139342365,
+   "out": "./raw/P__coast__1-3__e06-m-along__p0.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "e06-m-along__p1",
+   "sub": null,
+   "path": "./courses/e06-m-along__p1.json",
+   "seed": 480858841,
+   "out": "./raw/P__coast__1-3__e06-m-along__p1.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "e06-m-along__p2",
+   "sub": null,
+   "path": "./courses/e06-m-along__p2.json",
+   "seed": 981891942,
+   "out": "./raw/P__coast__1-3__e06-m-along__p2.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "e06-m-along__p3",
+   "sub": null,
+   "path": "./courses/e06-m-along__p3.json",
+   "seed": 159477263,
+   "out": "./raw/P__coast__1-3__e06-m-along__p3.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "e18-h-along",
+   "sub": null,
+   "path": "../E/E1/e18-h-along.json",
+   "seed": 1753320771,
+   "out": "./raw/P__coast__1-3__e18-h-along.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "e18-h-along__p0",
+   "sub": null,
+   "path": "./courses/e18-h-along__p0.json",
+   "seed": 1785978800,
+   "out": "./raw/P__coast__1-3__e18-h-along__p0.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "e18-h-along__p1",
+   "sub": null,
+   "path": "./courses/e18-h-along__p1.json",
+   "seed": 1045056840,
+   "out": "./raw/P__coast__1-3__e18-h-along__p1.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "e18-h-along__p2",
+   "sub": null,
+   "path": "./courses/e18-h-along__p2.json",
+   "seed": 831803888,
+   "out": "./raw/P__coast__1-3__e18-h-along__p2.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "e18-h-along__p3",
+   "sub": null,
+   "path": "./courses/e18-h-along__p3.json",
+   "seed": 624677970,
+   "out": "./raw/P__coast__1-3__e18-h-along__p3.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "e39-h-along",
+   "sub": null,
+   "path": "../E/E1/e39-h-along.json",
+   "seed": 1698619494,
+   "out": "./raw/P__coast__1-3__e39-h-along.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "e39-h-along__p0",
+   "sub": null,
+   "path": "./courses/e39-h-along__p0.json",
+   "seed": 460972860,
+   "out": "./raw/P__coast__1-3__e39-h-along__p0.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "e39-h-along__p1",
+   "sub": null,
+   "path": "./courses/e39-h-along__p1.json",
+   "seed": 1555588581,
+   "out": "./raw/P__coast__1-3__e39-h-along__p1.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "e39-h-along__p2",
+   "sub": null,
+   "path": "./courses/e39-h-along__p2.json",
+   "seed": 527051034,
+   "out": "./raw/P__coast__1-3__e39-h-along__p2.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "e39-h-along__p3",
+   "sub": null,
+   "path": "./courses/e39-h-along__p3.json",
+   "seed": 520175080,
+   "out": "./raw/P__coast__1-3__e39-h-along__p3.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "e52-e-outback",
+   "sub": null,
+   "path": "../E/E2/e52-e-outback.json",
+   "seed": 309059857,
+   "out": "./raw/P__coast__1-3__e52-e-outback.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "e52-e-outback__p0",
+   "sub": null,
+   "path": "./courses/e52-e-outback__p0.json",
+   "seed": 2075961178,
+   "out": "./raw/P__coast__1-3__e52-e-outback__p0.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "e52-e-outback__p1",
+   "sub": null,
+   "path": "./courses/e52-e-outback__p1.json",
+   "seed": 1671472999,
+   "out": "./raw/P__coast__1-3__e52-e-outback__p1.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "e52-e-outback__p2",
+   "sub": null,
+   "path": "./courses/e52-e-outback__p2.json",
+   "seed": 22018433,
+   "out": "./raw/P__coast__1-3__e52-e-outback__p2.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "e52-e-outback__p3",
+   "sub": null,
+   "path": "./courses/e52-e-outback__p3.json",
+   "seed": 314275963,
+   "out": "./raw/P__coast__1-3__e52-e-outback__p3.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "e65-m-bend",
+   "sub": null,
+   "path": "../E/E3/e65-m-bend.json",
+   "seed": 1770264966,
+   "out": "./raw/P__coast__1-3__e65-m-bend.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "e65-m-bend__p0",
+   "sub": null,
+   "path": "./courses/e65-m-bend__p0.json",
+   "seed": 1065849061,
+   "out": "./raw/P__coast__1-3__e65-m-bend__p0.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "e65-m-bend__p1",
+   "sub": null,
+   "path": "./courses/e65-m-bend__p1.json",
+   "seed": 1625618064,
+   "out": "./raw/P__coast__1-3__e65-m-bend__p1.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "e65-m-bend__p2",
+   "sub": null,
+   "path": "./courses/e65-m-bend__p2.json",
+   "seed": 299265643,
+   "out": "./raw/P__coast__1-3__e65-m-bend__p2.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "e65-m-bend__p3",
+   "sub": null,
+   "path": "./courses/e65-m-bend__p3.json",
+   "seed": 1416883821,
+   "out": "./raw/P__coast__1-3__e65-m-bend__p3.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "e85-m-outback",
+   "sub": null,
+   "path": "../E/E4/e85-m-outback.json",
+   "seed": 416430001,
+   "out": "./raw/P__coast__1-3__e85-m-outback.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "e85-m-outback__p0",
+   "sub": null,
+   "path": "./courses/e85-m-outback__p0.json",
+   "seed": 1586428763,
+   "out": "./raw/P__coast__1-3__e85-m-outback__p0.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "e85-m-outback__p1",
+   "sub": null,
+   "path": "./courses/e85-m-outback__p1.json",
+   "seed": 648006807,
+   "out": "./raw/P__coast__1-3__e85-m-outback__p1.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "e85-m-outback__p2",
+   "sub": null,
+   "path": "./courses/e85-m-outback__p2.json",
+   "seed": 43068741,
+   "out": "./raw/P__coast__1-3__e85-m-outback__p2.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "e85-m-outback__p3",
+   "sub": null,
+   "path": "./courses/e85-m-outback__p3.json",
+   "seed": 74872961,
+   "out": "./raw/P__coast__1-3__e85-m-outback__p3.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "practice-03",
+   "sub": null,
+   "path": "${USVNAV_KIT}/sets/practice/courses/practice-03.json",
+   "seed": 1993758157,
+   "out": "./raw/P__coast__1-3__practice-03.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "practice-03__p0",
+   "sub": null,
+   "path": "./courses/practice-03__p0.json",
+   "seed": 564149281,
+   "out": "./raw/P__coast__1-3__practice-03__p0.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "practice-03__p1",
+   "sub": null,
+   "path": "./courses/practice-03__p1.json",
+   "seed": 209308833,
+   "out": "./raw/P__coast__1-3__practice-03__p1.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "practice-03__p2",
+   "sub": null,
+   "path": "./courses/practice-03__p2.json",
+   "seed": 1700912307,
+   "out": "./raw/P__coast__1-3__practice-03__p2.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "practice-03__p3",
+   "sub": null,
+   "path": "./courses/practice-03__p3.json",
+   "seed": 204286879,
+   "out": "./raw/P__coast__1-3__practice-03__p3.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "practice-04",
+   "sub": null,
+   "path": "${USVNAV_KIT}/sets/practice/courses/practice-04.json",
+   "seed": 258875975,
+   "out": "./raw/P__coast__1-3__practice-04.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "practice-04__p0",
+   "sub": null,
+   "path": "./courses/practice-04__p0.json",
+   "seed": 384875347,
+   "out": "./raw/P__coast__1-3__practice-04__p0.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "practice-04__p1",
+   "sub": null,
+   "path": "./courses/practice-04__p1.json",
+   "seed": 1559436858,
+   "out": "./raw/P__coast__1-3__practice-04__p1.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "practice-04__p2",
+   "sub": null,
+   "path": "./courses/practice-04__p2.json",
+   "seed": 1909749344,
+   "out": "./raw/P__coast__1-3__practice-04__p2.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "practice-04__p3",
+   "sub": null,
+   "path": "./courses/practice-04__p3.json",
+   "seed": 2051072605,
+   "out": "./raw/P__coast__1-3__practice-04__p3.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "r09-crossing",
+   "sub": null,
+   "path": "../R/courses/r09-crossing.json",
+   "seed": 2026111983,
+   "out": "./raw/P__coast__1-3__r09-crossing.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "r09-crossing__p0",
+   "sub": null,
+   "path": "./courses/r09-crossing__p0.json",
+   "seed": 679867156,
+   "out": "./raw/P__coast__1-3__r09-crossing__p0.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "r09-crossing__p1",
+   "sub": null,
+   "path": "./courses/r09-crossing__p1.json",
+   "seed": 284651466,
+   "out": "./raw/P__coast__1-3__r09-crossing__p1.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "r09-crossing__p2",
+   "sub": null,
+   "path": "./courses/r09-crossing__p2.json",
+   "seed": 1514316381,
+   "out": "./raw/P__coast__1-3__r09-crossing__p2.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "r09-crossing__p3",
+   "sub": null,
+   "path": "./courses/r09-crossing__p3.json",
+   "seed": 1224040797,
+   "out": "./raw/P__coast__1-3__r09-crossing__p3.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "r18-headon",
+   "sub": null,
+   "path": "../R/courses/r18-headon.json",
+   "seed": 2026121064,
+   "out": "./raw/P__coast__1-3__r18-headon.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "r18-headon__p0",
+   "sub": null,
+   "path": "./courses/r18-headon__p0.json",
+   "seed": 1915134290,
+   "out": "./raw/P__coast__1-3__r18-headon__p0.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "r18-headon__p1",
+   "sub": null,
+   "path": "./courses/r18-headon__p1.json",
+   "seed": 886112587,
+   "out": "./raw/P__coast__1-3__r18-headon__p1.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "r18-headon__p2",
+   "sub": null,
+   "path": "./courses/r18-headon__p2.json",
+   "seed": 1165781530,
+   "out": "./raw/P__coast__1-3__r18-headon__p2.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "r18-headon__p3",
+   "sub": null,
+   "path": "./courses/r18-headon__p3.json",
+   "seed": 2006404139,
+   "out": "./raw/P__coast__1-3__r18-headon__p3.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "r24-overtaking",
+   "sub": null,
+   "path": "../R/courses/r24-overtaking.json",
+   "seed": 2026127118,
+   "out": "./raw/P__coast__1-3__r24-overtaking.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "r24-overtaking__p0",
+   "sub": null,
+   "path": "./courses/r24-overtaking__p0.json",
+   "seed": 2108579850,
+   "out": "./raw/P__coast__1-3__r24-overtaking__p0.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "r24-overtaking__p1",
+   "sub": null,
+   "path": "./courses/r24-overtaking__p1.json",
+   "seed": 1680899262,
+   "out": "./raw/P__coast__1-3__r24-overtaking__p1.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "r24-overtaking__p2",
+   "sub": null,
+   "path": "./courses/r24-overtaking__p2.json",
+   "seed": 779739337,
+   "out": "./raw/P__coast__1-3__r24-overtaking__p2.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "r24-overtaking__p3",
+   "sub": null,
+   "path": "./courses/r24-overtaking__p3.json",
+   "seed": 75868349,
+   "out": "./raw/P__coast__1-3__r24-overtaking__p3.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "r34-berth",
+   "sub": null,
+   "path": "../R/courses/r34-berth.json",
+   "seed": 2026137208,
+   "out": "./raw/P__coast__1-3__r34-berth.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "r34-berth__p0",
+   "sub": null,
+   "path": "./courses/r34-berth__p0.json",
+   "seed": 1925332088,
+   "out": "./raw/P__coast__1-3__r34-berth__p0.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "r34-berth__p1",
+   "sub": null,
+   "path": "./courses/r34-berth__p1.json",
+   "seed": 743933700,
+   "out": "./raw/P__coast__1-3__r34-berth__p1.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "r34-berth__p2",
+   "sub": null,
+   "path": "./courses/r34-berth__p2.json",
+   "seed": 781376646,
+   "out": "./raw/P__coast__1-3__r34-berth__p2.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "r34-berth__p3",
+   "sub": null,
+   "path": "./courses/r34-berth__p3.json",
+   "seed": 1883100998,
+   "out": "./raw/P__coast__1-3__r34-berth__p3.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "r43-gaptraffic",
+   "sub": null,
+   "path": "../R/courses/r43-gaptraffic.json",
+   "seed": 2026146289,
+   "out": "./raw/P__coast__1-3__r43-gaptraffic.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "r43-gaptraffic__p0",
+   "sub": null,
+   "path": "./courses/r43-gaptraffic__p0.json",
+   "seed": 458096274,
+   "out": "./raw/P__coast__1-3__r43-gaptraffic__p0.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "r43-gaptraffic__p1",
+   "sub": null,
+   "path": "./courses/r43-gaptraffic__p1.json",
+   "seed": 859365535,
+   "out": "./raw/P__coast__1-3__r43-gaptraffic__p1.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "r43-gaptraffic__p2",
+   "sub": null,
+   "path": "./courses/r43-gaptraffic__p2.json",
+   "seed": 437733561,
+   "out": "./raw/P__coast__1-3__r43-gaptraffic__p2.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "r43-gaptraffic__p3",
+   "sub": null,
+   "path": "./courses/r43-gaptraffic__p3.json",
+   "seed": 566975017,
+   "out": "./raw/P__coast__1-3__r43-gaptraffic__p3.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "r53-buoys",
+   "sub": null,
+   "path": "../R/courses/r53-buoys.json",
+   "seed": 2026156379,
+   "out": "./raw/P__coast__1-3__r53-buoys.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "r53-buoys__p0",
+   "sub": null,
+   "path": "./courses/r53-buoys__p0.json",
+   "seed": 928044900,
+   "out": "./raw/P__coast__1-3__r53-buoys__p0.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "r53-buoys__p1",
+   "sub": null,
+   "path": "./courses/r53-buoys__p1.json",
+   "seed": 102935730,
+   "out": "./raw/P__coast__1-3__r53-buoys__p1.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "r53-buoys__p2",
+   "sub": null,
+   "path": "./courses/r53-buoys__p2.json",
+   "seed": 897429505,
+   "out": "./raw/P__coast__1-3__r53-buoys__p2.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "r53-buoys__p3",
+   "sub": null,
+   "path": "./courses/r53-buoys__p3.json",
+   "seed": 354210027,
+   "out": "./raw/P__coast__1-3__r53-buoys__p3.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "r67-passage",
+   "sub": null,
+   "path": "../R/courses/r67-passage.json",
+   "seed": 2026170505,
+   "out": "./raw/P__coast__1-3__r67-passage.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "r67-passage__p0",
+   "sub": null,
+   "path": "./courses/r67-passage__p0.json",
+   "seed": 1630948340,
+   "out": "./raw/P__coast__1-3__r67-passage__p0.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "r67-passage__p1",
+   "sub": null,
+   "path": "./courses/r67-passage__p1.json",
+   "seed": 271323081,
+   "out": "./raw/P__coast__1-3__r67-passage__p1.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "r67-passage__p2",
+   "sub": null,
+   "path": "./courses/r67-passage__p2.json",
+   "seed": 170854314,
+   "out": "./raw/P__coast__1-3__r67-passage__p2.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "r67-passage__p3",
+   "sub": null,
+   "path": "./courses/r67-passage__p3.json",
+   "seed": 1642122940,
+   "out": "./raw/P__coast__1-3__r67-passage__p3.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "r70-benddock",
+   "sub": null,
+   "path": "../R/courses/r70-benddock.json",
+   "seed": 2026173532,
+   "out": "./raw/P__coast__1-3__r70-benddock.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "r70-benddock__p0",
+   "sub": null,
+   "path": "./courses/r70-benddock__p0.json",
+   "seed": 1631367706,
+   "out": "./raw/P__coast__1-3__r70-benddock__p0.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "r70-benddock__p1",
+   "sub": null,
+   "path": "./courses/r70-benddock__p1.json",
+   "seed": 447980801,
+   "out": "./raw/P__coast__1-3__r70-benddock__p1.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "r70-benddock__p2",
+   "sub": null,
+   "path": "./courses/r70-benddock__p2.json",
+   "seed": 602650193,
+   "out": "./raw/P__coast__1-3__r70-benddock__p2.json"
+  },
+  {
+   "version": "coast",
+   "cond": "1-3",
+   "course": "r70-benddock__p3",
+   "sub": null,
+   "path": "./courses/r70-benddock__p3.json",
+   "seed": 1278112689,
+   "out": "./raw/P__coast__1-3__r70-benddock__p3.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "e06-m-along",
+   "sub": null,
+   "path": "../E/E1/e06-m-along.json",
+   "seed": 139947176,
+   "out": "./raw/P__dyn__1-3__e06-m-along.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "e06-m-along__p0",
+   "sub": null,
+   "path": "./courses/e06-m-along__p0.json",
+   "seed": 1139342365,
+   "out": "./raw/P__dyn__1-3__e06-m-along__p0.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "e06-m-along__p1",
+   "sub": null,
+   "path": "./courses/e06-m-along__p1.json",
+   "seed": 480858841,
+   "out": "./raw/P__dyn__1-3__e06-m-along__p1.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "e06-m-along__p2",
+   "sub": null,
+   "path": "./courses/e06-m-along__p2.json",
+   "seed": 981891942,
+   "out": "./raw/P__dyn__1-3__e06-m-along__p2.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "e06-m-along__p3",
+   "sub": null,
+   "path": "./courses/e06-m-along__p3.json",
+   "seed": 159477263,
+   "out": "./raw/P__dyn__1-3__e06-m-along__p3.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "e18-h-along",
+   "sub": null,
+   "path": "../E/E1/e18-h-along.json",
+   "seed": 1753320771,
+   "out": "./raw/P__dyn__1-3__e18-h-along.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "e18-h-along__p0",
+   "sub": null,
+   "path": "./courses/e18-h-along__p0.json",
+   "seed": 1785978800,
+   "out": "./raw/P__dyn__1-3__e18-h-along__p0.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "e18-h-along__p1",
+   "sub": null,
+   "path": "./courses/e18-h-along__p1.json",
+   "seed": 1045056840,
+   "out": "./raw/P__dyn__1-3__e18-h-along__p1.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "e18-h-along__p2",
+   "sub": null,
+   "path": "./courses/e18-h-along__p2.json",
+   "seed": 831803888,
+   "out": "./raw/P__dyn__1-3__e18-h-along__p2.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "e18-h-along__p3",
+   "sub": null,
+   "path": "./courses/e18-h-along__p3.json",
+   "seed": 624677970,
+   "out": "./raw/P__dyn__1-3__e18-h-along__p3.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "e39-h-along",
+   "sub": null,
+   "path": "../E/E1/e39-h-along.json",
+   "seed": 1698619494,
+   "out": "./raw/P__dyn__1-3__e39-h-along.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "e39-h-along__p0",
+   "sub": null,
+   "path": "./courses/e39-h-along__p0.json",
+   "seed": 460972860,
+   "out": "./raw/P__dyn__1-3__e39-h-along__p0.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "e39-h-along__p1",
+   "sub": null,
+   "path": "./courses/e39-h-along__p1.json",
+   "seed": 1555588581,
+   "out": "./raw/P__dyn__1-3__e39-h-along__p1.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "e39-h-along__p2",
+   "sub": null,
+   "path": "./courses/e39-h-along__p2.json",
+   "seed": 527051034,
+   "out": "./raw/P__dyn__1-3__e39-h-along__p2.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "e39-h-along__p3",
+   "sub": null,
+   "path": "./courses/e39-h-along__p3.json",
+   "seed": 520175080,
+   "out": "./raw/P__dyn__1-3__e39-h-along__p3.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "e52-e-outback",
+   "sub": null,
+   "path": "../E/E2/e52-e-outback.json",
+   "seed": 309059857,
+   "out": "./raw/P__dyn__1-3__e52-e-outback.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "e52-e-outback__p0",
+   "sub": null,
+   "path": "./courses/e52-e-outback__p0.json",
+   "seed": 2075961178,
+   "out": "./raw/P__dyn__1-3__e52-e-outback__p0.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "e52-e-outback__p1",
+   "sub": null,
+   "path": "./courses/e52-e-outback__p1.json",
+   "seed": 1671472999,
+   "out": "./raw/P__dyn__1-3__e52-e-outback__p1.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "e52-e-outback__p2",
+   "sub": null,
+   "path": "./courses/e52-e-outback__p2.json",
+   "seed": 22018433,
+   "out": "./raw/P__dyn__1-3__e52-e-outback__p2.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "e52-e-outback__p3",
+   "sub": null,
+   "path": "./courses/e52-e-outback__p3.json",
+   "seed": 314275963,
+   "out": "./raw/P__dyn__1-3__e52-e-outback__p3.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "e65-m-bend",
+   "sub": null,
+   "path": "../E/E3/e65-m-bend.json",
+   "seed": 1770264966,
+   "out": "./raw/P__dyn__1-3__e65-m-bend.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "e65-m-bend__p0",
+   "sub": null,
+   "path": "./courses/e65-m-bend__p0.json",
+   "seed": 1065849061,
+   "out": "./raw/P__dyn__1-3__e65-m-bend__p0.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "e65-m-bend__p1",
+   "sub": null,
+   "path": "./courses/e65-m-bend__p1.json",
+   "seed": 1625618064,
+   "out": "./raw/P__dyn__1-3__e65-m-bend__p1.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "e65-m-bend__p2",
+   "sub": null,
+   "path": "./courses/e65-m-bend__p2.json",
+   "seed": 299265643,
+   "out": "./raw/P__dyn__1-3__e65-m-bend__p2.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "e65-m-bend__p3",
+   "sub": null,
+   "path": "./courses/e65-m-bend__p3.json",
+   "seed": 1416883821,
+   "out": "./raw/P__dyn__1-3__e65-m-bend__p3.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "e85-m-outback",
+   "sub": null,
+   "path": "../E/E4/e85-m-outback.json",
+   "seed": 416430001,
+   "out": "./raw/P__dyn__1-3__e85-m-outback.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "e85-m-outback__p0",
+   "sub": null,
+   "path": "./courses/e85-m-outback__p0.json",
+   "seed": 1586428763,
+   "out": "./raw/P__dyn__1-3__e85-m-outback__p0.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "e85-m-outback__p1",
+   "sub": null,
+   "path": "./courses/e85-m-outback__p1.json",
+   "seed": 648006807,
+   "out": "./raw/P__dyn__1-3__e85-m-outback__p1.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "e85-m-outback__p2",
+   "sub": null,
+   "path": "./courses/e85-m-outback__p2.json",
+   "seed": 43068741,
+   "out": "./raw/P__dyn__1-3__e85-m-outback__p2.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "e85-m-outback__p3",
+   "sub": null,
+   "path": "./courses/e85-m-outback__p3.json",
+   "seed": 74872961,
+   "out": "./raw/P__dyn__1-3__e85-m-outback__p3.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "practice-03",
+   "sub": null,
+   "path": "${USVNAV_KIT}/sets/practice/courses/practice-03.json",
+   "seed": 1993758157,
+   "out": "./raw/P__dyn__1-3__practice-03.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "practice-03__p0",
+   "sub": null,
+   "path": "./courses/practice-03__p0.json",
+   "seed": 564149281,
+   "out": "./raw/P__dyn__1-3__practice-03__p0.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "practice-03__p1",
+   "sub": null,
+   "path": "./courses/practice-03__p1.json",
+   "seed": 209308833,
+   "out": "./raw/P__dyn__1-3__practice-03__p1.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "practice-03__p2",
+   "sub": null,
+   "path": "./courses/practice-03__p2.json",
+   "seed": 1700912307,
+   "out": "./raw/P__dyn__1-3__practice-03__p2.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "practice-03__p3",
+   "sub": null,
+   "path": "./courses/practice-03__p3.json",
+   "seed": 204286879,
+   "out": "./raw/P__dyn__1-3__practice-03__p3.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "practice-04",
+   "sub": null,
+   "path": "${USVNAV_KIT}/sets/practice/courses/practice-04.json",
+   "seed": 258875975,
+   "out": "./raw/P__dyn__1-3__practice-04.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "practice-04__p0",
+   "sub": null,
+   "path": "./courses/practice-04__p0.json",
+   "seed": 384875347,
+   "out": "./raw/P__dyn__1-3__practice-04__p0.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "practice-04__p1",
+   "sub": null,
+   "path": "./courses/practice-04__p1.json",
+   "seed": 1559436858,
+   "out": "./raw/P__dyn__1-3__practice-04__p1.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "practice-04__p2",
+   "sub": null,
+   "path": "./courses/practice-04__p2.json",
+   "seed": 1909749344,
+   "out": "./raw/P__dyn__1-3__practice-04__p2.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "practice-04__p3",
+   "sub": null,
+   "path": "./courses/practice-04__p3.json",
+   "seed": 2051072605,
+   "out": "./raw/P__dyn__1-3__practice-04__p3.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "r09-crossing",
+   "sub": null,
+   "path": "../R/courses/r09-crossing.json",
+   "seed": 2026111983,
+   "out": "./raw/P__dyn__1-3__r09-crossing.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "r09-crossing__p0",
+   "sub": null,
+   "path": "./courses/r09-crossing__p0.json",
+   "seed": 679867156,
+   "out": "./raw/P__dyn__1-3__r09-crossing__p0.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "r09-crossing__p1",
+   "sub": null,
+   "path": "./courses/r09-crossing__p1.json",
+   "seed": 284651466,
+   "out": "./raw/P__dyn__1-3__r09-crossing__p1.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "r09-crossing__p2",
+   "sub": null,
+   "path": "./courses/r09-crossing__p2.json",
+   "seed": 1514316381,
+   "out": "./raw/P__dyn__1-3__r09-crossing__p2.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "r09-crossing__p3",
+   "sub": null,
+   "path": "./courses/r09-crossing__p3.json",
+   "seed": 1224040797,
+   "out": "./raw/P__dyn__1-3__r09-crossing__p3.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "r18-headon",
+   "sub": null,
+   "path": "../R/courses/r18-headon.json",
+   "seed": 2026121064,
+   "out": "./raw/P__dyn__1-3__r18-headon.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "r18-headon__p0",
+   "sub": null,
+   "path": "./courses/r18-headon__p0.json",
+   "seed": 1915134290,
+   "out": "./raw/P__dyn__1-3__r18-headon__p0.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "r18-headon__p1",
+   "sub": null,
+   "path": "./courses/r18-headon__p1.json",
+   "seed": 886112587,
+   "out": "./raw/P__dyn__1-3__r18-headon__p1.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "r18-headon__p2",
+   "sub": null,
+   "path": "./courses/r18-headon__p2.json",
+   "seed": 1165781530,
+   "out": "./raw/P__dyn__1-3__r18-headon__p2.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "r18-headon__p3",
+   "sub": null,
+   "path": "./courses/r18-headon__p3.json",
+   "seed": 2006404139,
+   "out": "./raw/P__dyn__1-3__r18-headon__p3.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "r24-overtaking",
+   "sub": null,
+   "path": "../R/courses/r24-overtaking.json",
+   "seed": 2026127118,
+   "out": "./raw/P__dyn__1-3__r24-overtaking.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "r24-overtaking__p0",
+   "sub": null,
+   "path": "./courses/r24-overtaking__p0.json",
+   "seed": 2108579850,
+   "out": "./raw/P__dyn__1-3__r24-overtaking__p0.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "r24-overtaking__p1",
+   "sub": null,
+   "path": "./courses/r24-overtaking__p1.json",
+   "seed": 1680899262,
+   "out": "./raw/P__dyn__1-3__r24-overtaking__p1.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "r24-overtaking__p2",
+   "sub": null,
+   "path": "./courses/r24-overtaking__p2.json",
+   "seed": 779739337,
+   "out": "./raw/P__dyn__1-3__r24-overtaking__p2.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "r24-overtaking__p3",
+   "sub": null,
+   "path": "./courses/r24-overtaking__p3.json",
+   "seed": 75868349,
+   "out": "./raw/P__dyn__1-3__r24-overtaking__p3.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "r34-berth",
+   "sub": null,
+   "path": "../R/courses/r34-berth.json",
+   "seed": 2026137208,
+   "out": "./raw/P__dyn__1-3__r34-berth.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "r34-berth__p0",
+   "sub": null,
+   "path": "./courses/r34-berth__p0.json",
+   "seed": 1925332088,
+   "out": "./raw/P__dyn__1-3__r34-berth__p0.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "r34-berth__p1",
+   "sub": null,
+   "path": "./courses/r34-berth__p1.json",
+   "seed": 743933700,
+   "out": "./raw/P__dyn__1-3__r34-berth__p1.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "r34-berth__p2",
+   "sub": null,
+   "path": "./courses/r34-berth__p2.json",
+   "seed": 781376646,
+   "out": "./raw/P__dyn__1-3__r34-berth__p2.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "r34-berth__p3",
+   "sub": null,
+   "path": "./courses/r34-berth__p3.json",
+   "seed": 1883100998,
+   "out": "./raw/P__dyn__1-3__r34-berth__p3.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "r43-gaptraffic",
+   "sub": null,
+   "path": "../R/courses/r43-gaptraffic.json",
+   "seed": 2026146289,
+   "out": "./raw/P__dyn__1-3__r43-gaptraffic.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "r43-gaptraffic__p0",
+   "sub": null,
+   "path": "./courses/r43-gaptraffic__p0.json",
+   "seed": 458096274,
+   "out": "./raw/P__dyn__1-3__r43-gaptraffic__p0.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "r43-gaptraffic__p1",
+   "sub": null,
+   "path": "./courses/r43-gaptraffic__p1.json",
+   "seed": 859365535,
+   "out": "./raw/P__dyn__1-3__r43-gaptraffic__p1.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "r43-gaptraffic__p2",
+   "sub": null,
+   "path": "./courses/r43-gaptraffic__p2.json",
+   "seed": 437733561,
+   "out": "./raw/P__dyn__1-3__r43-gaptraffic__p2.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "r43-gaptraffic__p3",
+   "sub": null,
+   "path": "./courses/r43-gaptraffic__p3.json",
+   "seed": 566975017,
+   "out": "./raw/P__dyn__1-3__r43-gaptraffic__p3.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "r53-buoys",
+   "sub": null,
+   "path": "../R/courses/r53-buoys.json",
+   "seed": 2026156379,
+   "out": "./raw/P__dyn__1-3__r53-buoys.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "r53-buoys__p0",
+   "sub": null,
+   "path": "./courses/r53-buoys__p0.json",
+   "seed": 928044900,
+   "out": "./raw/P__dyn__1-3__r53-buoys__p0.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "r53-buoys__p1",
+   "sub": null,
+   "path": "./courses/r53-buoys__p1.json",
+   "seed": 102935730,
+   "out": "./raw/P__dyn__1-3__r53-buoys__p1.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "r53-buoys__p2",
+   "sub": null,
+   "path": "./courses/r53-buoys__p2.json",
+   "seed": 897429505,
+   "out": "./raw/P__dyn__1-3__r53-buoys__p2.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "r53-buoys__p3",
+   "sub": null,
+   "path": "./courses/r53-buoys__p3.json",
+   "seed": 354210027,
+   "out": "./raw/P__dyn__1-3__r53-buoys__p3.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "r67-passage",
+   "sub": null,
+   "path": "../R/courses/r67-passage.json",
+   "seed": 2026170505,
+   "out": "./raw/P__dyn__1-3__r67-passage.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "r67-passage__p0",
+   "sub": null,
+   "path": "./courses/r67-passage__p0.json",
+   "seed": 1630948340,
+   "out": "./raw/P__dyn__1-3__r67-passage__p0.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "r67-passage__p1",
+   "sub": null,
+   "path": "./courses/r67-passage__p1.json",
+   "seed": 271323081,
+   "out": "./raw/P__dyn__1-3__r67-passage__p1.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "r67-passage__p2",
+   "sub": null,
+   "path": "./courses/r67-passage__p2.json",
+   "seed": 170854314,
+   "out": "./raw/P__dyn__1-3__r67-passage__p2.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "r67-passage__p3",
+   "sub": null,
+   "path": "./courses/r67-passage__p3.json",
+   "seed": 1642122940,
+   "out": "./raw/P__dyn__1-3__r67-passage__p3.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "r70-benddock",
+   "sub": null,
+   "path": "../R/courses/r70-benddock.json",
+   "seed": 2026173532,
+   "out": "./raw/P__dyn__1-3__r70-benddock.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "r70-benddock__p0",
+   "sub": null,
+   "path": "./courses/r70-benddock__p0.json",
+   "seed": 1631367706,
+   "out": "./raw/P__dyn__1-3__r70-benddock__p0.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "r70-benddock__p1",
+   "sub": null,
+   "path": "./courses/r70-benddock__p1.json",
+   "seed": 447980801,
+   "out": "./raw/P__dyn__1-3__r70-benddock__p1.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "r70-benddock__p2",
+   "sub": null,
+   "path": "./courses/r70-benddock__p2.json",
+   "seed": 602650193,
+   "out": "./raw/P__dyn__1-3__r70-benddock__p2.json"
+  },
+  {
+   "version": "dyn",
+   "cond": "1-3",
+   "course": "r70-benddock__p3",
+   "sub": null,
+   "path": "./courses/r70-benddock__p3.json",
+   "seed": 1278112689,
+   "out": "./raw/P__dyn__1-3__r70-benddock__p3.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "e06-m-along",
+   "sub": null,
+   "path": "../E/E1/e06-m-along.json",
+   "seed": 139947176,
+   "out": "./raw/P__local__1-3__e06-m-along.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "e06-m-along__p0",
+   "sub": null,
+   "path": "./courses/e06-m-along__p0.json",
+   "seed": 1139342365,
+   "out": "./raw/P__local__1-3__e06-m-along__p0.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "e06-m-along__p1",
+   "sub": null,
+   "path": "./courses/e06-m-along__p1.json",
+   "seed": 480858841,
+   "out": "./raw/P__local__1-3__e06-m-along__p1.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "e06-m-along__p2",
+   "sub": null,
+   "path": "./courses/e06-m-along__p2.json",
+   "seed": 981891942,
+   "out": "./raw/P__local__1-3__e06-m-along__p2.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "e06-m-along__p3",
+   "sub": null,
+   "path": "./courses/e06-m-along__p3.json",
+   "seed": 159477263,
+   "out": "./raw/P__local__1-3__e06-m-along__p3.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "e18-h-along",
+   "sub": null,
+   "path": "../E/E1/e18-h-along.json",
+   "seed": 1753320771,
+   "out": "./raw/P__local__1-3__e18-h-along.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "e18-h-along__p0",
+   "sub": null,
+   "path": "./courses/e18-h-along__p0.json",
+   "seed": 1785978800,
+   "out": "./raw/P__local__1-3__e18-h-along__p0.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "e18-h-along__p1",
+   "sub": null,
+   "path": "./courses/e18-h-along__p1.json",
+   "seed": 1045056840,
+   "out": "./raw/P__local__1-3__e18-h-along__p1.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "e18-h-along__p2",
+   "sub": null,
+   "path": "./courses/e18-h-along__p2.json",
+   "seed": 831803888,
+   "out": "./raw/P__local__1-3__e18-h-along__p2.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "e18-h-along__p3",
+   "sub": null,
+   "path": "./courses/e18-h-along__p3.json",
+   "seed": 624677970,
+   "out": "./raw/P__local__1-3__e18-h-along__p3.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "e39-h-along",
+   "sub": null,
+   "path": "../E/E1/e39-h-along.json",
+   "seed": 1698619494,
+   "out": "./raw/P__local__1-3__e39-h-along.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "e39-h-along__p0",
+   "sub": null,
+   "path": "./courses/e39-h-along__p0.json",
+   "seed": 460972860,
+   "out": "./raw/P__local__1-3__e39-h-along__p0.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "e39-h-along__p1",
+   "sub": null,
+   "path": "./courses/e39-h-along__p1.json",
+   "seed": 1555588581,
+   "out": "./raw/P__local__1-3__e39-h-along__p1.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "e39-h-along__p2",
+   "sub": null,
+   "path": "./courses/e39-h-along__p2.json",
+   "seed": 527051034,
+   "out": "./raw/P__local__1-3__e39-h-along__p2.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "e39-h-along__p3",
+   "sub": null,
+   "path": "./courses/e39-h-along__p3.json",
+   "seed": 520175080,
+   "out": "./raw/P__local__1-3__e39-h-along__p3.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "e52-e-outback",
+   "sub": null,
+   "path": "../E/E2/e52-e-outback.json",
+   "seed": 309059857,
+   "out": "./raw/P__local__1-3__e52-e-outback.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "e52-e-outback__p0",
+   "sub": null,
+   "path": "./courses/e52-e-outback__p0.json",
+   "seed": 2075961178,
+   "out": "./raw/P__local__1-3__e52-e-outback__p0.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "e52-e-outback__p1",
+   "sub": null,
+   "path": "./courses/e52-e-outback__p1.json",
+   "seed": 1671472999,
+   "out": "./raw/P__local__1-3__e52-e-outback__p1.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "e52-e-outback__p2",
+   "sub": null,
+   "path": "./courses/e52-e-outback__p2.json",
+   "seed": 22018433,
+   "out": "./raw/P__local__1-3__e52-e-outback__p2.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "e52-e-outback__p3",
+   "sub": null,
+   "path": "./courses/e52-e-outback__p3.json",
+   "seed": 314275963,
+   "out": "./raw/P__local__1-3__e52-e-outback__p3.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "e65-m-bend",
+   "sub": null,
+   "path": "../E/E3/e65-m-bend.json",
+   "seed": 1770264966,
+   "out": "./raw/P__local__1-3__e65-m-bend.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "e65-m-bend__p0",
+   "sub": null,
+   "path": "./courses/e65-m-bend__p0.json",
+   "seed": 1065849061,
+   "out": "./raw/P__local__1-3__e65-m-bend__p0.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "e65-m-bend__p1",
+   "sub": null,
+   "path": "./courses/e65-m-bend__p1.json",
+   "seed": 1625618064,
+   "out": "./raw/P__local__1-3__e65-m-bend__p1.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "e65-m-bend__p2",
+   "sub": null,
+   "path": "./courses/e65-m-bend__p2.json",
+   "seed": 299265643,
+   "out": "./raw/P__local__1-3__e65-m-bend__p2.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "e65-m-bend__p3",
+   "sub": null,
+   "path": "./courses/e65-m-bend__p3.json",
+   "seed": 1416883821,
+   "out": "./raw/P__local__1-3__e65-m-bend__p3.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "e85-m-outback",
+   "sub": null,
+   "path": "../E/E4/e85-m-outback.json",
+   "seed": 416430001,
+   "out": "./raw/P__local__1-3__e85-m-outback.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "e85-m-outback__p0",
+   "sub": null,
+   "path": "./courses/e85-m-outback__p0.json",
+   "seed": 1586428763,
+   "out": "./raw/P__local__1-3__e85-m-outback__p0.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "e85-m-outback__p1",
+   "sub": null,
+   "path": "./courses/e85-m-outback__p1.json",
+   "seed": 648006807,
+   "out": "./raw/P__local__1-3__e85-m-outback__p1.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "e85-m-outback__p2",
+   "sub": null,
+   "path": "./courses/e85-m-outback__p2.json",
+   "seed": 43068741,
+   "out": "./raw/P__local__1-3__e85-m-outback__p2.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "e85-m-outback__p3",
+   "sub": null,
+   "path": "./courses/e85-m-outback__p3.json",
+   "seed": 74872961,
+   "out": "./raw/P__local__1-3__e85-m-outback__p3.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "practice-03",
+   "sub": null,
+   "path": "${USVNAV_KIT}/sets/practice/courses/practice-03.json",
+   "seed": 1993758157,
+   "out": "./raw/P__local__1-3__practice-03.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "practice-03__p0",
+   "sub": null,
+   "path": "./courses/practice-03__p0.json",
+   "seed": 564149281,
+   "out": "./raw/P__local__1-3__practice-03__p0.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "practice-03__p1",
+   "sub": null,
+   "path": "./courses/practice-03__p1.json",
+   "seed": 209308833,
+   "out": "./raw/P__local__1-3__practice-03__p1.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "practice-03__p2",
+   "sub": null,
+   "path": "./courses/practice-03__p2.json",
+   "seed": 1700912307,
+   "out": "./raw/P__local__1-3__practice-03__p2.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "practice-03__p3",
+   "sub": null,
+   "path": "./courses/practice-03__p3.json",
+   "seed": 204286879,
+   "out": "./raw/P__local__1-3__practice-03__p3.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "practice-04",
+   "sub": null,
+   "path": "${USVNAV_KIT}/sets/practice/courses/practice-04.json",
+   "seed": 258875975,
+   "out": "./raw/P__local__1-3__practice-04.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "practice-04__p0",
+   "sub": null,
+   "path": "./courses/practice-04__p0.json",
+   "seed": 384875347,
+   "out": "./raw/P__local__1-3__practice-04__p0.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "practice-04__p1",
+   "sub": null,
+   "path": "./courses/practice-04__p1.json",
+   "seed": 1559436858,
+   "out": "./raw/P__local__1-3__practice-04__p1.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "practice-04__p2",
+   "sub": null,
+   "path": "./courses/practice-04__p2.json",
+   "seed": 1909749344,
+   "out": "./raw/P__local__1-3__practice-04__p2.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "practice-04__p3",
+   "sub": null,
+   "path": "./courses/practice-04__p3.json",
+   "seed": 2051072605,
+   "out": "./raw/P__local__1-3__practice-04__p3.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "r09-crossing",
+   "sub": null,
+   "path": "../R/courses/r09-crossing.json",
+   "seed": 2026111983,
+   "out": "./raw/P__local__1-3__r09-crossing.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "r09-crossing__p0",
+   "sub": null,
+   "path": "./courses/r09-crossing__p0.json",
+   "seed": 679867156,
+   "out": "./raw/P__local__1-3__r09-crossing__p0.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "r09-crossing__p1",
+   "sub": null,
+   "path": "./courses/r09-crossing__p1.json",
+   "seed": 284651466,
+   "out": "./raw/P__local__1-3__r09-crossing__p1.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "r09-crossing__p2",
+   "sub": null,
+   "path": "./courses/r09-crossing__p2.json",
+   "seed": 1514316381,
+   "out": "./raw/P__local__1-3__r09-crossing__p2.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "r09-crossing__p3",
+   "sub": null,
+   "path": "./courses/r09-crossing__p3.json",
+   "seed": 1224040797,
+   "out": "./raw/P__local__1-3__r09-crossing__p3.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "r18-headon",
+   "sub": null,
+   "path": "../R/courses/r18-headon.json",
+   "seed": 2026121064,
+   "out": "./raw/P__local__1-3__r18-headon.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "r18-headon__p0",
+   "sub": null,
+   "path": "./courses/r18-headon__p0.json",
+   "seed": 1915134290,
+   "out": "./raw/P__local__1-3__r18-headon__p0.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "r18-headon__p1",
+   "sub": null,
+   "path": "./courses/r18-headon__p1.json",
+   "seed": 886112587,
+   "out": "./raw/P__local__1-3__r18-headon__p1.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "r18-headon__p2",
+   "sub": null,
+   "path": "./courses/r18-headon__p2.json",
+   "seed": 1165781530,
+   "out": "./raw/P__local__1-3__r18-headon__p2.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "r18-headon__p3",
+   "sub": null,
+   "path": "./courses/r18-headon__p3.json",
+   "seed": 2006404139,
+   "out": "./raw/P__local__1-3__r18-headon__p3.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "r24-overtaking",
+   "sub": null,
+   "path": "../R/courses/r24-overtaking.json",
+   "seed": 2026127118,
+   "out": "./raw/P__local__1-3__r24-overtaking.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "r24-overtaking__p0",
+   "sub": null,
+   "path": "./courses/r24-overtaking__p0.json",
+   "seed": 2108579850,
+   "out": "./raw/P__local__1-3__r24-overtaking__p0.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "r24-overtaking__p1",
+   "sub": null,
+   "path": "./courses/r24-overtaking__p1.json",
+   "seed": 1680899262,
+   "out": "./raw/P__local__1-3__r24-overtaking__p1.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "r24-overtaking__p2",
+   "sub": null,
+   "path": "./courses/r24-overtaking__p2.json",
+   "seed": 779739337,
+   "out": "./raw/P__local__1-3__r24-overtaking__p2.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "r24-overtaking__p3",
+   "sub": null,
+   "path": "./courses/r24-overtaking__p3.json",
+   "seed": 75868349,
+   "out": "./raw/P__local__1-3__r24-overtaking__p3.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "r34-berth",
+   "sub": null,
+   "path": "../R/courses/r34-berth.json",
+   "seed": 2026137208,
+   "out": "./raw/P__local__1-3__r34-berth.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "r34-berth__p0",
+   "sub": null,
+   "path": "./courses/r34-berth__p0.json",
+   "seed": 1925332088,
+   "out": "./raw/P__local__1-3__r34-berth__p0.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "r34-berth__p1",
+   "sub": null,
+   "path": "./courses/r34-berth__p1.json",
+   "seed": 743933700,
+   "out": "./raw/P__local__1-3__r34-berth__p1.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "r34-berth__p2",
+   "sub": null,
+   "path": "./courses/r34-berth__p2.json",
+   "seed": 781376646,
+   "out": "./raw/P__local__1-3__r34-berth__p2.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "r34-berth__p3",
+   "sub": null,
+   "path": "./courses/r34-berth__p3.json",
+   "seed": 1883100998,
+   "out": "./raw/P__local__1-3__r34-berth__p3.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "r43-gaptraffic",
+   "sub": null,
+   "path": "../R/courses/r43-gaptraffic.json",
+   "seed": 2026146289,
+   "out": "./raw/P__local__1-3__r43-gaptraffic.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "r43-gaptraffic__p0",
+   "sub": null,
+   "path": "./courses/r43-gaptraffic__p0.json",
+   "seed": 458096274,
+   "out": "./raw/P__local__1-3__r43-gaptraffic__p0.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "r43-gaptraffic__p1",
+   "sub": null,
+   "path": "./courses/r43-gaptraffic__p1.json",
+   "seed": 859365535,
+   "out": "./raw/P__local__1-3__r43-gaptraffic__p1.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "r43-gaptraffic__p2",
+   "sub": null,
+   "path": "./courses/r43-gaptraffic__p2.json",
+   "seed": 437733561,
+   "out": "./raw/P__local__1-3__r43-gaptraffic__p2.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "r43-gaptraffic__p3",
+   "sub": null,
+   "path": "./courses/r43-gaptraffic__p3.json",
+   "seed": 566975017,
+   "out": "./raw/P__local__1-3__r43-gaptraffic__p3.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "r53-buoys",
+   "sub": null,
+   "path": "../R/courses/r53-buoys.json",
+   "seed": 2026156379,
+   "out": "./raw/P__local__1-3__r53-buoys.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "r53-buoys__p0",
+   "sub": null,
+   "path": "./courses/r53-buoys__p0.json",
+   "seed": 928044900,
+   "out": "./raw/P__local__1-3__r53-buoys__p0.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "r53-buoys__p1",
+   "sub": null,
+   "path": "./courses/r53-buoys__p1.json",
+   "seed": 102935730,
+   "out": "./raw/P__local__1-3__r53-buoys__p1.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "r53-buoys__p2",
+   "sub": null,
+   "path": "./courses/r53-buoys__p2.json",
+   "seed": 897429505,
+   "out": "./raw/P__local__1-3__r53-buoys__p2.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "r53-buoys__p3",
+   "sub": null,
+   "path": "./courses/r53-buoys__p3.json",
+   "seed": 354210027,
+   "out": "./raw/P__local__1-3__r53-buoys__p3.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "r67-passage",
+   "sub": null,
+   "path": "../R/courses/r67-passage.json",
+   "seed": 2026170505,
+   "out": "./raw/P__local__1-3__r67-passage.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "r67-passage__p0",
+   "sub": null,
+   "path": "./courses/r67-passage__p0.json",
+   "seed": 1630948340,
+   "out": "./raw/P__local__1-3__r67-passage__p0.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "r67-passage__p1",
+   "sub": null,
+   "path": "./courses/r67-passage__p1.json",
+   "seed": 271323081,
+   "out": "./raw/P__local__1-3__r67-passage__p1.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "r67-passage__p2",
+   "sub": null,
+   "path": "./courses/r67-passage__p2.json",
+   "seed": 170854314,
+   "out": "./raw/P__local__1-3__r67-passage__p2.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "r67-passage__p3",
+   "sub": null,
+   "path": "./courses/r67-passage__p3.json",
+   "seed": 1642122940,
+   "out": "./raw/P__local__1-3__r67-passage__p3.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "r70-benddock",
+   "sub": null,
+   "path": "../R/courses/r70-benddock.json",
+   "seed": 2026173532,
+   "out": "./raw/P__local__1-3__r70-benddock.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "r70-benddock__p0",
+   "sub": null,
+   "path": "./courses/r70-benddock__p0.json",
+   "seed": 1631367706,
+   "out": "./raw/P__local__1-3__r70-benddock__p0.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "r70-benddock__p1",
+   "sub": null,
+   "path": "./courses/r70-benddock__p1.json",
+   "seed": 447980801,
+   "out": "./raw/P__local__1-3__r70-benddock__p1.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "r70-benddock__p2",
+   "sub": null,
+   "path": "./courses/r70-benddock__p2.json",
+   "seed": 602650193,
+   "out": "./raw/P__local__1-3__r70-benddock__p2.json"
+  },
+  {
+   "version": "local",
+   "cond": "1-3",
+   "course": "r70-benddock__p3",
+   "sub": null,
+   "path": "./courses/r70-benddock__p3.json",
+   "seed": 1278112689,
+   "out": "./raw/P__local__1-3__r70-benddock__p3.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "e06-m-along",
+   "sub": null,
+   "path": "../E/E1/e06-m-along.json",
+   "seed": 139947176,
+   "out": "./raw/P__jointlocal__1-3__e06-m-along.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "e06-m-along__p0",
+   "sub": null,
+   "path": "./courses/e06-m-along__p0.json",
+   "seed": 1139342365,
+   "out": "./raw/P__jointlocal__1-3__e06-m-along__p0.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "e06-m-along__p1",
+   "sub": null,
+   "path": "./courses/e06-m-along__p1.json",
+   "seed": 480858841,
+   "out": "./raw/P__jointlocal__1-3__e06-m-along__p1.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "e06-m-along__p2",
+   "sub": null,
+   "path": "./courses/e06-m-along__p2.json",
+   "seed": 981891942,
+   "out": "./raw/P__jointlocal__1-3__e06-m-along__p2.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "e06-m-along__p3",
+   "sub": null,
+   "path": "./courses/e06-m-along__p3.json",
+   "seed": 159477263,
+   "out": "./raw/P__jointlocal__1-3__e06-m-along__p3.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "e18-h-along",
+   "sub": null,
+   "path": "../E/E1/e18-h-along.json",
+   "seed": 1753320771,
+   "out": "./raw/P__jointlocal__1-3__e18-h-along.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "e18-h-along__p0",
+   "sub": null,
+   "path": "./courses/e18-h-along__p0.json",
+   "seed": 1785978800,
+   "out": "./raw/P__jointlocal__1-3__e18-h-along__p0.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "e18-h-along__p1",
+   "sub": null,
+   "path": "./courses/e18-h-along__p1.json",
+   "seed": 1045056840,
+   "out": "./raw/P__jointlocal__1-3__e18-h-along__p1.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "e18-h-along__p2",
+   "sub": null,
+   "path": "./courses/e18-h-along__p2.json",
+   "seed": 831803888,
+   "out": "./raw/P__jointlocal__1-3__e18-h-along__p2.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "e18-h-along__p3",
+   "sub": null,
+   "path": "./courses/e18-h-along__p3.json",
+   "seed": 624677970,
+   "out": "./raw/P__jointlocal__1-3__e18-h-along__p3.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "e39-h-along",
+   "sub": null,
+   "path": "../E/E1/e39-h-along.json",
+   "seed": 1698619494,
+   "out": "./raw/P__jointlocal__1-3__e39-h-along.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "e39-h-along__p0",
+   "sub": null,
+   "path": "./courses/e39-h-along__p0.json",
+   "seed": 460972860,
+   "out": "./raw/P__jointlocal__1-3__e39-h-along__p0.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "e39-h-along__p1",
+   "sub": null,
+   "path": "./courses/e39-h-along__p1.json",
+   "seed": 1555588581,
+   "out": "./raw/P__jointlocal__1-3__e39-h-along__p1.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "e39-h-along__p2",
+   "sub": null,
+   "path": "./courses/e39-h-along__p2.json",
+   "seed": 527051034,
+   "out": "./raw/P__jointlocal__1-3__e39-h-along__p2.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "e39-h-along__p3",
+   "sub": null,
+   "path": "./courses/e39-h-along__p3.json",
+   "seed": 520175080,
+   "out": "./raw/P__jointlocal__1-3__e39-h-along__p3.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "e52-e-outback",
+   "sub": null,
+   "path": "../E/E2/e52-e-outback.json",
+   "seed": 309059857,
+   "out": "./raw/P__jointlocal__1-3__e52-e-outback.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "e52-e-outback__p0",
+   "sub": null,
+   "path": "./courses/e52-e-outback__p0.json",
+   "seed": 2075961178,
+   "out": "./raw/P__jointlocal__1-3__e52-e-outback__p0.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "e52-e-outback__p1",
+   "sub": null,
+   "path": "./courses/e52-e-outback__p1.json",
+   "seed": 1671472999,
+   "out": "./raw/P__jointlocal__1-3__e52-e-outback__p1.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "e52-e-outback__p2",
+   "sub": null,
+   "path": "./courses/e52-e-outback__p2.json",
+   "seed": 22018433,
+   "out": "./raw/P__jointlocal__1-3__e52-e-outback__p2.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "e52-e-outback__p3",
+   "sub": null,
+   "path": "./courses/e52-e-outback__p3.json",
+   "seed": 314275963,
+   "out": "./raw/P__jointlocal__1-3__e52-e-outback__p3.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "e65-m-bend",
+   "sub": null,
+   "path": "../E/E3/e65-m-bend.json",
+   "seed": 1770264966,
+   "out": "./raw/P__jointlocal__1-3__e65-m-bend.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "e65-m-bend__p0",
+   "sub": null,
+   "path": "./courses/e65-m-bend__p0.json",
+   "seed": 1065849061,
+   "out": "./raw/P__jointlocal__1-3__e65-m-bend__p0.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "e65-m-bend__p1",
+   "sub": null,
+   "path": "./courses/e65-m-bend__p1.json",
+   "seed": 1625618064,
+   "out": "./raw/P__jointlocal__1-3__e65-m-bend__p1.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "e65-m-bend__p2",
+   "sub": null,
+   "path": "./courses/e65-m-bend__p2.json",
+   "seed": 299265643,
+   "out": "./raw/P__jointlocal__1-3__e65-m-bend__p2.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "e65-m-bend__p3",
+   "sub": null,
+   "path": "./courses/e65-m-bend__p3.json",
+   "seed": 1416883821,
+   "out": "./raw/P__jointlocal__1-3__e65-m-bend__p3.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "e85-m-outback",
+   "sub": null,
+   "path": "../E/E4/e85-m-outback.json",
+   "seed": 416430001,
+   "out": "./raw/P__jointlocal__1-3__e85-m-outback.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "e85-m-outback__p0",
+   "sub": null,
+   "path": "./courses/e85-m-outback__p0.json",
+   "seed": 1586428763,
+   "out": "./raw/P__jointlocal__1-3__e85-m-outback__p0.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "e85-m-outback__p1",
+   "sub": null,
+   "path": "./courses/e85-m-outback__p1.json",
+   "seed": 648006807,
+   "out": "./raw/P__jointlocal__1-3__e85-m-outback__p1.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "e85-m-outback__p2",
+   "sub": null,
+   "path": "./courses/e85-m-outback__p2.json",
+   "seed": 43068741,
+   "out": "./raw/P__jointlocal__1-3__e85-m-outback__p2.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "e85-m-outback__p3",
+   "sub": null,
+   "path": "./courses/e85-m-outback__p3.json",
+   "seed": 74872961,
+   "out": "./raw/P__jointlocal__1-3__e85-m-outback__p3.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "practice-03",
+   "sub": null,
+   "path": "${USVNAV_KIT}/sets/practice/courses/practice-03.json",
+   "seed": 1993758157,
+   "out": "./raw/P__jointlocal__1-3__practice-03.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "practice-03__p0",
+   "sub": null,
+   "path": "./courses/practice-03__p0.json",
+   "seed": 564149281,
+   "out": "./raw/P__jointlocal__1-3__practice-03__p0.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "practice-03__p1",
+   "sub": null,
+   "path": "./courses/practice-03__p1.json",
+   "seed": 209308833,
+   "out": "./raw/P__jointlocal__1-3__practice-03__p1.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "practice-03__p2",
+   "sub": null,
+   "path": "./courses/practice-03__p2.json",
+   "seed": 1700912307,
+   "out": "./raw/P__jointlocal__1-3__practice-03__p2.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "practice-03__p3",
+   "sub": null,
+   "path": "./courses/practice-03__p3.json",
+   "seed": 204286879,
+   "out": "./raw/P__jointlocal__1-3__practice-03__p3.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "practice-04",
+   "sub": null,
+   "path": "${USVNAV_KIT}/sets/practice/courses/practice-04.json",
+   "seed": 258875975,
+   "out": "./raw/P__jointlocal__1-3__practice-04.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "practice-04__p0",
+   "sub": null,
+   "path": "./courses/practice-04__p0.json",
+   "seed": 384875347,
+   "out": "./raw/P__jointlocal__1-3__practice-04__p0.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "practice-04__p1",
+   "sub": null,
+   "path": "./courses/practice-04__p1.json",
+   "seed": 1559436858,
+   "out": "./raw/P__jointlocal__1-3__practice-04__p1.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "practice-04__p2",
+   "sub": null,
+   "path": "./courses/practice-04__p2.json",
+   "seed": 1909749344,
+   "out": "./raw/P__jointlocal__1-3__practice-04__p2.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "practice-04__p3",
+   "sub": null,
+   "path": "./courses/practice-04__p3.json",
+   "seed": 2051072605,
+   "out": "./raw/P__jointlocal__1-3__practice-04__p3.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "r09-crossing",
+   "sub": null,
+   "path": "../R/courses/r09-crossing.json",
+   "seed": 2026111983,
+   "out": "./raw/P__jointlocal__1-3__r09-crossing.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "r09-crossing__p0",
+   "sub": null,
+   "path": "./courses/r09-crossing__p0.json",
+   "seed": 679867156,
+   "out": "./raw/P__jointlocal__1-3__r09-crossing__p0.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "r09-crossing__p1",
+   "sub": null,
+   "path": "./courses/r09-crossing__p1.json",
+   "seed": 284651466,
+   "out": "./raw/P__jointlocal__1-3__r09-crossing__p1.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "r09-crossing__p2",
+   "sub": null,
+   "path": "./courses/r09-crossing__p2.json",
+   "seed": 1514316381,
+   "out": "./raw/P__jointlocal__1-3__r09-crossing__p2.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "r09-crossing__p3",
+   "sub": null,
+   "path": "./courses/r09-crossing__p3.json",
+   "seed": 1224040797,
+   "out": "./raw/P__jointlocal__1-3__r09-crossing__p3.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "r18-headon",
+   "sub": null,
+   "path": "../R/courses/r18-headon.json",
+   "seed": 2026121064,
+   "out": "./raw/P__jointlocal__1-3__r18-headon.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "r18-headon__p0",
+   "sub": null,
+   "path": "./courses/r18-headon__p0.json",
+   "seed": 1915134290,
+   "out": "./raw/P__jointlocal__1-3__r18-headon__p0.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "r18-headon__p1",
+   "sub": null,
+   "path": "./courses/r18-headon__p1.json",
+   "seed": 886112587,
+   "out": "./raw/P__jointlocal__1-3__r18-headon__p1.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "r18-headon__p2",
+   "sub": null,
+   "path": "./courses/r18-headon__p2.json",
+   "seed": 1165781530,
+   "out": "./raw/P__jointlocal__1-3__r18-headon__p2.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "r18-headon__p3",
+   "sub": null,
+   "path": "./courses/r18-headon__p3.json",
+   "seed": 2006404139,
+   "out": "./raw/P__jointlocal__1-3__r18-headon__p3.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "r24-overtaking",
+   "sub": null,
+   "path": "../R/courses/r24-overtaking.json",
+   "seed": 2026127118,
+   "out": "./raw/P__jointlocal__1-3__r24-overtaking.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "r24-overtaking__p0",
+   "sub": null,
+   "path": "./courses/r24-overtaking__p0.json",
+   "seed": 2108579850,
+   "out": "./raw/P__jointlocal__1-3__r24-overtaking__p0.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "r24-overtaking__p1",
+   "sub": null,
+   "path": "./courses/r24-overtaking__p1.json",
+   "seed": 1680899262,
+   "out": "./raw/P__jointlocal__1-3__r24-overtaking__p1.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "r24-overtaking__p2",
+   "sub": null,
+   "path": "./courses/r24-overtaking__p2.json",
+   "seed": 779739337,
+   "out": "./raw/P__jointlocal__1-3__r24-overtaking__p2.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "r24-overtaking__p3",
+   "sub": null,
+   "path": "./courses/r24-overtaking__p3.json",
+   "seed": 75868349,
+   "out": "./raw/P__jointlocal__1-3__r24-overtaking__p3.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "r34-berth",
+   "sub": null,
+   "path": "../R/courses/r34-berth.json",
+   "seed": 2026137208,
+   "out": "./raw/P__jointlocal__1-3__r34-berth.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "r34-berth__p0",
+   "sub": null,
+   "path": "./courses/r34-berth__p0.json",
+   "seed": 1925332088,
+   "out": "./raw/P__jointlocal__1-3__r34-berth__p0.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "r34-berth__p1",
+   "sub": null,
+   "path": "./courses/r34-berth__p1.json",
+   "seed": 743933700,
+   "out": "./raw/P__jointlocal__1-3__r34-berth__p1.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "r34-berth__p2",
+   "sub": null,
+   "path": "./courses/r34-berth__p2.json",
+   "seed": 781376646,
+   "out": "./raw/P__jointlocal__1-3__r34-berth__p2.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "r34-berth__p3",
+   "sub": null,
+   "path": "./courses/r34-berth__p3.json",
+   "seed": 1883100998,
+   "out": "./raw/P__jointlocal__1-3__r34-berth__p3.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "r43-gaptraffic",
+   "sub": null,
+   "path": "../R/courses/r43-gaptraffic.json",
+   "seed": 2026146289,
+   "out": "./raw/P__jointlocal__1-3__r43-gaptraffic.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "r43-gaptraffic__p0",
+   "sub": null,
+   "path": "./courses/r43-gaptraffic__p0.json",
+   "seed": 458096274,
+   "out": "./raw/P__jointlocal__1-3__r43-gaptraffic__p0.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "r43-gaptraffic__p1",
+   "sub": null,
+   "path": "./courses/r43-gaptraffic__p1.json",
+   "seed": 859365535,
+   "out": "./raw/P__jointlocal__1-3__r43-gaptraffic__p1.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "r43-gaptraffic__p2",
+   "sub": null,
+   "path": "./courses/r43-gaptraffic__p2.json",
+   "seed": 437733561,
+   "out": "./raw/P__jointlocal__1-3__r43-gaptraffic__p2.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "r43-gaptraffic__p3",
+   "sub": null,
+   "path": "./courses/r43-gaptraffic__p3.json",
+   "seed": 566975017,
+   "out": "./raw/P__jointlocal__1-3__r43-gaptraffic__p3.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "r53-buoys",
+   "sub": null,
+   "path": "../R/courses/r53-buoys.json",
+   "seed": 2026156379,
+   "out": "./raw/P__jointlocal__1-3__r53-buoys.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "r53-buoys__p0",
+   "sub": null,
+   "path": "./courses/r53-buoys__p0.json",
+   "seed": 928044900,
+   "out": "./raw/P__jointlocal__1-3__r53-buoys__p0.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "r53-buoys__p1",
+   "sub": null,
+   "path": "./courses/r53-buoys__p1.json",
+   "seed": 102935730,
+   "out": "./raw/P__jointlocal__1-3__r53-buoys__p1.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "r53-buoys__p2",
+   "sub": null,
+   "path": "./courses/r53-buoys__p2.json",
+   "seed": 897429505,
+   "out": "./raw/P__jointlocal__1-3__r53-buoys__p2.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "r53-buoys__p3",
+   "sub": null,
+   "path": "./courses/r53-buoys__p3.json",
+   "seed": 354210027,
+   "out": "./raw/P__jointlocal__1-3__r53-buoys__p3.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "r67-passage",
+   "sub": null,
+   "path": "../R/courses/r67-passage.json",
+   "seed": 2026170505,
+   "out": "./raw/P__jointlocal__1-3__r67-passage.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "r67-passage__p0",
+   "sub": null,
+   "path": "./courses/r67-passage__p0.json",
+   "seed": 1630948340,
+   "out": "./raw/P__jointlocal__1-3__r67-passage__p0.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "r67-passage__p1",
+   "sub": null,
+   "path": "./courses/r67-passage__p1.json",
+   "seed": 271323081,
+   "out": "./raw/P__jointlocal__1-3__r67-passage__p1.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "r67-passage__p2",
+   "sub": null,
+   "path": "./courses/r67-passage__p2.json",
+   "seed": 170854314,
+   "out": "./raw/P__jointlocal__1-3__r67-passage__p2.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "r67-passage__p3",
+   "sub": null,
+   "path": "./courses/r67-passage__p3.json",
+   "seed": 1642122940,
+   "out": "./raw/P__jointlocal__1-3__r67-passage__p3.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "r70-benddock",
+   "sub": null,
+   "path": "../R/courses/r70-benddock.json",
+   "seed": 2026173532,
+   "out": "./raw/P__jointlocal__1-3__r70-benddock.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "r70-benddock__p0",
+   "sub": null,
+   "path": "./courses/r70-benddock__p0.json",
+   "seed": 1631367706,
+   "out": "./raw/P__jointlocal__1-3__r70-benddock__p0.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "r70-benddock__p1",
+   "sub": null,
+   "path": "./courses/r70-benddock__p1.json",
+   "seed": 447980801,
+   "out": "./raw/P__jointlocal__1-3__r70-benddock__p1.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "r70-benddock__p2",
+   "sub": null,
+   "path": "./courses/r70-benddock__p2.json",
+   "seed": 602650193,
+   "out": "./raw/P__jointlocal__1-3__r70-benddock__p2.json"
+  },
+  {
+   "version": "jointlocal",
+   "cond": "1-3",
+   "course": "r70-benddock__p3",
+   "sub": null,
+   "path": "./courses/r70-benddock__p3.json",
+   "seed": 1278112689,
+   "out": "./raw/P__jointlocal__1-3__r70-benddock__p3.json"
+  }
+ ]
+}
