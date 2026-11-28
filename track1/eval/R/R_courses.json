@@ -1,0 +1,1042 @@
+[
+ {
+  "name": "r00-crossing",
+  "path": "./courses/r00-crossing.json",
+  "seed": 2026102902,
+  "reference": {
+   "L_star": 268.86,
+   "T_star": 135.68,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "crossing"
+ },
+ {
+  "name": "r01-crossing",
+  "path": "./courses/r01-crossing.json",
+  "seed": 2026103911,
+  "reference": {
+   "L_star": 267.0,
+   "T_star": 134.75,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "crossing"
+ },
+ {
+  "name": "r02-crossing",
+  "path": "./courses/r02-crossing.json",
+  "seed": 2026104920,
+  "reference": {
+   "L_star": 267.0,
+   "T_star": 134.75,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "crossing"
+ },
+ {
+  "name": "r03-crossing",
+  "path": "./courses/r03-crossing.json",
+  "seed": 2026105929,
+  "reference": {
+   "L_star": 267.91,
+   "T_star": 135.21,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "crossing"
+ },
+ {
+  "name": "r04-crossing",
+  "path": "./courses/r04-crossing.json",
+  "seed": 2026106938,
+  "reference": {
+   "L_star": 268.04,
+   "T_star": 135.27,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "crossing"
+ },
+ {
+  "name": "r05-crossing",
+  "path": "./courses/r05-crossing.json",
+  "seed": 2026107947,
+  "reference": {
+   "L_star": 267.41,
+   "T_star": 134.96,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "crossing"
+ },
+ {
+  "name": "r06-crossing",
+  "path": "./courses/r06-crossing.json",
+  "seed": 2026108956,
+  "reference": {
+   "L_star": 268.24,
+   "T_star": 135.37,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "crossing"
+ },
+ {
+  "name": "r07-crossing",
+  "path": "./courses/r07-crossing.json",
+  "seed": 2026109965,
+  "reference": {
+   "L_star": 267.83,
+   "T_star": 135.16,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "crossing"
+ },
+ {
+  "name": "r08-crossing",
+  "path": "./courses/r08-crossing.json",
+  "seed": 2026110974,
+  "reference": {
+   "L_star": 267.41,
+   "T_star": 134.96,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "crossing"
+ },
+ {
+  "name": "r09-crossing",
+  "path": "./courses/r09-crossing.json",
+  "seed": 2026111983,
+  "reference": {
+   "L_star": 267.41,
+   "T_star": 134.96,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "crossing"
+ },
+ {
+  "name": "r10-headon",
+  "path": "./courses/r10-headon.json",
+  "seed": 2026112992,
+  "reference": {
+   "L_star": 276.41,
+   "T_star": 139.45,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "headon"
+ },
+ {
+  "name": "r11-headon",
+  "path": "./courses/r11-headon.json",
+  "seed": 2026114001,
+  "reference": {
+   "L_star": 275.99,
+   "T_star": 139.25,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "headon"
+ },
+ {
+  "name": "r12-headon",
+  "path": "./courses/r12-headon.json",
+  "seed": 2026115010,
+  "reference": {
+   "L_star": 275.99,
+   "T_star": 139.25,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "headon"
+ },
+ {
+  "name": "r13-headon",
+  "path": "./courses/r13-headon.json",
+  "seed": 2026116019,
+  "reference": {
+   "L_star": 275.99,
+   "T_star": 139.25,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "headon"
+ },
+ {
+  "name": "r14-headon",
+  "path": "./courses/r14-headon.json",
+  "seed": 2026117028,
+  "reference": {
+   "L_star": 275.99,
+   "T_star": 139.25,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "headon"
+ },
+ {
+  "name": "r15-headon",
+  "path": "./courses/r15-headon.json",
+  "seed": 2026118037,
+  "reference": {
+   "L_star": 276.82,
+   "T_star": 139.66,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "headon"
+ },
+ {
+  "name": "r16-headon",
+  "path": "./courses/r16-headon.json",
+  "seed": 2026119046,
+  "reference": {
+   "L_star": 275.58,
+   "T_star": 139.04,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "headon"
+ },
+ {
+  "name": "r17-headon",
+  "path": "./courses/r17-headon.json",
+  "seed": 2026120055,
+  "reference": {
+   "L_star": 277.23,
+   "T_star": 139.87,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "headon"
+ },
+ {
+  "name": "r18-headon",
+  "path": "./courses/r18-headon.json",
+  "seed": 2026121064,
+  "reference": {
+   "L_star": 276.82,
+   "T_star": 139.66,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "headon"
+ },
+ {
+  "name": "r19-headon",
+  "path": "./courses/r19-headon.json",
+  "seed": 2026122073,
+  "reference": {
+   "L_star": 276.82,
+   "T_star": 139.66,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "headon"
+ },
+ {
+  "name": "r20-overtaking",
+  "path": "./courses/r20-overtaking.json",
+  "seed": 2026123082,
+  "reference": {
+   "L_star": 276.41,
+   "T_star": 139.45,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "overtaking"
+ },
+ {
+  "name": "r21-overtaking",
+  "path": "./courses/r21-overtaking.json",
+  "seed": 2026124091,
+  "reference": {
+   "L_star": 275.16,
+   "T_star": 138.83,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "overtaking"
+ },
+ {
+  "name": "r22-overtaking",
+  "path": "./courses/r22-overtaking.json",
+  "seed": 2026125100,
+  "reference": {
+   "L_star": 276.41,
+   "T_star": 139.45,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "overtaking"
+ },
+ {
+  "name": "r23-overtaking",
+  "path": "./courses/r23-overtaking.json",
+  "seed": 2026126109,
+  "reference": {
+   "L_star": 275.58,
+   "T_star": 139.04,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "overtaking"
+ },
+ {
+  "name": "r24-overtaking",
+  "path": "./courses/r24-overtaking.json",
+  "seed": 2026127118,
+  "reference": {
+   "L_star": 277.23,
+   "T_star": 139.87,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "overtaking"
+ },
+ {
+  "name": "r25-overtaking",
+  "path": "./courses/r25-overtaking.json",
+  "seed": 2026128127,
+  "reference": {
+   "L_star": 276.41,
+   "T_star": 139.45,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "overtaking"
+ },
+ {
+  "name": "r26-overtaking",
+  "path": "./courses/r26-overtaking.json",
+  "seed": 2026129136,
+  "reference": {
+   "L_star": 277.23,
+   "T_star": 139.87,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "overtaking"
+ },
+ {
+  "name": "r27-overtaking",
+  "path": "./courses/r27-overtaking.json",
+  "seed": 2026130145,
+  "reference": {
+   "L_star": 275.16,
+   "T_star": 138.83,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "overtaking"
+ },
+ {
+  "name": "r28-overtaking",
+  "path": "./courses/r28-overtaking.json",
+  "seed": 2026131154,
+  "reference": {
+   "L_star": 277.23,
+   "T_star": 139.87,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "overtaking"
+ },
+ {
+  "name": "r29-overtaking",
+  "path": "./courses/r29-overtaking.json",
+  "seed": 2026132163,
+  "reference": {
+   "L_star": 276.82,
+   "T_star": 139.66,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "overtaking"
+ },
+ {
+  "name": "r30-berth",
+  "path": "./courses/r30-berth.json",
+  "seed": 2026133172,
+  "reference": {
+   "L_star": 307.89,
+   "T_star": 155.19,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "berth"
+ },
+ {
+  "name": "r31-berth",
+  "path": "./courses/r31-berth.json",
+  "seed": 2026134181,
+  "reference": {
+   "L_star": 309.96,
+   "T_star": 156.23,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "berth"
+ },
+ {
+  "name": "r32-berth",
+  "path": "./courses/r32-berth.json",
+  "seed": 2026135190,
+  "reference": {
+   "L_star": 309.13,
+   "T_star": 155.81,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "berth"
+ },
+ {
+  "name": "r33-berth",
+  "path": "./courses/r33-berth.json",
+  "seed": 2026136199,
+  "reference": {
+   "L_star": 307.06,
+   "T_star": 154.78,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "berth"
+ },
+ {
+  "name": "r34-berth",
+  "path": "./courses/r34-berth.json",
+  "seed": 2026137208,
+  "reference": {
+   "L_star": 308.3,
+   "T_star": 155.4,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "berth"
+ },
+ {
+  "name": "r35-berth",
+  "path": "./courses/r35-berth.json",
+  "seed": 2026138217,
+  "reference": {
+   "L_star": 309.54,
+   "T_star": 156.02,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "berth"
+ },
+ {
+  "name": "r36-berth",
+  "path": "./courses/r36-berth.json",
+  "seed": 2026139226,
+  "reference": {
+   "L_star": 309.96,
+   "T_star": 156.23,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "berth"
+ },
+ {
+  "name": "r37-berth",
+  "path": "./courses/r37-berth.json",
+  "seed": 2026140235,
+  "reference": {
+   "L_star": 307.89,
+   "T_star": 155.19,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "berth"
+ },
+ {
+  "name": "r38-berth",
+  "path": "./courses/r38-berth.json",
+  "seed": 2026141244,
+  "reference": {
+   "L_star": 306.64,
+   "T_star": 154.57,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "berth"
+ },
+ {
+  "name": "r39-berth",
+  "path": "./courses/r39-berth.json",
+  "seed": 2026142253,
+  "reference": {
+   "L_star": 307.89,
+   "T_star": 155.19,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "berth"
+ },
+ {
+  "name": "r40-gaptraffic",
+  "path": "./courses/r40-gaptraffic.json",
+  "seed": 2026143262,
+  "reference": {
+   "L_star": 267.0,
+   "T_star": 134.75,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "gaptraffic"
+ },
+ {
+  "name": "r41-gaptraffic",
+  "path": "./courses/r41-gaptraffic.json",
+  "seed": 2026144271,
+  "reference": {
+   "L_star": 268.04,
+   "T_star": 135.27,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "gaptraffic"
+ },
+ {
+  "name": "r42-gaptraffic",
+  "path": "./courses/r42-gaptraffic.json",
+  "seed": 2026145280,
+  "reference": {
+   "L_star": 267.83,
+   "T_star": 135.16,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "gaptraffic"
+ },
+ {
+  "name": "r43-gaptraffic",
+  "path": "./courses/r43-gaptraffic.json",
+  "seed": 2026146289,
+  "reference": {
+   "L_star": 268.74,
+   "T_star": 135.62,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "gaptraffic"
+ },
+ {
+  "name": "r44-gaptraffic",
+  "path": "./courses/r44-gaptraffic.json",
+  "seed": 2026147298,
+  "reference": {
+   "L_star": 268.24,
+   "T_star": 135.37,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "gaptraffic"
+ },
+ {
+  "name": "r45-gaptraffic",
+  "path": "./courses/r45-gaptraffic.json",
+  "seed": 2026148307,
+  "reference": {
+   "L_star": 268.04,
+   "T_star": 135.27,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "gaptraffic"
+ },
+ {
+  "name": "r46-gaptraffic",
+  "path": "./courses/r46-gaptraffic.json",
+  "seed": 2026149316,
+  "reference": {
+   "L_star": 267.91,
+   "T_star": 135.21,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "gaptraffic"
+ },
+ {
+  "name": "r47-gaptraffic",
+  "path": "./courses/r47-gaptraffic.json",
+  "seed": 2026150325,
+  "reference": {
+   "L_star": 268.24,
+   "T_star": 135.37,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "gaptraffic"
+ },
+ {
+  "name": "r48-gaptraffic",
+  "path": "./courses/r48-gaptraffic.json",
+  "seed": 2026151334,
+  "reference": {
+   "L_star": 267.41,
+   "T_star": 134.96,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "gaptraffic"
+ },
+ {
+  "name": "r49-gaptraffic",
+  "path": "./courses/r49-gaptraffic.json",
+  "seed": 2026152343,
+  "reference": {
+   "L_star": 267.41,
+   "T_star": 134.96,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 1
+  },
+  "family": "gaptraffic"
+ },
+ {
+  "name": "r50-buoys",
+  "path": "./courses/r50-buoys.json",
+  "seed": 2026153352,
+  "reference": {
+   "L_star": 272.47,
+   "T_star": 137.49,
+   "C_star": 9.926,
+   "n_wp": 3,
+   "lanes": 0
+  },
+  "family": "buoys"
+ },
+ {
+  "name": "r51-buoys",
+  "path": "./courses/r51-buoys.json",
+  "seed": 2026154361,
+  "reference": {
+   "L_star": 271.64,
+   "T_star": 137.07,
+   "C_star": 9.508,
+   "n_wp": 3,
+   "lanes": 0
+  },
+  "family": "buoys"
+ },
+ {
+  "name": "r52-buoys",
+  "path": "./courses/r52-buoys.json",
+  "seed": 2026155370,
+  "reference": {
+   "L_star": 273.3,
+   "T_star": 137.9,
+   "C_star": 9.505,
+   "n_wp": 3,
+   "lanes": 0
+  },
+  "family": "buoys"
+ },
+ {
+  "name": "r53-buoys",
+  "path": "./courses/r53-buoys.json",
+  "seed": 2026156379,
+  "reference": {
+   "L_star": 273.71,
+   "T_star": 138.11,
+   "C_star": 9.666,
+   "n_wp": 3,
+   "lanes": 0
+  },
+  "family": "buoys"
+ },
+ {
+  "name": "r54-buoys",
+  "path": "./courses/r54-buoys.json",
+  "seed": 2026157388,
+  "reference": {
+   "L_star": 273.09,
+   "T_star": 137.8,
+   "C_star": 9.625,
+   "n_wp": 3,
+   "lanes": 0
+  },
+  "family": "buoys"
+ },
+ {
+  "name": "r55-buoys",
+  "path": "./courses/r55-buoys.json",
+  "seed": 2026158397,
+  "reference": {
+   "L_star": 546.02,
+   "T_star": 274.26,
+   "C_star": 10.0,
+   "n_wp": 6,
+   "lanes": 0
+  },
+  "family": "buoys"
+ },
+ {
+  "name": "r56-buoys",
+  "path": "./courses/r56-buoys.json",
+  "seed": 2026159406,
+  "reference": {
+   "L_star": 542.12,
+   "T_star": 272.31,
+   "C_star": 9.767,
+   "n_wp": 6,
+   "lanes": 0
+  },
+  "family": "buoys"
+ },
+ {
+  "name": "r57-buoys",
+  "path": "./courses/r57-buoys.json",
+  "seed": 2026160415,
+  "reference": {
+   "L_star": 546.84,
+   "T_star": 274.67,
+   "C_star": 10.0,
+   "n_wp": 6,
+   "lanes": 0
+  },
+  "family": "buoys"
+ },
+ {
+  "name": "r58-buoys",
+  "path": "./courses/r58-buoys.json",
+  "seed": 2026161424,
+  "reference": {
+   "L_star": 541.05,
+   "T_star": 271.77,
+   "C_star": 8.5,
+   "n_wp": 6,
+   "lanes": 0
+  },
+  "family": "buoys"
+ },
+ {
+  "name": "r59-buoys",
+  "path": "./courses/r59-buoys.json",
+  "seed": 2026162433,
+  "reference": {
+   "L_star": 544.77,
+   "T_star": 273.64,
+   "C_star": 10.0,
+   "n_wp": 6,
+   "lanes": 0
+  },
+  "family": "buoys"
+ },
+ {
+  "name": "r60-passage",
+  "path": "./courses/r60-passage.json",
+  "seed": 2026163442,
+  "reference": {
+   "L_star": 279.31,
+   "T_star": 140.9,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 0
+  },
+  "family": "passage"
+ },
+ {
+  "name": "r61-passage",
+  "path": "./courses/r61-passage.json",
+  "seed": 2026164451,
+  "reference": {
+   "L_star": 546.9,
+   "T_star": 274.7,
+   "C_star": 10.0,
+   "n_wp": 6,
+   "lanes": 0
+  },
+  "family": "passage"
+ },
+ {
+  "name": "r62-passage",
+  "path": "./courses/r62-passage.json",
+  "seed": 2026165460,
+  "reference": {
+   "L_star": 294.22,
+   "T_star": 148.36,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 0
+  },
+  "family": "passage"
+ },
+ {
+  "name": "r63-passage",
+  "path": "./courses/r63-passage.json",
+  "seed": 2026166469,
+  "reference": {
+   "L_star": 565.13,
+   "T_star": 283.81,
+   "C_star": 10.0,
+   "n_wp": 6,
+   "lanes": 0
+  },
+  "family": "passage"
+ },
+ {
+  "name": "r64-passage",
+  "path": "./courses/r64-passage.json",
+  "seed": 2026167478,
+  "reference": {
+   "L_star": 309.13,
+   "T_star": 155.81,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 0
+  },
+  "family": "passage"
+ },
+ {
+  "name": "r65-passage",
+  "path": "./courses/r65-passage.json",
+  "seed": 2026168487,
+  "reference": {
+   "L_star": 551.8,
+   "T_star": 277.15,
+   "C_star": 10.0,
+   "n_wp": 6,
+   "lanes": 0
+  },
+  "family": "passage"
+ },
+ {
+  "name": "r66-passage",
+  "path": "./courses/r66-passage.json",
+  "seed": 2026169496,
+  "reference": {
+   "L_star": 290.07,
+   "T_star": 146.29,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 0
+  },
+  "family": "passage"
+ },
+ {
+  "name": "r67-passage",
+  "path": "./courses/r67-passage.json",
+  "seed": 2026170505,
+  "reference": {
+   "L_star": 557.67,
+   "T_star": 280.09,
+   "C_star": 10.0,
+   "n_wp": 6,
+   "lanes": 0
+  },
+  "family": "passage"
+ },
+ {
+  "name": "r68-passage",
+  "path": "./courses/r68-passage.json",
+  "seed": 2026171514,
+  "reference": {
+   "L_star": 302.5,
+   "T_star": 152.5,
+   "C_star": 10.0,
+   "n_wp": 3,
+   "lanes": 0
+  },
+  "family": "passage"
+ },
+ {
+  "name": "r69-passage",
+  "path": "./courses/r69-passage.json",
+  "seed": 2026172523,
+  "reference": {
+   "L_star": 571.76,
+   "T_star": 287.13,
+   "C_star": 10.0,
+   "n_wp": 6,
+   "lanes": 0
+  },
+  "family": "passage"
+ },
+ {
+  "name": "r70-benddock",
+  "path": "./courses/r70-benddock.json",
+  "seed": 2026173532,
+  "reference": {
+   "L_star": 351.58,
+   "T_star": 177.04,
+   "C_star": 4.494,
+   "n_wp": 4,
+   "lanes": 0
+  },
+  "family": "benddock"
+ },
+ {
+  "name": "r71-benddock",
+  "path": "./courses/r71-benddock.json",
+  "seed": 2026174541,
+  "reference": {
+   "L_star": 351.58,
+   "T_star": 177.04,
+   "C_star": 4.389,
+   "n_wp": 4,
+   "lanes": 0
+  },
+  "family": "benddock"
+ },
+ {
+  "name": "r72-benddock",
+  "path": "./courses/r72-benddock.json",
+  "seed": 2026175550,
+  "reference": {
+   "L_star": 351.58,
+   "T_star": 177.04,
+   "C_star": 4.498,
+   "n_wp": 4,
+   "lanes": 0
+  },
+  "family": "benddock"
+ },
+ {
+  "name": "r73-benddock",
+  "path": "./courses/r73-benddock.json",
+  "seed": 2026176559,
+  "reference": {
+   "L_star": 351.58,
+   "T_star": 177.04,
+   "C_star": 5.074,
+   "n_wp": 4,
+   "lanes": 0
+  },
+  "family": "benddock"
+ },
+ {
+  "name": "r74-benddock",
+  "path": "./courses/r74-benddock.json",
+  "seed": 2026177568,
+  "reference": {
+   "L_star": 351.58,
+   "T_star": 177.04,
+   "C_star": 4.377,
+   "n_wp": 4,
+   "lanes": 0
+  },
+  "family": "benddock"
+ },
+ {
+  "name": "r75-benddock",
+  "path": "./courses/r75-benddock.json",
+  "seed": 2026178577,
+  "reference": {
+   "L_star": 351.58,
+   "T_star": 177.04,
+   "C_star": 4.333,
+   "n_wp": 4,
+   "lanes": 0
+  },
+  "family": "benddock"
+ },
+ {
+  "name": "r76-benddock",
+  "path": "./courses/r76-benddock.json",
+  "seed": 2026179586,
+  "reference": {
+   "L_star": 351.58,
+   "T_star": 177.04,
+   "C_star": 4.976,
+   "n_wp": 4,
+   "lanes": 0
+  },
+  "family": "benddock"
+ },
+ {
+  "name": "r77-benddock",
+  "path": "./courses/r77-benddock.json",
+  "seed": 2026180595,
+  "reference": {
+   "L_star": 351.58,
+   "T_star": 177.04,
+   "C_star": 4.891,
+   "n_wp": 4,
+   "lanes": 0
+  },
+  "family": "benddock"
+ },
+ {
+  "name": "r78-benddock",
+  "path": "./courses/r78-benddock.json",
+  "seed": 2026181604,
+  "reference": {
+   "L_star": 351.58,
+   "T_star": 177.04,
+   "C_star": 4.822,
+   "n_wp": 4,
+   "lanes": 0
+  },
+  "family": "benddock"
+ },
+ {
+  "name": "r79-benddock",
+  "path": "./courses/r79-benddock.json",
+  "seed": 2026182613,
+  "reference": {
+   "L_star": 351.58,
+   "T_star": 177.04,
+   "C_star": 4.498,
+   "n_wp": 4,
+   "lanes": 0
+  },
+  "family": "benddock"
+ }
+]

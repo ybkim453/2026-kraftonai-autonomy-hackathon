@@ -1,0 +1,625 @@
+{
+ "./E1/e02-e-zigzag.json": {
+  "L_star": 113.66,
+  "T_star": 58.08,
+  "C_star": 10.0,
+  "n_wp": 2,
+  "lanes": 0
+ },
+ "./E1/e00-e-along.json": {
+  "L_star": 251.31,
+  "T_star": 126.91,
+  "C_star": 10.0,
+  "n_wp": 3,
+  "lanes": 1
+ },
+ "./E1/e01-e-along.json": {
+  "L_star": 255.96,
+  "T_star": 129.23,
+  "C_star": 10.0,
+  "n_wp": 4,
+  "lanes": 0
+ },
+ "./E1/e03-m-outback.json": {
+  "L_star": 381.02,
+  "T_star": 191.76,
+  "C_star": 4.082,
+  "n_wp": 7,
+  "lanes": 1
+ },
+ "./E1/e07-h-along.json": {
+  "L_star": 246.8,
+  "T_star": 124.65,
+  "C_star": 5.206,
+  "n_wp": 4,
+  "lanes": 1
+ },
+ "./E1/e05-m-bend.json": {
+  "L_star": 307.11,
+  "T_star": 154.81,
+  "C_star": 9.839,
+  "n_wp": 5,
+  "lanes": 1
+ },
+ "./E1/e04-m-outback.json": {
+  "L_star": 404.11,
+  "T_star": 203.31,
+  "C_star": 10.0,
+  "n_wp": 7,
+  "lanes": 2
+ },
+ "./E1/e06-m-along.json": {
+  "L_star": 358.08,
+  "T_star": 180.29,
+  "C_star": 4.3,
+  "n_wp": 7,
+  "lanes": 1
+ },
+ "./E1/e08-h-zigzag.json": {
+  "L_star": 344.37,
+  "T_star": 173.44,
+  "C_star": 2.937,
+  "n_wp": 6,
+  "lanes": 1
+ },
+ "./E1/e09-h-outback.json": {
+  "L_star": 258.46,
+  "T_star": 130.48,
+  "C_star": 0.004,
+  "n_wp": 6,
+  "lanes": 1
+ },
+ "./E1/e11-e-along.json": {
+  "L_star": 306.21,
+  "T_star": 154.36,
+  "C_star": 8.171,
+  "n_wp": 2,
+  "lanes": 0
+ },
+ "./E1/e10-e-bend.json": {
+  "L_star": 336.52,
+  "T_star": 169.51,
+  "C_star": 10.0,
+  "n_wp": 5,
+  "lanes": 1
+ },
+ "./E1/e12-e-along.json": {
+  "L_star": 259.68,
+  "T_star": 131.09,
+  "C_star": 10.0,
+  "n_wp": 2,
+  "lanes": 1
+ },
+ "./E1/e13-m-zigzag.json": {
+  "L_star": 159.69,
+  "T_star": 81.09,
+  "C_star": 10.0,
+  "n_wp": 3,
+  "lanes": 1
+ },
+ "./E1/e17-h-along.json": {
+  "L_star": 285.78,
+  "T_star": 144.14,
+  "C_star": 5.851,
+  "n_wp": 6,
+  "lanes": 1
+ },
+ "./E1/e15-m-outback.json": {
+  "L_star": 363.93,
+  "T_star": 183.22,
+  "C_star": 10.0,
+  "n_wp": 7,
+  "lanes": 2
+ },
+ "./E1/e16-m-bend.json": {
+  "L_star": 310.1,
+  "T_star": 156.3,
+  "C_star": 6.882,
+  "n_wp": 4,
+  "lanes": 1
+ },
+ "./E1/e14-m-outback.json": {
+  "L_star": 316.69,
+  "T_star": 159.59,
+  "C_star": 0.054,
+  "n_wp": 6,
+  "lanes": 2
+ },
+ "./E1/e19-h-zigzag.json": {
+  "L_star": 202.37,
+  "T_star": 102.43,
+  "C_star": 5.664,
+  "n_wp": 4,
+  "lanes": 1
+ },
+ "./E1/e18-h-along.json": {
+  "L_star": 298.44,
+  "T_star": 150.47,
+  "C_star": 8.132,
+  "n_wp": 4,
+  "lanes": 1
+ },
+ "./E1/e22-e-along.json": {
+  "L_star": 320.52,
+  "T_star": 161.51,
+  "C_star": 10.0,
+  "n_wp": 2,
+  "lanes": 0
+ },
+ "./E1/e20-e-outback.json": {
+  "L_star": 335.09,
+  "T_star": 168.79,
+  "C_star": 10.0,
+  "n_wp": 3,
+  "lanes": 0
+ },
+ "./E1/e21-e-bend.json": {
+  "L_star": 308.15,
+  "T_star": 155.32,
+  "C_star": 10.0,
+  "n_wp": 3,
+  "lanes": 1
+ },
+ "./E1/e23-m-along.json": {
+  "L_star": 297.95,
+  "T_star": 150.23,
+  "C_star": 10.0,
+  "n_wp": 7,
+  "lanes": 2
+ },
+ "./E1/e24-m-zigzag.json": {
+  "L_star": 322.82,
+  "T_star": 162.66,
+  "C_star": 6.977,
+  "n_wp": 6,
+  "lanes": 2
+ },
+ "./E1/e25-m-outback.json": {
+  "L_star": 414.28,
+  "T_star": 208.39,
+  "C_star": 10.0,
+  "n_wp": 7,
+  "lanes": 2
+ },
+ "./E1/e27-h-bend.json": {
+  "L_star": 286.28,
+  "T_star": 144.39,
+  "C_star": 1.291,
+  "n_wp": 4,
+  "lanes": 2
+ },
+ "./E1/e26-m-outback.json": {
+  "L_star": 328.78,
+  "T_star": 165.64,
+  "C_star": 7.146,
+  "n_wp": 6,
+  "lanes": 1
+ },
+ "./E1/e28-h-along.json": {
+  "L_star": 272.94,
+  "T_star": 137.72,
+  "C_star": 0.913,
+  "n_wp": 4,
+  "lanes": 1
+ },
+ "./E1/e29-h-along.json": {
+  "L_star": 359.02,
+  "T_star": 180.76,
+  "C_star": 5.798,
+  "n_wp": 6,
+  "lanes": 0
+ },
+ "./E1/e30-e-outback.json": {
+  "L_star": 315.55,
+  "T_star": 159.02,
+  "C_star": 10.0,
+  "n_wp": 2,
+  "lanes": 1
+ },
+ "./E1/e31-e-outback.json": {
+  "L_star": 368.67,
+  "T_star": 185.59,
+  "C_star": 10.0,
+  "n_wp": 4,
+  "lanes": 0
+ },
+ "./E1/e32-e-bend.json": {
+  "L_star": 345.31,
+  "T_star": 173.91,
+  "C_star": 10.0,
+  "n_wp": 5,
+  "lanes": 0
+ },
+ "./E1/e33-m-along.json": {
+  "L_star": 303.36,
+  "T_star": 152.93,
+  "C_star": 5.677,
+  "n_wp": 6,
+  "lanes": 1
+ },
+ "./E1/e35-m-zigzag.json": {
+  "L_star": 422.02,
+  "T_star": 212.26,
+  "C_star": 7.18,
+  "n_wp": 7,
+  "lanes": 1
+ },
+ "./E1/e34-m-along.json": {
+  "L_star": 270.45,
+  "T_star": 136.48,
+  "C_star": 10.0,
+  "n_wp": 3,
+  "lanes": 2
+ },
+ "./E1/e36-m-outback.json": {
+  "L_star": 414.1,
+  "T_star": 208.3,
+  "C_star": 10.0,
+  "n_wp": 7,
+  "lanes": 1
+ },
+ "./E1/e37-h-outback.json": {
+  "L_star": 455.74,
+  "T_star": 229.12,
+  "C_star": 10.0,
+  "n_wp": 5,
+  "lanes": 0
+ },
+ "./E1/e38-h-bend.json": {
+  "L_star": 338.15,
+  "T_star": 170.33,
+  "C_star": 6.622,
+  "n_wp": 8,
+  "lanes": 2
+ },
+ "./E1/e39-h-along.json": {
+  "L_star": 290.96,
+  "T_star": 146.73,
+  "C_star": 10.0,
+  "n_wp": 6,
+  "lanes": 1
+ },
+ "${USVNAV_KIT}/sets/practice/courses/practice-02.json": {
+  "L_star": 294.25,
+  "T_star": 148.37,
+  "C_star": 3.677,
+  "n_wp": 4,
+  "lanes": 2
+ },
+ "${USVNAV_KIT}/sets/practice/courses/practice-01.json": {
+  "L_star": 278.74,
+  "T_star": 140.62,
+  "C_star": 1.138,
+  "n_wp": 5,
+  "lanes": 2
+ },
+ "${USVNAV_KIT}/sets/practice/courses/practice-03.json": {
+  "L_star": 488.67,
+  "T_star": 245.59,
+  "C_star": 3.92,
+  "n_wp": 7,
+  "lanes": 3
+ },
+ "${USVNAV_KIT}/sets/practice/courses/practice-04.json": {
+  "L_star": 534.2,
+  "T_star": 268.35,
+  "C_star": 4.703,
+  "n_wp": 6,
+  "lanes": 2
+ },
+ "E1r/e09r-h-outback.json": {
+  "L_star": 520.39,
+  "T_star": 261.45,
+  "C_star": 4.521,
+  "n_wp": 8,
+  "lanes": 0
+ },
+ "E1r/e14r-m-outback.json": {
+  "L_star": 321.41,
+  "T_star": 161.95,
+  "C_star": 10.0,
+  "n_wp": 5,
+  "lanes": 1
+ },
+ "E2/e40-e-zigzag.json": {
+  "L_star": 147.46,
+  "T_star": 74.98,
+  "C_star": 10.0,
+  "n_wp": 2,
+  "lanes": 1
+ },
+ "E2/e41-e-outback.json": {
+  "L_star": 397.9,
+  "T_star": 200.2,
+  "C_star": 10.0,
+  "n_wp": 5,
+  "lanes": 0
+ },
+ "E2/e42-e-outback.json": {
+  "L_star": 455.64,
+  "T_star": 229.07,
+  "C_star": 10.0,
+  "n_wp": 5,
+  "lanes": 0
+ },
+ "E2/e43-m-bend.json": {
+  "L_star": 299.45,
+  "T_star": 150.97,
+  "C_star": 3.511,
+  "n_wp": 4,
+  "lanes": 2
+ },
+ "E2/e44-m-along.json": {
+  "L_star": 246.32,
+  "T_star": 124.41,
+  "C_star": 8.564,
+  "n_wp": 5,
+  "lanes": 1
+ },
+ "E2/e45-m-along.json": {
+  "L_star": 349.43,
+  "T_star": 175.97,
+  "C_star": 2.655,
+  "n_wp": 7,
+  "lanes": 1
+ },
+ "E2/e46-m-zigzag.json": {
+  "L_star": 473.66,
+  "T_star": 238.08,
+  "C_star": 5.05,
+  "n_wp": 7,
+  "lanes": 1
+ },
+ "E2/e47-h-outback.json": {
+  "L_star": 566.37,
+  "T_star": 284.43,
+  "C_star": 2.41,
+  "n_wp": 5,
+  "lanes": 1
+ },
+ "E2/e48-h-outback.json": {
+  "L_star": 671.55,
+  "T_star": 337.03,
+  "C_star": 2.268,
+  "n_wp": 9,
+  "lanes": 1
+ },
+ "E2/e49-h-bend.json": {
+  "L_star": 385.81,
+  "T_star": 194.15,
+  "C_star": 1.06,
+  "n_wp": 8,
+  "lanes": 0
+ },
+ "E2/e50-e-along.json": {
+  "L_star": 304.43,
+  "T_star": 153.47,
+  "C_star": 10.0,
+  "n_wp": 5,
+  "lanes": 1
+ },
+ "E2/e51-e-zigzag.json": {
+  "L_star": 132.61,
+  "T_star": 67.56,
+  "C_star": 7.44,
+  "n_wp": 2,
+  "lanes": 0
+ },
+ "E2/e52-e-outback.json": {
+  "L_star": 470.09,
+  "T_star": 236.29,
+  "C_star": 9.682,
+  "n_wp": 4,
+  "lanes": 1
+ },
+ "E2/e53-m-outback.json": {
+  "L_star": 453.31,
+  "T_star": 227.91,
+  "C_star": 4.796,
+  "n_wp": 5,
+  "lanes": 1
+ },
+ "E2/e54-m-bend.json": {
+  "L_star": 338.89,
+  "T_star": 170.7,
+  "C_star": 5.504,
+  "n_wp": 6,
+  "lanes": 2
+ },
+ "E3/e60-e-along.json": {
+  "L_star": 285.12,
+  "T_star": 143.81,
+  "C_star": 7.294,
+  "n_wp": 3,
+  "lanes": 2
+ },
+ "E3/e61-e-along.json": {
+  "L_star": 276.34,
+  "T_star": 139.42,
+  "C_star": 8.672,
+  "n_wp": 3,
+  "lanes": 2
+ },
+ "E3/e62-e-zigzag.json": {
+  "L_star": 139.29,
+  "T_star": 70.9,
+  "C_star": 8.072,
+  "n_wp": 2,
+  "lanes": 1
+ },
+ "E3/e63-m-outback.json": {
+  "L_star": 341.53,
+  "T_star": 172.02,
+  "C_star": 4.679,
+  "n_wp": 3,
+  "lanes": 0
+ },
+ "E3/e64-m-outback.json": {
+  "L_star": 473.67,
+  "T_star": 238.08,
+  "C_star": 2.214,
+  "n_wp": 4,
+  "lanes": 3
+ },
+ "E3/e65-m-bend.json": {
+  "L_star": 298.41,
+  "T_star": 150.46,
+  "C_star": 5.224,
+  "n_wp": 4,
+  "lanes": 2
+ },
+ "E3/e66-m-along.json": {
+  "L_star": 313.41,
+  "T_star": 157.95,
+  "C_star": 10.0,
+  "n_wp": 7,
+  "lanes": 3
+ },
+ "E3/e67-h-along.json": {
+  "L_star": 370.56,
+  "T_star": 186.53,
+  "C_star": 5.033,
+  "n_wp": 7,
+  "lanes": 2
+ },
+ "E3/e68-h-zigzag.json": {
+  "L_star": 544.27,
+  "T_star": 273.38,
+  "C_star": 5.985,
+  "n_wp": 10,
+  "lanes": 2
+ },
+ "E3/e69-h-outback.json": {
+  "L_star": 483.3,
+  "T_star": 242.9,
+  "C_star": 9.009,
+  "n_wp": 9,
+  "lanes": 2
+ },
+ "E3/e70-e-bend.json": {
+  "L_star": 289.3,
+  "T_star": 145.9,
+  "C_star": 5.88,
+  "n_wp": 3,
+  "lanes": 2
+ },
+ "E3/e71-e-along.json": {
+  "L_star": 282.05,
+  "T_star": 142.28,
+  "C_star": 8.165,
+  "n_wp": 3,
+  "lanes": 3
+ },
+ "E3/e72-e-along.json": {
+  "L_star": 283.92,
+  "T_star": 143.21,
+  "C_star": 5.672,
+  "n_wp": 2,
+  "lanes": 2
+ },
+ "E3/e73-m-zigzag.json": {
+  "L_star": 220.55,
+  "T_star": 111.52,
+  "C_star": 7.741,
+  "n_wp": 4,
+  "lanes": 1
+ },
+ "E3/e74-m-outback.json": {
+  "L_star": 480.61,
+  "T_star": 241.56,
+  "C_star": 5.262,
+  "n_wp": 7,
+  "lanes": 2
+ },
+ "E3/e75-m-outback.json": {
+  "L_star": 447.03,
+  "T_star": 224.76,
+  "C_star": 8.913,
+  "n_wp": 7,
+  "lanes": 1
+ },
+ "E4/e80-e-outback.json": {
+  "L_star": 487.91,
+  "T_star": 245.2,
+  "C_star": 10.0,
+  "n_wp": 4,
+  "lanes": 2
+ },
+ "E4/e81-e-bend.json": {
+  "L_star": 275.42,
+  "T_star": 138.96,
+  "C_star": 10.0,
+  "n_wp": 2,
+  "lanes": 1
+ },
+ "E4/e82-e-along.json": {
+  "L_star": 298.21,
+  "T_star": 150.35,
+  "C_star": 10.0,
+  "n_wp": 5,
+  "lanes": 2
+ },
+ "E4/e83-m-along.json": {
+  "L_star": 265.9,
+  "T_star": 134.2,
+  "C_star": 8.501,
+  "n_wp": 5,
+  "lanes": 3
+ },
+ "E4/e84-m-zigzag.json": {
+  "L_star": 322.57,
+  "T_star": 162.53,
+  "C_star": 7.314,
+  "n_wp": 5,
+  "lanes": 1
+ },
+ "E4/e85-m-outback.json": {
+  "L_star": 401.23,
+  "T_star": 201.86,
+  "C_star": 6.423,
+  "n_wp": 7,
+  "lanes": 1
+ },
+ "E4/e86-m-outback.json": {
+  "L_star": 404.03,
+  "T_star": 203.26,
+  "C_star": 2.078,
+  "n_wp": 4,
+  "lanes": 2
+ },
+ "E4/e87-h-bend.json": {
+  "L_star": 278.17,
+  "T_star": 140.33,
+  "C_star": 1.354,
+  "n_wp": 5,
+  "lanes": 0
+ },
+ "E4/e88-h-along.json": {
+  "L_star": 255.17,
+  "T_star": 128.83,
+  "C_star": 0.66,
+  "n_wp": 5,
+  "lanes": 0
+ },
+ "E4/e89-h-along.json": {
+  "L_star": 272.32,
+  "T_star": 137.41,
+  "C_star": 2.394,
+  "n_wp": 5,
+  "lanes": 0
+ },
+ "E4/e90-e-outback.json": {
+  "L_star": 316.45,
+  "T_star": 159.47,
+  "C_star": 10.0,
+  "n_wp": 3,
+  "lanes": 2
+ },
+ "E4/e91-e-outback.json": {
+  "L_star": 346.94,
+  "T_star": 174.72,
+  "C_star": 9.258,
+  "n_wp": 4,
+  "lanes": 2
+ }
+}
