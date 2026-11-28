@@ -1,0 +1,83 @@
+{
+ "config": "A",
+ "submission": "cand_L1",
+ "gates": {
+  "validator": {
+   "value": true,
+   "threshold": true,
+   "pass": true
+  },
+  "weak": {
+   "value": 6.377377215588065,
+   "ci95": [
+    3.5004592345480883,
+    9.443910849240924
+   ],
+   "threshold": -2,
+   "pass": true
+  },
+  "pump": {
+   "value": 5.6488935512069816,
+   "ci95": [
+    2.8224600241630844,
+    8.731047361329562
+   ],
+   "threshold": -2,
+   "pass": true
+  },
+  "upright_fall": {
+   "value": 20.49124445952997,
+   "ci95": [
+    14.23838818428261,
+    26.732228493739008
+   ],
+   "threshold": 8,
+   "pass": true
+  },
+  "catch": {
+   "value": 6.798310205645734,
+   "ci95": [
+    2.8583979767345893,
+    11.137331158244724
+   ],
+   "threshold": -2,
+   "pass": true
+  },
+  "big": {
+   "value": 7.8524068512201035,
+   "ci95": [
+    4.337438855274267,
+    11.21930514259146
+   ],
+   "threshold": -2,
+   "pass": true
+  },
+  "mean": {
+   "value": 9.43364645663817,
+   "ci95": [
+    7.6604560399171815,
+    11.252173236804058
+   ],
+   "threshold": 1.5,
+   "pass": true
+  },
+  "mean_ci_lower": {
+   "value": 7.6604560399171815,
+   "threshold": ">0",
+   "pass": true
+  },
+  "unl40": {
+   "value": 59.18951358771623,
+   "base": 76.23499008736385,
+   "delta": -17.045476499647627,
+   "threshold": 75.23499008736385,
+   "pass": false
+  },
+  "free": {
+   "value": 9.0,
+   "threshold": "<=10",
+   "pass": true
+  }
+ },
+ "adopt": false
+}
