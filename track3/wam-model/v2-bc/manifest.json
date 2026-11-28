@@ -1,0 +1,28 @@
+{
+ "context_length": 32,
+ "chunk_size": 1,
+ "prediction_steps": 1,
+ "ctx": {
+  "shape": [
+   110663
+  ],
+  "dtype": "float32"
+ },
+ "latent_dtype": "float32",
+ "input_resolution": [
+  128,
+  128
+ ],
+ "visual_grid": [
+  16,
+  16,
+  48
+ ],
+ "future_latent_grid": [
+  16,
+  16,
+  48
+ ],
+ "external_weights": [],
+ "notes": "stem initialised from the kit's reference weights and retrained on the kit dataset; K=1 N=1 deterministic"
+}
